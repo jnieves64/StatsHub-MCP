@@ -1,0 +1,5 @@
+﻿extraccion_min,total_s,post_min,guarda_s,maxima_simulada,minima_simulada,mediana,conservadora,obligatorias,porcentaje_obligatorias_medio,max_duracion_simulada_s,cuello,impedimento
+15,3600,45,45,78,71,76,29,210,35.81,846.173,tiempo,plazo o cuota inferior al plan
+30,3600,30,45,159,151,153,60,210,73.33,1750.3080000000004,tiempo,plazo o cuota inferior al plan
+45,3600,15,45,240,231,237,92,210,100.0,2645.8239999999987,cuota,plazo o cuota inferior al plan
+55,3600,5,45,240,240,240,112,210,100.0,2755.177999999998,cuota,tope 240 de 300

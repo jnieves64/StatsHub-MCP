@@ -1,0 +1,786 @@
+﻿[
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\main.py",
+        "Hash":  "F3BF333519A300C58DD56A54B71A4F290B0B555EBC2DC74F774447E067135507"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\src\\client.py",
+        "Hash":  "A534D49B9EDF8FDD625540E4525133B3479BB00869C4ED8FB55FFF3367AD6CE0"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\src\\auth.py",
+        "Hash":  "D26627C62888FDA1953CA45DD1A2DC0F892E57CDFE36F99A08B55656999C20AF"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\src\\storage.py",
+        "Hash":  "ECC35D85191085863A245D6E5C9F029D8D62D85DEC635DE2B5DC67D9F2B9B22E"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\src\\callback_server.py",
+        "Hash":  "5E221080EE65361995B5C4EBB6E8295AD243D13BCC2B79A208EA098F2D376045"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\requirements.txt",
+        "Hash":  "B910ACC94AA18484B8F6A2D8348BDE55B4A332D1B0B4090ECE2AB90DB3EF9353"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\.gitignore",
+        "Hash":  "4988D84D73D6B2542D8E1DA035A46F0D1CA8E744D8E20F92D650E112BB270521"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.1\\fuentes.md",
+        "Hash":  "372EE11DA73EC71FD86CE824A8CC4E99B3AA0268592712942E56F50C0CABCA70"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.1\\informe_tecnico.md",
+        "Hash":  "12ADD92880DFA11E33D768A7B4BE8A247DD43E740EBE0BC42E6D9A7CF30B6674"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.1\\resultados.json",
+        "Hash":  "9C6011A2AC35E0E0ADF46C21DB507375FE477410A609D45A290D5035F6BAE492"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\comparativa.csv",
+        "Hash":  "EF3C764AC367014F489AC1C13EB70F8067E0C8866C14683FA49353B46D57DEA3"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\fuentes.md",
+        "Hash":  "37429F115B3E760F3D0D024674BDE2A733AEC956604E160F4FD64FAFF9220604"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\informe_tecnico.md",
+        "Hash":  "60640A855F3C9CD7A4F30A59A2A791CB6CAA6DF8D942A8B3A32AD7DDBED1AFD0"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\resultados.json",
+        "Hash":  "521E15E43A584C093885C19BFAF45BF5806EF9C944961884DE9F4F4985AC1040"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\1.received.json",
+        "Hash":  "599EAC942B65643239D914AFAD889FD49D17C3C134915FB35C132E50E5FD0934"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\1.request.json",
+        "Hash":  "404CD0F66774DF36099E963ED0304FF1F7D8E4554C4A5EC7728DF38E2DDBB2A9"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\1.sent.json",
+        "Hash":  "599EAC942B65643239D914AFAD889FD49D17C3C134915FB35C132E50E5FD0934"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\10.model.json",
+        "Hash":  "0CBC00C0F464ADA1780BA98687512D170CA58A1E5526F492F17E15F026A089F3"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\10.received.json",
+        "Hash":  "1D597E509E7BC11294818B74E2DF2C6AAD6BEBA02E510606EF0ED199FF7E50EF"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\10.request.json",
+        "Hash":  "01C0801D0E3C65F99857553B6CE34957D0DE0B71D4356745C756640C0BDBD005"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\10.sent.json",
+        "Hash":  "1D597E509E7BC11294818B74E2DF2C6AAD6BEBA02E510606EF0ED199FF7E50EF"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\11.model.json",
+        "Hash":  "1CAB9FDC9802368C92E5AA40792A3CA6DCBD0ACF5A609017A930B4DD2EB3DC8E"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\11.received.json",
+        "Hash":  "238933F01B1DA088DF89EBEA34380BCB25090EF35E2F4E2D0B703D8C4FD77F53"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\11.request.json",
+        "Hash":  "3B83E1F57947A79DC8EFB6F96165B19A2A9046AFFCDF0954AC23507F6F4DA7B6"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\11.sent.json",
+        "Hash":  "238933F01B1DA088DF89EBEA34380BCB25090EF35E2F4E2D0B703D8C4FD77F53"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\12.model.json",
+        "Hash":  "6E818484D6D9C10DF3938A5A1084452CD37147F854DA4DA6956FCD56F195C626"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\12.received.json",
+        "Hash":  "7378C9099790F873A30B4A256922A2EFC63B47A447A6F61EC5663A9FB37D462F"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\12.request.json",
+        "Hash":  "ABE17F9FC47954EE4302AA08FD1EBC0CFFB4CFFEAB2C61FB64E70B73926DAB30"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\12.sent.json",
+        "Hash":  "7378C9099790F873A30B4A256922A2EFC63B47A447A6F61EC5663A9FB37D462F"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\13.model.json",
+        "Hash":  "C94783D87C9FD6DDF6AB35F58F762B4ECA82EB8C1E3F664691560659D9911A0A"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\13.received.json",
+        "Hash":  "BEF9A22234D491393E82F0DC98BEA38BFC30B3F8841540E4FF7BFBD946D3256D"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\13.request.json",
+        "Hash":  "E5C10D4E9FFC3424D2685571CC96E72F533DC9AED1047639B10306A32688D25B"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\13.sent.json",
+        "Hash":  "BEF9A22234D491393E82F0DC98BEA38BFC30B3F8841540E4FF7BFBD946D3256D"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\14.model.json",
+        "Hash":  "C796E37D29550062BAF0C7E3D40CB57DC2F4534B27ED1A3AC49FB6C77FAF29BC"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\14.received.json",
+        "Hash":  "69687C9A612B7F061AE090897379D638631972B1DF0D2DC622685C7BE5263A22"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\14.request.json",
+        "Hash":  "A43F6D01B3DC11E74743966C0FFB85CE00AD39C59527C16FDC672FC78195E834"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\14.sent.json",
+        "Hash":  "69687C9A612B7F061AE090897379D638631972B1DF0D2DC622685C7BE5263A22"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\15.model.json",
+        "Hash":  "17AB65FB58B1530E24BE9BD02AE337C691742C08D1E1DA616D7078949DA0D5CE"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\15.received.json",
+        "Hash":  "54E126D6CFFEE4CCFDCA39ADAF44D4792EBF9991207AB6BABC53AFDA712EE7D3"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\15.request.json",
+        "Hash":  "7BBC20AE890FBD134DA3D4F2BBB623C635DE9D9CDFB9EF6ED45280472C442901"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\15.sent.json",
+        "Hash":  "54E126D6CFFEE4CCFDCA39ADAF44D4792EBF9991207AB6BABC53AFDA712EE7D3"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\16.model.json",
+        "Hash":  "A4B797555BACB1E13BDABA4911DDC01F737640E6434CE0F058792E08B822FAF5"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\16.received.json",
+        "Hash":  "C0020C24696755CEF8ED35EFF4D1459C4625BFEEB173C79F7AFB1E7633A9E644"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\16.request.json",
+        "Hash":  "5F31874E016B34D914AA4F8AF4262FAC3FDFE737924264C5E1F84751C754A52E"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\16.sent.json",
+        "Hash":  "C0020C24696755CEF8ED35EFF4D1459C4625BFEEB173C79F7AFB1E7633A9E644"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\17.model.json",
+        "Hash":  "1E4B06A17109173FE7601677433322E537E17E61A4556BD481759D94822425A2"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\17.received.json",
+        "Hash":  "2C343E82BD739C1AAD51D9A0CFFE5F09D27C8788FD2A73D4818A67FF33E1E8CC"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\17.request.json",
+        "Hash":  "022B712F2F14D1BBC7571F2EF0C01D40D6ED2BE4D57510DE43DF95DE7B527187"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\17.sent.json",
+        "Hash":  "2C343E82BD739C1AAD51D9A0CFFE5F09D27C8788FD2A73D4818A67FF33E1E8CC"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\18.model.json",
+        "Hash":  "D37D5AAC9DBFAAC52FAA13D52AE6D1601B689F352AFFE51C21DFA6E2887F7264"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\18.received.json",
+        "Hash":  "87916C1163F521BFE5EF653A10002FA7142353E2E37857C947196465D1273854"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\18.request.json",
+        "Hash":  "5CE7EC0EF97988319CC9FEC463F3F2B308944674EB5FFF6FE439121C019115B6"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\18.sent.json",
+        "Hash":  "87916C1163F521BFE5EF653A10002FA7142353E2E37857C947196465D1273854"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\19.model.json",
+        "Hash":  "ABECFD71979B6EC2442836C4601941F2EEEEBC364A87E6C9E43243BC1AB9DD14"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\19.received.json",
+        "Hash":  "297A3B7431A19E4544F651B715E3940E0E0DC66B97CF39B54B29E2B7B09608DA"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\19.request.json",
+        "Hash":  "01F3F693D832C7CE889A013FF31D1488EE97AD4B4424028465DFBA973639056E"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\19.sent.json",
+        "Hash":  "297A3B7431A19E4544F651B715E3940E0E0DC66B97CF39B54B29E2B7B09608DA"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\2.received.json",
+        "Hash":  "6C7254913AEED262DFE11F5632A75DB0152A58CD712C2D414B334EE26A8D5C5A"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\2.request.json",
+        "Hash":  "0A9CE9D3BF28546A63B650D787B462F97F1A53C137E9FA52FD49DBACD1F9E450"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\2.sent.json",
+        "Hash":  "6C7254913AEED262DFE11F5632A75DB0152A58CD712C2D414B334EE26A8D5C5A"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\20.model.json",
+        "Hash":  "006D4D644ED652F7F71FE2A90B466A69008AFEE7338546956AE753A8D79B844E"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\20.received.json",
+        "Hash":  "4687AFA1AADC8884AAACA6475B0911E576D15AD26FEB0384C3CB43A29C112DF0"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\20.request.json",
+        "Hash":  "D5EBF1A24E9F655E14941BD93264AD73AAF9C2F47D1B49254E1EE2CEE3F9CBE3"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\20.sent.json",
+        "Hash":  "4687AFA1AADC8884AAACA6475B0911E576D15AD26FEB0384C3CB43A29C112DF0"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\21.model.json",
+        "Hash":  "7E8C1E4DE32C8DBD34D1F3FFC672A28ED0C755A9489B6161EA953E2A836B3D5C"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\21.received.json",
+        "Hash":  "D6B2E67A27DA53ED0CDD5F63E1785516AB65C21441051C36EF20CD547C25E53F"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\21.request.json",
+        "Hash":  "F401E657325C66356E01555DD1C20A7131DF52DCA4DCED0A53A3B825B0B5A448"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\21.sent.json",
+        "Hash":  "D6B2E67A27DA53ED0CDD5F63E1785516AB65C21441051C36EF20CD547C25E53F"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\22.model.json",
+        "Hash":  "58D44D3C81B99C003713F10F88821D6A8C7BCAFFD697D3ED5FEFECCFF72B439A"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\22.received.json",
+        "Hash":  "33D8A24D4D1C519B2798551F8A5CAD8D79B66754B4C197323C4C7D2F9AB3E09D"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\22.request.json",
+        "Hash":  "5CE57C39901A18CEA2713ACDB82510C782B8B51DA8DAF77EC4772B42DCAAFCD1"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\22.sent.json",
+        "Hash":  "33D8A24D4D1C519B2798551F8A5CAD8D79B66754B4C197323C4C7D2F9AB3E09D"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\23.model.json",
+        "Hash":  "56F3505DD96B1C6335B2ED9E2D8A860912D0EF7FEFC1BD99372512FC187B3851"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\23.received.json",
+        "Hash":  "60DC0117E3A4BBE4F7DCCB1EB8DD051FDDF303D1BE0CCAAED5A75C5F2973679E"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\23.request.json",
+        "Hash":  "BF337A743F3A099758252145190B7B3035B41C184ACA6A9AA14DF0C419B021C9"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\23.sent.json",
+        "Hash":  "60DC0117E3A4BBE4F7DCCB1EB8DD051FDDF303D1BE0CCAAED5A75C5F2973679E"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\24.model.json",
+        "Hash":  "2470C86149480916946243BD893A86482D9C11EE8F4D54D8B7195B096CD93FF4"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\24.received.json",
+        "Hash":  "BE373D8DE9820E430594067AF49D9EABAF536BFFBF5FFA6845DBEB94F0EC9A06"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\24.request.json",
+        "Hash":  "C465D4157E65706C5339B2CFA121AE9BF57F1B7A14A5F3009B64FF839465308E"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\24.sent.json",
+        "Hash":  "BE373D8DE9820E430594067AF49D9EABAF536BFFBF5FFA6845DBEB94F0EC9A06"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\25.model.json",
+        "Hash":  "60CEC5DBC97B98EFAC492F81148832C5102A5A64FDCD1DB645F75EFD6B1C56A0"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\25.received.json",
+        "Hash":  "11E33DF0DF6D8DDCF85F65365C9F50D30196E3A668E2634C6FBBF124732AC561"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\25.request.json",
+        "Hash":  "0108B79C8058613656435E7B37EFC7CA9D5872337861CE987B97F75CC4FE65A0"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\25.sent.json",
+        "Hash":  "11E33DF0DF6D8DDCF85F65365C9F50D30196E3A668E2634C6FBBF124732AC561"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\26.model.json",
+        "Hash":  "B0A39502C3E2266412E47B0FBD0EE3DA53B11B41EB652D2B451324F65616E765"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\26.received.json",
+        "Hash":  "9512D2AEDB4F29D1C15FAF0A6508500D4738680AA3022C6EA7AA7250ECF2DD39"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\26.request.json",
+        "Hash":  "156A1DF94510E8F0B42321991566D69CB0A8A0E50F5DD536FCA6274FAF9E7F1E"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\26.sent.json",
+        "Hash":  "9512D2AEDB4F29D1C15FAF0A6508500D4738680AA3022C6EA7AA7250ECF2DD39"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\27.model.json",
+        "Hash":  "474B1C5CE9960D6ACA0D78DD21490DDF076C4339F9647D0F67944687B9087D5B"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\27.received.json",
+        "Hash":  "9D8DAA1CAE68F7893363E9BE3D5EB8B912DE30250FD9FA3BA71E88CE537020DA"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\27.request.json",
+        "Hash":  "AF74E73524A83D30B43C435B139F0CC35379A0B31DD8C1E3273CE9DDDBCBD88D"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\27.sent.json",
+        "Hash":  "9D8DAA1CAE68F7893363E9BE3D5EB8B912DE30250FD9FA3BA71E88CE537020DA"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\28.model.json",
+        "Hash":  "B426F987036B6013BE15C3E36B61558BE4FD40BABE2C90F4BF43FAC1A779D853"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\28.received.json",
+        "Hash":  "3CFED5DEBE7B399C1FCF714738BA682231B80464F4318A968DFC49E8F5449DC6"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\28.request.json",
+        "Hash":  "4193BD1EFC08EA9B5A56B573369C9AA0F6A8B5E243FAEE2D62B424CD8C0D1A12"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\28.sent.json",
+        "Hash":  "3CFED5DEBE7B399C1FCF714738BA682231B80464F4318A968DFC49E8F5449DC6"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\29.model.json",
+        "Hash":  "EBE1B6FAC4EC0DD6E16C81496D6CAB7779FFCF8518F043420CC2CA8FBB3DAE48"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\29.received.json",
+        "Hash":  "C925DFD8CAD0DF16465303BDE158E33FE299AE9CDD0E569A81B99726B7E11322"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\29.request.json",
+        "Hash":  "0E22E9936C6713B645DF9F4BCDBFDBF6AA19D7F51643C885DB158CE7A4139BEF"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\29.sent.json",
+        "Hash":  "C925DFD8CAD0DF16465303BDE158E33FE299AE9CDD0E569A81B99726B7E11322"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\3.received.json",
+        "Hash":  "0FBC47D6654794953B67A93C0B1FD4889438DDFEE4E38F6AD5EA2421914E6A6D"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\3.request.json",
+        "Hash":  "419D412AE568E1D97713ECD67DA3AF3F40126F9FE9001812E8D73FFE751EFCE3"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\3.sent.json",
+        "Hash":  "0FBC47D6654794953B67A93C0B1FD4889438DDFEE4E38F6AD5EA2421914E6A6D"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\30.model.json",
+        "Hash":  "323988C6CEBCE52F8A60CF887DB1B7F67F742B8E9F1F857DA02A78F65842F851"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\30.received.json",
+        "Hash":  "99ED587E49599BA3562259368FAA9AED9FDCD7B22D978A271C458D1A6156E678"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\30.request.json",
+        "Hash":  "47B591C5349CAA0751FDADFBFF8A8AB776172291E227CCE2620213CEB5ED0B54"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\30.sent.json",
+        "Hash":  "99ED587E49599BA3562259368FAA9AED9FDCD7B22D978A271C458D1A6156E678"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\31.model.json",
+        "Hash":  "0CFA4968C4CBECF390F7C1912DA9F1497B3AF084908D12588815B7DA48D605AC"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\31.received.json",
+        "Hash":  "F8ED15DDA36CE81C49B972640993D00E9185746134D0EDCA85B7155D2A2B9158"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\31.request.json",
+        "Hash":  "FA47E43F4ACB15AB019C31C0FF31116B6ED506FA05CCE854F431CAD6FFDA43E5"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\31.sent.json",
+        "Hash":  "F8ED15DDA36CE81C49B972640993D00E9185746134D0EDCA85B7155D2A2B9158"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\32.model.json",
+        "Hash":  "D992D74D138B2E2C120E7DE9ABAC6871CF2776BDE1B4BD79731622B2D99C453B"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\32.received.json",
+        "Hash":  "782337C8139D4B0C6CA237C99290563571BBB38C41EBC789262E4E03D403D120"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\32.request.json",
+        "Hash":  "A7D6AC2A281CBEA4269F1D969D7BAC4B0921A5092F990CF315BD7A4657B8F126"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\32.sent.json",
+        "Hash":  "782337C8139D4B0C6CA237C99290563571BBB38C41EBC789262E4E03D403D120"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\33.model.json",
+        "Hash":  "E6C2519FDCFEF8B392C859A5F2FA564E4E5BC32B67ED33B1678D5E6E5A71C66C"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\33.received.json",
+        "Hash":  "B8C1A6AF5C60EC456E425961937C675859599806385C0FD4C57B5FC476F10CB0"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\33.request.json",
+        "Hash":  "57FE46C29CE67FDAEA96401B1F990E696A20D212F99A6A28D1D17DD6B04F6E89"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\33.sent.json",
+        "Hash":  "B8C1A6AF5C60EC456E425961937C675859599806385C0FD4C57B5FC476F10CB0"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\34.model.json",
+        "Hash":  "68EBA9F55CA62BFA4FD1E04762C86B6011B832A8F837701C954C4AEB25894936"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\34.received.json",
+        "Hash":  "94710F72F09901A6F79A10C05C298304ACD23024C1441B36E65EBD541CB26638"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\34.request.json",
+        "Hash":  "8695389C4F784A67CDF56767041D13D9492448571AC8D786BBB38FF37382B229"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\34.sent.json",
+        "Hash":  "94710F72F09901A6F79A10C05C298304ACD23024C1441B36E65EBD541CB26638"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\35.model.json",
+        "Hash":  "31CF86D1D450C3043BC1096E68B9A69FA8F4761EF7EB80B34A3162D81B7453F1"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\35.received.json",
+        "Hash":  "272A647CF8A671F9439B955BFC282E6B7FA905131536D061F1759761C992E749"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\35.request.json",
+        "Hash":  "6B25055B9854B1541FC7BEEC5EE2CA2705B5D660DFC57F4C4854FBA383EA23BC"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\35.sent.json",
+        "Hash":  "272A647CF8A671F9439B955BFC282E6B7FA905131536D061F1759761C992E749"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\36.model.json",
+        "Hash":  "A87CB6C695695383EBEBEE72363BE23BA46291D241305B03F616C7DE7A81D1A5"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\36.received.json",
+        "Hash":  "5236128AE9696FB232B299D946871FB009CEE18306F7F5F1F117553A7677BB3C"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\36.request.json",
+        "Hash":  "3E089530E9CE48697F04C7B153EAE105D835BBD0744831CF63352700A41C4B46"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\36.sent.json",
+        "Hash":  "5236128AE9696FB232B299D946871FB009CEE18306F7F5F1F117553A7677BB3C"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\37.model.json",
+        "Hash":  "82B79682F81337590F1ADC71989DC972508E3D0E3163B41F393996724F6DCF62"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\37.received.json",
+        "Hash":  "1BF33774C8A829F7DA5323BC27D14B77D1D67C47B8B3877D7414F9291994F324"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\37.request.json",
+        "Hash":  "22C4DDA34FE1C85CD5F263853E64BA802511F5ADDB8BBAF3CD9E9CD3DDCF4CA9"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\37.sent.json",
+        "Hash":  "1BF33774C8A829F7DA5323BC27D14B77D1D67C47B8B3877D7414F9291994F324"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\38.model.json",
+        "Hash":  "710D8DFF4C10B5196AFC4E79EB0DC61ACCE7D9859BBFA73E0DAC79CC2FA97054"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\38.received.json",
+        "Hash":  "F3525813D84CF2DCD95E0A3B7A493124E93248F25FE0462387313EA0652DD882"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\38.request.json",
+        "Hash":  "A5401121BD1B082EF6BDA96F2F7568DFC0637944F40052ACD58CD6A146F5AC7C"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\38.sent.json",
+        "Hash":  "F3525813D84CF2DCD95E0A3B7A493124E93248F25FE0462387313EA0652DD882"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\39.model.json",
+        "Hash":  "C6EAFA978AB2C04C29E897F7819F28A0C6D69E2F040FD1DD79C6B103024EBF66"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\39.received.json",
+        "Hash":  "2F0565FA27E19170B420AE87875249E0BAFC0DF668D9108EC990D9F46B34DBAE"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\39.request.json",
+        "Hash":  "688FCBC91BF3E9DB3049456F0531D957BF699BDE437FFD9710B2F4821F6E4BE3"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\39.sent.json",
+        "Hash":  "2F0565FA27E19170B420AE87875249E0BAFC0DF668D9108EC990D9F46B34DBAE"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\4.model.json",
+        "Hash":  "3625C60FB0AA7752AA6E1B59ABD9DA3BD912D787C570E1DBF7CFA345693CDE23"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\4.received.json",
+        "Hash":  "34B099E5DECB0DCEA21E2B8677405CD05F75D6EFBA20EA37051F4E66F09AC405"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\4.request.json",
+        "Hash":  "9FD77842961ED2383900CCE50C170BC490C22B94CD2F7D8CD1761E60A6C714E9"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\4.sent.json",
+        "Hash":  "34B099E5DECB0DCEA21E2B8677405CD05F75D6EFBA20EA37051F4E66F09AC405"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\40.model.json",
+        "Hash":  "31CF86D1D450C3043BC1096E68B9A69FA8F4761EF7EB80B34A3162D81B7453F1"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\40.received.json",
+        "Hash":  "4357E12B567ACC02948F4D2AF3BDC3F4576263AD0B76B47DB499747963EE40B9"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\40.request.json",
+        "Hash":  "F27F578CD110A5D7BD3D22DEE4F88D18F4B236E0801ED19F62A7AC42AC34E981"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\40.sent.json",
+        "Hash":  "4357E12B567ACC02948F4D2AF3BDC3F4576263AD0B76B47DB499747963EE40B9"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\41.model.json",
+        "Hash":  "A87CB6C695695383EBEBEE72363BE23BA46291D241305B03F616C7DE7A81D1A5"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\41.received.json",
+        "Hash":  "7EB9B13D3C67CF2E34C7C825CF5512801D07F10123AD896FBB1F093E0BEBEAFE"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\41.request.json",
+        "Hash":  "EDEFC11182DC371E506570DD779C04C5CFA1F0EA91A8614FA725E36CED67D07D"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\41.sent.json",
+        "Hash":  "7EB9B13D3C67CF2E34C7C825CF5512801D07F10123AD896FBB1F093E0BEBEAFE"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\42.model.json",
+        "Hash":  "82B79682F81337590F1ADC71989DC972508E3D0E3163B41F393996724F6DCF62"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\42.received.json",
+        "Hash":  "6D6F9A143EC8905556627802766B6C9693A4174AF50407D936D1B0CC36082029"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\42.request.json",
+        "Hash":  "757D1C735BF1D28511049D6C680BA54350467C88DA9B52A1971CCAE9B374DCF7"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\42.sent.json",
+        "Hash":  "6D6F9A143EC8905556627802766B6C9693A4174AF50407D936D1B0CC36082029"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\43.model.json",
+        "Hash":  "710D8DFF4C10B5196AFC4E79EB0DC61ACCE7D9859BBFA73E0DAC79CC2FA97054"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\43.received.json",
+        "Hash":  "9F352F30895695CB47C764BAC882D0F68545930FA97D1FB80F6E1CE493B8051A"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\43.request.json",
+        "Hash":  "0E970A0CF8756560207A97858B7F7C3BB3B7D42BF51F18CD49B2D592893E41D8"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\43.sent.json",
+        "Hash":  "9F352F30895695CB47C764BAC882D0F68545930FA97D1FB80F6E1CE493B8051A"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\44.model.json",
+        "Hash":  "C6EAFA978AB2C04C29E897F7819F28A0C6D69E2F040FD1DD79C6B103024EBF66"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\44.received.json",
+        "Hash":  "F6D6EED2164D5EBC39FAB0E857290048D45E6A55FC905504FE7092F007BA9025"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\44.request.json",
+        "Hash":  "9410C482C67C4836E1D51DE539E3CCE8436F997B2B0DA72F9634287D138747AC"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\44.sent.json",
+        "Hash":  "F6D6EED2164D5EBC39FAB0E857290048D45E6A55FC905504FE7092F007BA9025"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\5.model.json",
+        "Hash":  "09C8C31740AE5CD02513FE2B1D52E9D5672EF3E05DF082285664468D00EC13A0"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\5.received.json",
+        "Hash":  "B6052301BACA5357A6E81A09B20016AF9DF3E2C56DF9E1B5B5753CC881B2EAF9"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\5.request.json",
+        "Hash":  "03661505B430076AA964569D9BCC1357BD6127FDBC302CDF370B23666D9350A3"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\5.sent.json",
+        "Hash":  "B6052301BACA5357A6E81A09B20016AF9DF3E2C56DF9E1B5B5753CC881B2EAF9"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\6.model.json",
+        "Hash":  "769E79AFB73FD7E2FE50154F7EAB87DE83A511A6A53B6FE877D44F787BB9B1A7"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\6.received.json",
+        "Hash":  "E4C26B2CD1EB7A37D7D75BEA83E436C71DC9E9E57325526A571F03B334B7426C"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\6.request.json",
+        "Hash":  "9F16E0DA82A96AD24A775F3992960F8B241FFC460BE0B0A1542F79098BB51021"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\6.sent.json",
+        "Hash":  "E4C26B2CD1EB7A37D7D75BEA83E436C71DC9E9E57325526A571F03B334B7426C"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\7.model.json",
+        "Hash":  "6E3A3FD8500573EC4E85262C23CFF1EE37C987DCD30422A6F3D1A1DD64C8D088"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\7.received.json",
+        "Hash":  "BD4B3434566D0F3DCF5819075094D20217D62DB9C8F4FF452980A37C8FECB2A8"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\7.request.json",
+        "Hash":  "1935F29A0283EB8D23D43B5AE6F49BD5B7903C524D881066A6F066CE9A2E3311"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\7.sent.json",
+        "Hash":  "BD4B3434566D0F3DCF5819075094D20217D62DB9C8F4FF452980A37C8FECB2A8"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\8.model.json",
+        "Hash":  "99218544D95018801700B6EDAF56DA870E8AF714C8E05D96A1299D177F4249D0"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\8.received.json",
+        "Hash":  "714AB9081C99430066EDE19A7DFB23E2A35B05F04F1FB76E2405701B8B76B8C2"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\8.request.json",
+        "Hash":  "9DAAA75A2DBC3FE2CC14AA2CAFD5AD185698C2AF3014041FAF546817CF4F4044"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\8.sent.json",
+        "Hash":  "714AB9081C99430066EDE19A7DFB23E2A35B05F04F1FB76E2405701B8B76B8C2"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\9.model.json",
+        "Hash":  "39F5DB66B5DA55880259232AAB1CC15F696A401AFD39FCA190EA3E925EEAFC99"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\9.received.json",
+        "Hash":  "D51E2E6AE12AA4256075AB2B09C87BDE0C6A377F4EBAB67CB1E377246B85ED15"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\9.request.json",
+        "Hash":  "CF397DC71942364221385B6F1FA0D664BA2C9E59D723DB69755499680652DBC4"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\9.sent.json",
+        "Hash":  "D51E2E6AE12AA4256075AB2B09C87BDE0C6A377F4EBAB67CB1E377246B85ED15"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\antes.json",
+        "Hash":  "AAC784BFC16BE4D7EDDD3B3BB0C70864D0F60A009B5A31AF390FB910BA053004"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\datos.sqlite",
+        "Hash":  "19A21490E9E0A6B2170AC7FB07B89529051FF28879237BBE90774255AAC09B47"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\init.json",
+        "Hash":  "639FF167AB83357E4BD882958221DB5D96FCA5C84769EA6CEA1BF497EEF3EE87"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\notify.request.json",
+        "Hash":  "59951CA0B212B103876FA23A9E58BCBBC8FBCC0120E3F5EE7214461E2BD1CD5E"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\run.json",
+        "Hash":  "1217645661A5BFB2EBC069D2008B289070CE8CF0473FDA27220B352628BA25CC"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\server.jsonl",
+        "Hash":  "7A7CC7C0997022D5DBB60338EF4D1C065FF5901859B259CBFF29A50C099C3463"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\evidencias\\20261215T010214663055Z\\verificacion.json",
+        "Hash":  "521E15E43A584C093885C19BFAF45BF5806EF9C944961884DE9F4F4985AC1040"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\fixtures\\casos.json",
+        "Hash":  "DCBA8271598FA71F423B44881B0FD36AA98D9A4A5EA134A98714D664130B44BB"
+    },
+    {
+        "Path":  "C:\\Users\\pc\\StatsHub-MCP\\research\\INV-04.2\\scripts\\banco.py",
+        "Hash":  "183A186D36AFB7E16E8B00154353C5531F42EAFA911C58D6680171CB01E1B129"
+    }
+]

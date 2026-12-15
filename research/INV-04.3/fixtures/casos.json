@@ -1,0 +1,11 @@
+{
+ "sintetico": true,
+ "errores": ["tool","protocol",400,429,503,"timeout","invalid"],
+ "versiones": [
+   {"valor":1,"nota":null,"extra":8},
+   {"valor":1,"nota":null,"extra":8},
+   {"valor":2,"nota":5},
+   {"nota":null},
+   {"valor":999,"base":1}
+ ]
+}

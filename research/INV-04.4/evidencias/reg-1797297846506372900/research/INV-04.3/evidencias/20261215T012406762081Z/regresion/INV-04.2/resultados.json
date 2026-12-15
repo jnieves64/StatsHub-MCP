@@ -1,0 +1,2104 @@
+{
+  "arquitectura": "A",
+  "sintetico": true,
+  "ejecucion": "20261215T012426596537Z",
+  "run": {
+    "antes": {
+      "main.py": "F3BF333519A300C58DD56A54B71A4F290B0B555EBC2DC74F774447E067135507",
+      "src/client.py": "A534D49B9EDF8FDD625540E4525133B3479BB00869C4ED8FB55FFF3367AD6CE0",
+      "src/auth.py": "D26627C62888FDA1953CA45DD1A2DC0F892E57CDFE36F99A08B55656999C20AF",
+      "src/storage.py": "ECC35D85191085863A245D6E5C9F029D8D62D85DEC635DE2B5DC67D9F2B9B22E",
+      "src/callback_server.py": "5E221080EE65361995B5C4EBB6E8295AD243D13BCC2B79A208EA098F2D376045",
+      "requirements.txt": "B910ACC94AA18484B8F6A2D8348BDE55B4A332D1B0B4090ECE2AB90DB3EF9353",
+      ".gitignore": "4988D84D73D6B2542D8E1DA035A46F0D1CA8E744D8E20F92D650E112BB270521"
+    },
+    "pid": 38140,
+    "inicio": "2026-12-15T01:24:26.619644+00:00",
+    "fixture_sha256": "e6b96157bafc23a6edaedda1c0335310c47db34c6d05d97c23351e64fc160b1c",
+    "python": "3.15.3 (tags/v3.15.3:3c3c05e, Dec  8 2026, 12:38:11) [MSC v.1952 64 bit (AMD64)]",
+    "mcp": "2.3.0",
+    "httpx2": "2.18.1",
+    "sqlite": "3.53.4",
+    "fin": "2026-12-15T01:24:27.835723+00:00",
+    "ms_ejecucion": 1239.1796000301838
+  },
+  "despues": {
+    "main.py": "F3BF333519A300C58DD56A54B71A4F290B0B555EBC2DC74F774447E067135507",
+    "src/client.py": "A534D49B9EDF8FDD625540E4525133B3479BB00869C4ED8FB55FFF3367AD6CE0",
+    "src/auth.py": "D26627C62888FDA1953CA45DD1A2DC0F892E57CDFE36F99A08B55656999C20AF",
+    "src/storage.py": "ECC35D85191085863A245D6E5C9F029D8D62D85DEC635DE2B5DC67D9F2B9B22E",
+    "src/callback_server.py": "5E221080EE65361995B5C4EBB6E8295AD243D13BCC2B79A208EA098F2D376045",
+    "requirements.txt": "B910ACC94AA18484B8F6A2D8348BDE55B4A332D1B0B4090ECE2AB90DB3EF9353",
+    ".gitignore": "4988D84D73D6B2542D8E1DA035A46F0D1CA8E744D8E20F92D650E112BB270521"
+  },
+  "resumen": {
+    "estado": "APROBADA",
+    "llamadas": 41,
+    "semantica": 41,
+    "canonicos": 41,
+    "cuerpos": 41,
+    "unicos": 43,
+    "ms_total_llamadas": 175.88139907456934,
+    "ms_media": 4.28979022133096,
+    "ms_ejecucion": 1239.1796000301838,
+    "pid_lector": 56584
+  },
+  "pruebas": [
+    {
+      "prueba": "PT-01",
+      "estado": "APROBADA",
+      "llamadas": 1,
+      "respuestas_revisadas": 1,
+      "esperados": 0,
+      "recibidos": 0,
+      "persistidos": 0,
+      "max_bytes": 617,
+      "ms_llamadas": 4.187
+    },
+    {
+      "prueba": "PT-02",
+      "estado": "APROBADA",
+      "llamadas": 1,
+      "respuestas_revisadas": 1,
+      "esperados": 2,
+      "recibidos": 2,
+      "persistidos": 2,
+      "max_bytes": 522,
+      "ms_llamadas": 4.56
+    },
+    {
+      "prueba": "PT-03",
+      "estado": "APROBADA",
+      "llamadas": 1,
+      "respuestas_revisadas": 1,
+      "esperados": 2,
+      "recibidos": 2,
+      "persistidos": 2,
+      "max_bytes": 522,
+      "ms_llamadas": 4.945
+    },
+    {
+      "prueba": "PT-04",
+      "estado": "APROBADA",
+      "llamadas": 1,
+      "respuestas_revisadas": 1,
+      "esperados": 2,
+      "recibidos": 2,
+      "persistidos": 2,
+      "max_bytes": 633,
+      "ms_llamadas": 3.917
+    },
+    {
+      "prueba": "PT-05",
+      "estado": "APROBADA",
+      "llamadas": 1,
+      "respuestas_revisadas": 1,
+      "esperados": 0,
+      "recibidos": 0,
+      "persistidos": 0,
+      "max_bytes": 109,
+      "ms_llamadas": 3.924
+    },
+    {
+      "prueba": "PT-06",
+      "estado": "APROBADA",
+      "llamadas": 1,
+      "respuestas_revisadas": 1,
+      "esperados": 2,
+      "recibidos": 2,
+      "persistidos": 2,
+      "max_bytes": 599,
+      "ms_llamadas": 3.954
+    },
+    {
+      "prueba": "PT-07",
+      "estado": "APROBADA",
+      "llamadas": 2,
+      "respuestas_revisadas": 2,
+      "esperados": 0,
+      "recibidos": 0,
+      "persistidos": 0,
+      "max_bytes": 76,
+      "ms_llamadas": 8.159
+    },
+    {
+      "prueba": "PT-08",
+      "estado": "APROBADA",
+      "llamadas": 3,
+      "respuestas_revisadas": 3,
+      "esperados": 0,
+      "recibidos": 0,
+      "persistidos": 0,
+      "max_bytes": 1000000,
+      "ms_llamadas": 20.542
+    },
+    {
+      "prueba": "PT-09",
+      "estado": "APROBADA",
+      "llamadas": 20,
+      "respuestas_revisadas": 20,
+      "esperados": 20,
+      "recibidos": 20,
+      "persistidos": 20,
+      "max_bytes": 311,
+      "ms_llamadas": 80.145
+    },
+    {
+      "prueba": "PT-10",
+      "estado": "APROBADA",
+      "llamadas": 5,
+      "respuestas_revisadas": 5,
+      "esperados": 15,
+      "recibidos": 15,
+      "persistidos": 15,
+      "max_bytes": 756,
+      "ms_llamadas": 21.049
+    },
+    {
+      "prueba": "PT-11",
+      "estado": "APROBADA",
+      "llamadas": 0,
+      "respuestas_revisadas": 41,
+      "esperados": 58,
+      "recibidos": 58,
+      "persistidos": 58,
+      "max_bytes": 1000000,
+      "ms_llamadas": 0
+    },
+    {
+      "prueba": "PT-12",
+      "estado": "APROBADA",
+      "llamadas": 5,
+      "respuestas_revisadas": 5,
+      "esperados": 15,
+      "recibidos": 15,
+      "persistidos": 15,
+      "max_bytes": 756,
+      "ms_llamadas": 20.5
+    }
+  ],
+  "consultas": [
+    {
+      "campos_sdk": [
+        "content",
+        "is_error"
+      ],
+      "categoria": "result",
+      "indice": 0,
+      "modelo": "CallToolResult",
+      "ms": 4.186700098216534,
+      "rpc": 4,
+      "utc": "2026-12-15T01:24:26.746378+00:00",
+      "arquitectura": "A",
+      "ejecucion": "20261215T012426596537Z",
+      "prueba": "PT-01",
+      "herramienta": "muestra",
+      "argumentos": {
+        "caso": "texto"
+      },
+      "bytes_esperados": 617,
+      "bytes_recibidos": 617,
+      "bytes_http_emitidos": 662,
+      "bytes_http_recibidos": 662,
+      "bytes_modelo": 617,
+      "bytes_http_identicos": true,
+      "sha256_http": "34b099e5decb0dcea21e2b8677405cd05f75d6efba20ea37051f4e66f09ac405",
+      "campos_esperados": [
+        "content",
+        "isError"
+      ],
+      "campos_recibidos": [
+        "content",
+        "isError"
+      ],
+      "registros_esperados": 0,
+      "registros_recibidos": 0,
+      "registros_persistidos": 0,
+      "diferencias": [],
+      "persistencia": true,
+      "semantica": true,
+      "json_normalizado": true,
+      "sha256": "891c8d520142994ae1ddff7382a0474762e12b72511e0184927cd4c39fec6696",
+      "sha256_esperado": "891c8d520142994ae1ddff7382a0474762e12b72511e0184927cd4c39fec6696",
+      "estado": "APROBADA"
+    },
+    {
+      "campos_sdk": [
+        "content",
+        "is_error",
+        "structured_content"
+      ],
+      "categoria": "result",
+      "indice": 1,
+      "modelo": "CallToolResult",
+      "ms": 4.560200031846762,
+      "rpc": 5,
+      "utc": "2026-12-15T01:24:26.759156+00:00",
+      "arquitectura": "A",
+      "ejecucion": "20261215T012426596537Z",
+      "prueba": "PT-02",
+      "herramienta": "muestra",
+      "argumentos": {
+        "caso": "2"
+      },
+      "bytes_esperados": 522,
+      "bytes_recibidos": 522,
+      "bytes_http_emitidos": 625,
+      "bytes_http_recibidos": 625,
+      "bytes_modelo": 522,
+      "bytes_http_identicos": true,
+      "sha256_http": "b6052301baca5357a6e81a09b20016af9df3e2c56df9e1b5b5753cc881b2eaf9",
+      "campos_esperados": [
+        "content",
+        "isError",
+        "structuredContent"
+      ],
+      "campos_recibidos": [
+        "content",
+        "structuredContent",
+        "isError"
+      ],
+      "registros_esperados": 2,
+      "registros_recibidos": 2,
+      "registros_persistidos": 2,
+      "diferencias": [],
+      "persistencia": true,
+      "semantica": true,
+      "json_normalizado": true,
+      "sha256": "f5ae47ff6a092c25f4f614e100a9e5188e04eed6bb6a79885d65e8916157fa7b",
+      "sha256_esperado": "f5ae47ff6a092c25f4f614e100a9e5188e04eed6bb6a79885d65e8916157fa7b",
+      "estado": "APROBADA"
+    },
+    {
+      "campos_sdk": [
+        "content",
+        "is_error",
+        "structured_content"
+      ],
+      "categoria": "result",
+      "indice": 2,
+      "modelo": "CallToolResult",
+      "ms": 4.945300053805113,
+      "rpc": 6,
+      "utc": "2026-12-15T01:24:26.772432+00:00",
+      "arquitectura": "A",
+      "ejecucion": "20261215T012426596537Z",
+      "prueba": "PT-03",
+      "herramienta": "muestra",
+      "argumentos": {
+        "caso": "3"
+      },
+      "bytes_esperados": 522,
+      "bytes_recibidos": 522,
+      "bytes_http_emitidos": 625,
+      "bytes_http_recibidos": 625,
+      "bytes_modelo": 522,
+      "bytes_http_identicos": true,
+      "sha256_http": "e4c26b2cd1eb7a37d7d75bea83e436c71dc9e9e57325526a571f03b334b7426c",
+      "campos_esperados": [
+        "content",
+        "isError",
+        "structuredContent"
+      ],
+      "campos_recibidos": [
+        "content",
+        "structuredContent",
+        "isError"
+      ],
+      "registros_esperados": 2,
+      "registros_recibidos": 2,
+      "registros_persistidos": 2,
+      "diferencias": [],
+      "persistencia": true,
+      "semantica": true,
+      "json_normalizado": true,
+      "sha256": "deb3bab97631e6d09ec3968f94de50f8b2c57c01eebb2ca6e9185eb3fc9da10e",
+      "sha256_esperado": "deb3bab97631e6d09ec3968f94de50f8b2c57c01eebb2ca6e9185eb3fc9da10e",
+      "estado": "APROBADA"
+    },
+    {
+      "campos_sdk": [
+        "content",
+        "is_error",
+        "structured_content"
+      ],
+      "categoria": "result",
+      "indice": 3,
+      "modelo": "CallToolResult",
+      "ms": 3.9170999079942703,
+      "rpc": 7,
+      "utc": "2026-12-15T01:24:26.784782+00:00",
+      "arquitectura": "A",
+      "ejecucion": "20261215T012426596537Z",
+      "prueba": "PT-04",
+      "herramienta": "muestra",
+      "argumentos": {
+        "caso": "4"
+      },
+      "bytes_esperados": 633,
+      "bytes_recibidos": 633,
+      "bytes_http_emitidos": 749,
+      "bytes_http_recibidos": 749,
+      "bytes_modelo": 633,
+      "bytes_http_identicos": true,
+      "sha256_http": "bd4b3434566d0f3dcf5819075094d20217d62db9c8f4ff452980a37c8fecb2a8",
+      "campos_esperados": [
+        "content",
+        "isError",
+        "structuredContent"
+      ],
+      "campos_recibidos": [
+        "content",
+        "structuredContent",
+        "isError"
+      ],
+      "registros_esperados": 2,
+      "registros_recibidos": 2,
+      "registros_persistidos": 2,
+      "diferencias": [],
+      "persistencia": true,
+      "semantica": true,
+      "json_normalizado": true,
+      "sha256": "4432200b78c29aaf52cb4e17529a4b50a731803c97cfbcb1f214e981c5c99fdf",
+      "sha256_esperado": "4432200b78c29aaf52cb4e17529a4b50a731803c97cfbcb1f214e981c5c99fdf",
+      "estado": "APROBADA"
+    },
+    {
+      "campos_sdk": [
+        "content",
+        "is_error"
+      ],
+      "categoria": "result",
+      "indice": 4,
+      "modelo": "CallToolResult",
+      "ms": 3.923799842596054,
+      "rpc": 8,
+      "utc": "2026-12-15T01:24:26.796726+00:00",
+      "arquitectura": "A",
+      "ejecucion": "20261215T012426596537Z",
+      "prueba": "PT-05",
+      "herramienta": "muestra",
+      "argumentos": {
+        "caso": "unicode"
+      },
+      "bytes_esperados": 109,
+      "bytes_recibidos": 109,
+      "bytes_http_emitidos": 154,
+      "bytes_http_recibidos": 154,
+      "bytes_modelo": 109,
+      "bytes_http_identicos": true,
+      "sha256_http": "714ab9081c99430066ede19a7dfb23e2a35b05f04f1fb76e2405701b8b76b8c2",
+      "campos_esperados": [
+        "content",
+        "isError"
+      ],
+      "campos_recibidos": [
+        "content",
+        "isError"
+      ],
+      "registros_esperados": 0,
+      "registros_recibidos": 0,
+      "registros_persistidos": 0,
+      "diferencias": [],
+      "persistencia": true,
+      "semantica": true,
+      "json_normalizado": true,
+      "sha256": "2b8532bc4cd69e27a626025184ea50ac7c1472d005ec8b78957d1c9b7b21cd3c",
+      "sha256_esperado": "2b8532bc4cd69e27a626025184ea50ac7c1472d005ec8b78957d1c9b7b21cd3c",
+      "estado": "APROBADA"
+    },
+    {
+      "campos_sdk": [
+        "content",
+        "is_error",
+        "meta",
+        "structured_content"
+      ],
+      "categoria": "result",
+      "indice": 5,
+      "modelo": "CallToolResult",
+      "ms": 3.95399983972311,
+      "rpc": 9,
+      "utc": "2026-12-15T01:24:26.810424+00:00",
+      "arquitectura": "A",
+      "ejecucion": "20261215T012426596537Z",
+      "prueba": "PT-06",
+      "herramienta": "muestra",
+      "argumentos": {
+        "caso": "6"
+      },
+      "bytes_esperados": 599,
+      "bytes_recibidos": 599,
+      "bytes_http_emitidos": 710,
+      "bytes_http_recibidos": 710,
+      "bytes_modelo": 599,
+      "bytes_http_identicos": true,
+      "sha256_http": "d51e2e6ae12aa4256075ab2b09c87bde0c6a377f4ebab67cb1e377246b85ed15",
+      "campos_esperados": [
+        "content",
+        "isError",
+        "structuredContent",
+        "_meta"
+      ],
+      "campos_recibidos": [
+        "_meta",
+        "content",
+        "structuredContent",
+        "isError"
+      ],
+      "registros_esperados": 2,
+      "registros_recibidos": 2,
+      "registros_persistidos": 2,
+      "diferencias": [],
+      "persistencia": true,
+      "semantica": true,
+      "json_normalizado": true,
+      "sha256": "3c2fed21b84e49bf5013b8c1c18172219ec233dcd76f9ca7b0084b8db77a44cb",
+      "sha256_esperado": "3c2fed21b84e49bf5013b8c1c18172219ec233dcd76f9ca7b0084b8db77a44cb",
+      "estado": "APROBADA"
+    },
+    {
+      "campos_sdk": [
+        "content",
+        "is_error"
+      ],
+      "categoria": "isError",
+      "indice": 6,
+      "modelo": "CallToolResult",
+      "ms": 3.9385000709444284,
+      "rpc": 10,
+      "utc": "2026-12-15T01:24:26.823372+00:00",
+      "arquitectura": "A",
+      "ejecucion": "20261215T012426596537Z",
+      "prueba": "PT-07",
+      "herramienta": "muestra",
+      "argumentos": {
+        "caso": "rechazo"
+      },
+      "bytes_esperados": 72,
+      "bytes_recibidos": 72,
+      "bytes_http_emitidos": 118,
+      "bytes_http_recibidos": 118,
+      "bytes_modelo": 72,
+      "bytes_http_identicos": true,
+      "sha256_http": "1d597e509e7bc11294818b74e2df2c6aad6beba02e510606ef0ed199ff7e50ef",
+      "campos_esperados": [
+        "content",
+        "isError"
+      ],
+      "campos_recibidos": [
+        "content",
+        "isError"
+      ],
+      "registros_esperados": 0,
+      "registros_recibidos": 0,
+      "registros_persistidos": 0,
+      "diferencias": [],
+      "persistencia": true,
+      "semantica": true,
+      "json_normalizado": true,
+      "sha256": "415f67145041e51b902cd0cad179ccd5826045c40d55ea012ebb287ecb060c5d",
+      "sha256_esperado": "415f67145041e51b902cd0cad179ccd5826045c40d55ea012ebb287ecb060c5d",
+      "estado": "APROBADA"
+    },
+    {
+      "campos_sdk": [
+        "code",
+        "data",
+        "message"
+      ],
+      "categoria": "MCPError",
+      "indice": 7,
+      "modelo": "ErrorData",
+      "ms": 4.220499889925122,
+      "rpc": 11,
+      "utc": "2026-12-15T01:24:26.834965+00:00",
+      "arquitectura": "A",
+      "ejecucion": "20261215T012426596537Z",
+      "prueba": "PT-07",
+      "herramienta": "inexistente",
+      "argumentos": {
+        "caso": "protocolo"
+      },
+      "bytes_esperados": 76,
+      "bytes_recibidos": 76,
+      "bytes_http_emitidos": 121,
+      "bytes_http_recibidos": 121,
+      "bytes_modelo": 76,
+      "bytes_http_identicos": true,
+      "sha256_http": "238933f01b1da088df89ebea34380bcb25090ef35e2f4e2d0b703d8c4fd77f53",
+      "campos_esperados": [
+        "code",
+        "message",
+        "data"
+      ],
+      "campos_recibidos": [
+        "code",
+        "message",
+        "data"
+      ],
+      "registros_esperados": 0,
+      "registros_recibidos": 0,
+      "registros_persistidos": 0,
+      "diferencias": [],
+      "persistencia": true,
+      "semantica": true,
+      "json_normalizado": true,
+      "sha256": "15845d1682979953e9d6406d1961d86c60e044afb442b47acb335e0ff73ae753",
+      "sha256_esperado": "15845d1682979953e9d6406d1961d86c60e044afb442b47acb335e0ff73ae753",
+      "estado": "APROBADA"
+    },
+    {
+      "campos_sdk": [
+        "content",
+        "is_error"
+      ],
+      "categoria": "result",
+      "indice": 8,
+      "modelo": "CallToolResult",
+      "ms": 4.095999989658594,
+      "rpc": 12,
+      "utc": "2026-12-15T01:24:26.848030+00:00",
+      "arquitectura": "A",
+      "ejecucion": "20261215T012426596537Z",
+      "prueba": "PT-08",
+      "herramienta": "muestra",
+      "argumentos": {
+        "caso": "10000"
+      },
+      "bytes_esperados": 10000,
+      "bytes_recibidos": 10000,
+      "bytes_http_emitidos": 10046,
+      "bytes_http_recibidos": 10046,
+      "bytes_modelo": 10000,
+      "bytes_http_identicos": true,
+      "sha256_http": "7378c9099790f873a30b4a256922a2efc63b47a447a6f61ec5663a9fb37d462f",
+      "campos_esperados": [
+        "content",
+        "isError"
+      ],
+      "campos_recibidos": [
+        "content",
+        "isError"
+      ],
+      "registros_esperados": 0,
+      "registros_recibidos": 0,
+      "registros_persistidos": 0,
+      "diferencias": [],
+      "persistencia": true,
+      "semantica": true,
+      "json_normalizado": true,
+      "sha256": "cf3c8db8104f1640473a9bfa09f21870483e72c9b74a0eb7703ece744c42b01c",
+      "sha256_esperado": "cf3c8db8104f1640473a9bfa09f21870483e72c9b74a0eb7703ece744c42b01c",
+      "estado": "APROBADA"
+    },
+    {
+      "campos_sdk": [
+        "content",
+        "is_error"
+      ],
+      "categoria": "result",
+      "indice": 9,
+      "modelo": "CallToolResult",
+      "ms": 4.3310001492500305,
+      "rpc": 13,
+      "utc": "2026-12-15T01:24:26.860245+00:00",
+      "arquitectura": "A",
+      "ejecucion": "20261215T012426596537Z",
+      "prueba": "PT-08",
+      "herramienta": "muestra",
+      "argumentos": {
+        "caso": "100000"
+      },
+      "bytes_esperados": 100000,
+      "bytes_recibidos": 100000,
+      "bytes_http_emitidos": 100046,
+      "bytes_http_recibidos": 100046,
+      "bytes_modelo": 100000,
+      "bytes_http_identicos": true,
+      "sha256_http": "bef9a22234d491393e82f0dc98bea38bfc30b3f8841540e4ff7bfbd946d3256d",
+      "campos_esperados": [
+        "content",
+        "isError"
+      ],
+      "campos_recibidos": [
+        "content",
+        "isError"
+      ],
+      "registros_esperados": 0,
+      "registros_recibidos": 0,
+      "registros_persistidos": 0,
+      "diferencias": [],
+      "persistencia": true,
+      "semantica": true,
+      "json_normalizado": true,
+      "sha256": "043b31a44d6dfa559c584763e696b2892810bc3950bbf98b7149cf2938908b69",
+      "sha256_esperado": "043b31a44d6dfa559c584763e696b2892810bc3950bbf98b7149cf2938908b69",
+      "estado": "APROBADA"
+    },
+    {
+      "campos_sdk": [
+        "content",
+        "is_error"
+      ],
+      "categoria": "result",
+      "indice": 10,
+      "modelo": "CallToolResult",
+      "ms": 12.115000048652291,
+      "rpc": 14,
+      "utc": "2026-12-15T01:24:26.873175+00:00",
+      "arquitectura": "A",
+      "ejecucion": "20261215T012426596537Z",
+      "prueba": "PT-08",
+      "herramienta": "muestra",
+      "argumentos": {
+        "caso": "1000000"
+      },
+      "bytes_esperados": 1000000,
+      "bytes_recibidos": 1000000,
+      "bytes_http_emitidos": 1000046,
+      "bytes_http_recibidos": 1000046,
+      "bytes_modelo": 1000000,
+      "bytes_http_identicos": true,
+      "sha256_http": "69687c9a612b7f061ae090897379d638631972b1df0d2dc622685c7be5263a22",
+      "campos_esperados": [
+        "content",
+        "isError"
+      ],
+      "campos_recibidos": [
+        "content",
+        "isError"
+      ],
+      "registros_esperados": 0,
+      "registros_recibidos": 0,
+      "registros_persistidos": 0,
+      "diferencias": [],
+      "persistencia": true,
+      "semantica": true,
+      "json_normalizado": true,
+      "sha256": "6e8c2cb0b563952c81c2502849f19526ee5f380193f20aea9d28b28875eb7a08",
+      "sha256_esperado": "6e8c2cb0b563952c81c2502849f19526ee5f380193f20aea9d28b28875eb7a08",
+      "estado": "APROBADA"
+    },
+    {
+      "campos_sdk": [
+        "content",
+        "is_error",
+        "structured_content"
+      ],
+      "categoria": "result",
+      "indice": 11,
+      "modelo": "CallToolResult",
+      "ms": 4.212199943140149,
+      "rpc": 15,
+      "utc": "2026-12-15T01:24:26.944010+00:00",
+      "arquitectura": "A",
+      "ejecucion": "20261215T012426596537Z",
+      "prueba": "PT-09",
+      "herramienta": "muestra",
+      "argumentos": {
+        "caso": "s0"
+      },
+      "bytes_esperados": 308,
+      "bytes_recibidos": 308,
+      "bytes_http_emitidos": 384,
+      "bytes_http_recibidos": 384,
+      "bytes_modelo": 308,
+      "bytes_http_identicos": true,
+      "sha256_http": "54e126d6cffee4ccfdca39adaf44d4792ebf9991207ab6babc53afda712ee7d3",
+      "campos_esperados": [
+        "content",
+        "isError",
+        "structuredContent"
+      ],
+      "campos_recibidos": [
+        "content",
+        "structuredContent",
+        "isError"
+      ],
+      "registros_esperados": 1,
+      "registros_recibidos": 1,
+      "registros_persistidos": 1,
+      "diferencias": [],
+      "persistencia": true,
+      "semantica": true,
+      "json_normalizado": true,
+      "sha256": "bacc0d3ffd52d9c93fb3687e6dcd14b53da9348d639479c034e12aebc6dc0513",
+      "sha256_esperado": "bacc0d3ffd52d9c93fb3687e6dcd14b53da9348d639479c034e12aebc6dc0513",
+      "estado": "APROBADA"
+    },
+    {
+      "campos_sdk": [
+        "content",
+        "is_error",
+        "structured_content"
+      ],
+      "categoria": "result",
+      "indice": 12,
+      "modelo": "CallToolResult",
+      "ms": 4.376099910587072,
+      "rpc": 16,
+      "utc": "2026-12-15T01:24:26.957582+00:00",
+      "arquitectura": "A",
+      "ejecucion": "20261215T012426596537Z",
+      "prueba": "PT-09",
+      "herramienta": "muestra",
+      "argumentos": {
+        "caso": "s1"
+      },
+      "bytes_esperados": 298,
+      "bytes_recibidos": 298,
+      "bytes_http_emitidos": 372,
+      "bytes_http_recibidos": 372,
+      "bytes_modelo": 298,
+      "bytes_http_identicos": true,
+      "sha256_http": "c0020c24696755cef8ed35eff4d1459c4625bfeeb173c79f7afb1e7633a9e644",
+      "campos_esperados": [
+        "content",
+        "isError",
+        "structuredContent"
+      ],
+      "campos_recibidos": [
+        "content",
+        "structuredContent",
+        "isError"
+      ],
+      "registros_esperados": 1,
+      "registros_recibidos": 1,
+      "registros_persistidos": 1,
+      "diferencias": [],
+      "persistencia": true,
+      "semantica": true,
+      "json_normalizado": true,
+      "sha256": "7fe8c30cce4b14c49b3e07b3e0a6de8748896cb5918bfc80b08b89bc9abf9099",
+      "sha256_esperado": "7fe8c30cce4b14c49b3e07b3e0a6de8748896cb5918bfc80b08b89bc9abf9099",
+      "estado": "APROBADA"
+    },
+    {
+      "campos_sdk": [
+        "content",
+        "is_error",
+        "structured_content"
+      ],
+      "categoria": "result",
+      "indice": 13,
+      "modelo": "CallToolResult",
+      "ms": 4.726500017568469,
+      "rpc": 17,
+      "utc": "2026-12-15T01:24:26.971965+00:00",
+      "arquitectura": "A",
+      "ejecucion": "20261215T012426596537Z",
+      "prueba": "PT-09",
+      "herramienta": "muestra",
+      "argumentos": {
+        "caso": "s2"
+      },
+      "bytes_esperados": 309,
+      "bytes_recibidos": 309,
+      "bytes_http_emitidos": 385,
+      "bytes_http_recibidos": 385,
+      "bytes_modelo": 309,
+      "bytes_http_identicos": true,
+      "sha256_http": "2c343e82bd739c1aad51d9a0cffe5f09d27c8788fd2a73d4818a67ff33e1e8cc",
+      "campos_esperados": [
+        "content",
+        "isError",
+        "structuredContent"
+      ],
+      "campos_recibidos": [
+        "content",
+        "structuredContent",
+        "isError"
+      ],
+      "registros_esperados": 1,
+      "registros_recibidos": 1,
+      "registros_persistidos": 1,
+      "diferencias": [],
+      "persistencia": true,
+      "semantica": true,
+      "json_normalizado": true,
+      "sha256": "32cffb8eb5cd1d94a52b84deb9d419cf169ffb008e39c5caf32cb9e7b89c5528",
+      "sha256_esperado": "32cffb8eb5cd1d94a52b84deb9d419cf169ffb008e39c5caf32cb9e7b89c5528",
+      "estado": "APROBADA"
+    },
+    {
+      "campos_sdk": [
+        "content",
+        "is_error",
+        "structured_content"
+      ],
+      "categoria": "result",
+      "indice": 14,
+      "modelo": "CallToolResult",
+      "ms": 3.7861999589949846,
+      "rpc": 18,
+      "utc": "2026-12-15T01:24:26.985926+00:00",
+      "arquitectura": "A",
+      "ejecucion": "20261215T012426596537Z",
+      "prueba": "PT-09",
+      "herramienta": "muestra",
+      "argumentos": {
+        "caso": "s3"
+      },
+      "bytes_esperados": 298,
+      "bytes_recibidos": 298,
+      "bytes_http_emitidos": 372,
+      "bytes_http_recibidos": 372,
+      "bytes_modelo": 298,
+      "bytes_http_identicos": true,
+      "sha256_http": "87916c1163f521bfe5ef653a10002fa7142353e2e37857c947196465d1273854",
+      "campos_esperados": [
+        "content",
+        "isError",
+        "structuredContent"
+      ],
+      "campos_recibidos": [
+        "content",
+        "structuredContent",
+        "isError"
+      ],
+      "registros_esperados": 1,
+      "registros_recibidos": 1,
+      "registros_persistidos": 1,
+      "diferencias": [],
+      "persistencia": true,
+      "semantica": true,
+      "json_normalizado": true,
+      "sha256": "f532e189e0bdc8720f95726ab7a5da7f30b3965baaf5e24bd04f35ec39a976ec",
+      "sha256_esperado": "f532e189e0bdc8720f95726ab7a5da7f30b3965baaf5e24bd04f35ec39a976ec",
+      "estado": "APROBADA"
+    },
+    {
+      "campos_sdk": [
+        "content",
+        "is_error",
+        "structured_content"
+      ],
+      "categoria": "result",
+      "indice": 15,
+      "modelo": "CallToolResult",
+      "ms": 3.7673001643270254,
+      "rpc": 19,
+      "utc": "2026-12-15T01:24:26.998472+00:00",
+      "arquitectura": "A",
+      "ejecucion": "20261215T012426596537Z",
+      "prueba": "PT-09",
+      "herramienta": "muestra",
+      "argumentos": {
+        "caso": "s4"
+      },
+      "bytes_esperados": 308,
+      "bytes_recibidos": 308,
+      "bytes_http_emitidos": 384,
+      "bytes_http_recibidos": 384,
+      "bytes_modelo": 308,
+      "bytes_http_identicos": true,
+      "sha256_http": "297a3b7431a19e4544f651b715e3940e0e0dc66b97cf39b54b29e2b7b09608da",
+      "campos_esperados": [
+        "content",
+        "isError",
+        "structuredContent"
+      ],
+      "campos_recibidos": [
+        "content",
+        "structuredContent",
+        "isError"
+      ],
+      "registros_esperados": 1,
+      "registros_recibidos": 1,
+      "registros_persistidos": 1,
+      "diferencias": [],
+      "persistencia": true,
+      "semantica": true,
+      "json_normalizado": true,
+      "sha256": "6b9c6e16416d92f3d4b1ed70df51696ee9717ad13b99b50da8b4cb6546293a1c",
+      "sha256_esperado": "6b9c6e16416d92f3d4b1ed70df51696ee9717ad13b99b50da8b4cb6546293a1c",
+      "estado": "APROBADA"
+    },
+    {
+      "campos_sdk": [
+        "content",
+        "is_error",
+        "structured_content"
+      ],
+      "categoria": "result",
+      "indice": 16,
+      "modelo": "CallToolResult",
+      "ms": 3.859099932014942,
+      "rpc": 20,
+      "utc": "2026-12-15T01:24:27.011846+00:00",
+      "arquitectura": "A",
+      "ejecucion": "20261215T012426596537Z",
+      "prueba": "PT-09",
+      "herramienta": "muestra",
+      "argumentos": {
+        "caso": "s5"
+      },
+      "bytes_esperados": 298,
+      "bytes_recibidos": 298,
+      "bytes_http_emitidos": 372,
+      "bytes_http_recibidos": 372,
+      "bytes_modelo": 298,
+      "bytes_http_identicos": true,
+      "sha256_http": "4687afa1aadc8884aaaca6475b0911e576d15ad26feb0384c3cb43a29c112df0",
+      "campos_esperados": [
+        "content",
+        "isError",
+        "structuredContent"
+      ],
+      "campos_recibidos": [
+        "content",
+        "structuredContent",
+        "isError"
+      ],
+      "registros_esperados": 1,
+      "registros_recibidos": 1,
+      "registros_persistidos": 1,
+      "diferencias": [],
+      "persistencia": true,
+      "semantica": true,
+      "json_normalizado": true,
+      "sha256": "8c6f54c3af912522eaef6e48e1879d8d64f1adf03b2ad575864a5a82f94d4c55",
+      "sha256_esperado": "8c6f54c3af912522eaef6e48e1879d8d64f1adf03b2ad575864a5a82f94d4c55",
+      "estado": "APROBADA"
+    },
+    {
+      "campos_sdk": [
+        "content",
+        "is_error",
+        "structured_content"
+      ],
+      "categoria": "result",
+      "indice": 17,
+      "modelo": "CallToolResult",
+      "ms": 3.892200067639351,
+      "rpc": 21,
+      "utc": "2026-12-15T01:24:27.025320+00:00",
+      "arquitectura": "A",
+      "ejecucion": "20261215T012426596537Z",
+      "prueba": "PT-09",
+      "herramienta": "muestra",
+      "argumentos": {
+        "caso": "s6"
+      },
+      "bytes_esperados": 309,
+      "bytes_recibidos": 309,
+      "bytes_http_emitidos": 385,
+      "bytes_http_recibidos": 385,
+      "bytes_modelo": 309,
+      "bytes_http_identicos": true,
+      "sha256_http": "d6b2e67a27da53ed0cdd5f63e1785516ab65c21441051c36ef20cd547c25e53f",
+      "campos_esperados": [
+        "content",
+        "isError",
+        "structuredContent"
+      ],
+      "campos_recibidos": [
+        "content",
+        "structuredContent",
+        "isError"
+      ],
+      "registros_esperados": 1,
+      "registros_recibidos": 1,
+      "registros_persistidos": 1,
+      "diferencias": [],
+      "persistencia": true,
+      "semantica": true,
+      "json_normalizado": true,
+      "sha256": "fc63d38faadc952b689bba27dadb1541a8e9a1bd3581b47bb51dafbb58df4e57",
+      "sha256_esperado": "fc63d38faadc952b689bba27dadb1541a8e9a1bd3581b47bb51dafbb58df4e57",
+      "estado": "APROBADA"
+    },
+    {
+      "campos_sdk": [
+        "content",
+        "is_error",
+        "structured_content"
+      ],
+      "categoria": "result",
+      "indice": 18,
+      "modelo": "CallToolResult",
+      "ms": 4.606299800798297,
+      "rpc": 22,
+      "utc": "2026-12-15T01:24:27.038068+00:00",
+      "arquitectura": "A",
+      "ejecucion": "20261215T012426596537Z",
+      "prueba": "PT-09",
+      "herramienta": "muestra",
+      "argumentos": {
+        "caso": "s7"
+      },
+      "bytes_esperados": 298,
+      "bytes_recibidos": 298,
+      "bytes_http_emitidos": 372,
+      "bytes_http_recibidos": 372,
+      "bytes_modelo": 298,
+      "bytes_http_identicos": true,
+      "sha256_http": "33d8a24d4d1c519b2798551f8a5cad8d79b66754b4c197323c4c7d2f9ab3e09d",
+      "campos_esperados": [
+        "content",
+        "isError",
+        "structuredContent"
+      ],
+      "campos_recibidos": [
+        "content",
+        "structuredContent",
+        "isError"
+      ],
+      "registros_esperados": 1,
+      "registros_recibidos": 1,
+      "registros_persistidos": 1,
+      "diferencias": [],
+      "persistencia": true,
+      "semantica": true,
+      "json_normalizado": true,
+      "sha256": "f662111ea2565a17cdf3bbe15f0ba4e19668e8506a3222374154dc0592c9f67a",
+      "sha256_esperado": "f662111ea2565a17cdf3bbe15f0ba4e19668e8506a3222374154dc0592c9f67a",
+      "estado": "APROBADA"
+    },
+    {
+      "campos_sdk": [
+        "content",
+        "is_error",
+        "structured_content"
+      ],
+      "categoria": "result",
+      "indice": 19,
+      "modelo": "CallToolResult",
+      "ms": 4.023699788376689,
+      "rpc": 23,
+      "utc": "2026-12-15T01:24:27.051120+00:00",
+      "arquitectura": "A",
+      "ejecucion": "20261215T012426596537Z",
+      "prueba": "PT-09",
+      "herramienta": "muestra",
+      "argumentos": {
+        "caso": "s8"
+      },
+      "bytes_esperados": 308,
+      "bytes_recibidos": 308,
+      "bytes_http_emitidos": 384,
+      "bytes_http_recibidos": 384,
+      "bytes_modelo": 308,
+      "bytes_http_identicos": true,
+      "sha256_http": "60dc0117e3a4bbe4f7dccb1eb8dd051fddf303d1be0ccaaed5a75c5f2973679e",
+      "campos_esperados": [
+        "content",
+        "isError",
+        "structuredContent"
+      ],
+      "campos_recibidos": [
+        "content",
+        "structuredContent",
+        "isError"
+      ],
+      "registros_esperados": 1,
+      "registros_recibidos": 1,
+      "registros_persistidos": 1,
+      "diferencias": [],
+      "persistencia": true,
+      "semantica": true,
+      "json_normalizado": true,
+      "sha256": "3b7783e2f0911c124d8a3244961debe90feb8cc3a15a47044d303b34c72a7bf5",
+      "sha256_esperado": "3b7783e2f0911c124d8a3244961debe90feb8cc3a15a47044d303b34c72a7bf5",
+      "estado": "APROBADA"
+    },
+    {
+      "campos_sdk": [
+        "content",
+        "is_error",
+        "structured_content"
+      ],
+      "categoria": "result",
+      "indice": 20,
+      "modelo": "CallToolResult",
+      "ms": 3.8454998284578323,
+      "rpc": 24,
+      "utc": "2026-12-15T01:24:27.063667+00:00",
+      "arquitectura": "A",
+      "ejecucion": "20261215T012426596537Z",
+      "prueba": "PT-09",
+      "herramienta": "muestra",
+      "argumentos": {
+        "caso": "s9"
+      },
+      "bytes_esperados": 298,
+      "bytes_recibidos": 298,
+      "bytes_http_emitidos": 372,
+      "bytes_http_recibidos": 372,
+      "bytes_modelo": 298,
+      "bytes_http_identicos": true,
+      "sha256_http": "be373d8de9820e430594067af49d9eabaf536bffbf5ffa6845dbeb94f0ec9a06",
+      "campos_esperados": [
+        "content",
+        "isError",
+        "structuredContent"
+      ],
+      "campos_recibidos": [
+        "content",
+        "structuredContent",
+        "isError"
+      ],
+      "registros_esperados": 1,
+      "registros_recibidos": 1,
+      "registros_persistidos": 1,
+      "diferencias": [],
+      "persistencia": true,
+      "semantica": true,
+      "json_normalizado": true,
+      "sha256": "051b14ba2a464b903e38806ac31d2306dcace4f7127a5d49b20b95712f8b9906",
+      "sha256_esperado": "051b14ba2a464b903e38806ac31d2306dcace4f7127a5d49b20b95712f8b9906",
+      "estado": "APROBADA"
+    },
+    {
+      "campos_sdk": [
+        "content",
+        "is_error",
+        "structured_content"
+      ],
+      "categoria": "result",
+      "indice": 21,
+      "modelo": "CallToolResult",
+      "ms": 3.88780003413558,
+      "rpc": 25,
+      "utc": "2026-12-15T01:24:27.076939+00:00",
+      "arquitectura": "A",
+      "ejecucion": "20261215T012426596537Z",
+      "prueba": "PT-09",
+      "herramienta": "muestra",
+      "argumentos": {
+        "caso": "s10"
+      },
+      "bytes_esperados": 311,
+      "bytes_recibidos": 311,
+      "bytes_http_emitidos": 387,
+      "bytes_http_recibidos": 387,
+      "bytes_modelo": 311,
+      "bytes_http_identicos": true,
+      "sha256_http": "11e33df0df6d8ddcf85f65365c9f50d30196e3a668e2634c6fbbf124732ac561",
+      "campos_esperados": [
+        "content",
+        "isError",
+        "structuredContent"
+      ],
+      "campos_recibidos": [
+        "content",
+        "structuredContent",
+        "isError"
+      ],
+      "registros_esperados": 1,
+      "registros_recibidos": 1,
+      "registros_persistidos": 1,
+      "diferencias": [],
+      "persistencia": true,
+      "semantica": true,
+      "json_normalizado": true,
+      "sha256": "3fb17b8e3f315ee3eb185910659cf7ba4cdeebd176ddf42b3f4ea55090cd7a35",
+      "sha256_esperado": "3fb17b8e3f315ee3eb185910659cf7ba4cdeebd176ddf42b3f4ea55090cd7a35",
+      "estado": "APROBADA"
+    },
+    {
+      "campos_sdk": [
+        "content",
+        "is_error",
+        "structured_content"
+      ],
+      "categoria": "result",
+      "indice": 22,
+      "modelo": "CallToolResult",
+      "ms": 4.0008001960814,
+      "rpc": 26,
+      "utc": "2026-12-15T01:24:27.090044+00:00",
+      "arquitectura": "A",
+      "ejecucion": "20261215T012426596537Z",
+      "prueba": "PT-09",
+      "herramienta": "muestra",
+      "argumentos": {
+        "caso": "s11"
+      },
+      "bytes_esperados": 300,
+      "bytes_recibidos": 300,
+      "bytes_http_emitidos": 374,
+      "bytes_http_recibidos": 374,
+      "bytes_modelo": 300,
+      "bytes_http_identicos": true,
+      "sha256_http": "9512d2aedb4f29d1c15faf0a6508500d4738680aa3022c6ea7aa7250ecf2dd39",
+      "campos_esperados": [
+        "content",
+        "isError",
+        "structuredContent"
+      ],
+      "campos_recibidos": [
+        "content",
+        "structuredContent",
+        "isError"
+      ],
+      "registros_esperados": 1,
+      "registros_recibidos": 1,
+      "registros_persistidos": 1,
+      "diferencias": [],
+      "persistencia": true,
+      "semantica": true,
+      "json_normalizado": true,
+      "sha256": "755b829f20131b719c49924558bdbdfc5387b00df531fe9a3dfa4f740ba3ac83",
+      "sha256_esperado": "755b829f20131b719c49924558bdbdfc5387b00df531fe9a3dfa4f740ba3ac83",
+      "estado": "APROBADA"
+    },
+    {
+      "campos_sdk": [
+        "content",
+        "is_error",
+        "structured_content"
+      ],
+      "categoria": "result",
+      "indice": 23,
+      "modelo": "CallToolResult",
+      "ms": 3.7535999435931444,
+      "rpc": 27,
+      "utc": "2026-12-15T01:24:27.102680+00:00",
+      "arquitectura": "A",
+      "ejecucion": "20261215T012426596537Z",
+      "prueba": "PT-09",
+      "herramienta": "muestra",
+      "argumentos": {
+        "caso": "s12"
+      },
+      "bytes_esperados": 310,
+      "bytes_recibidos": 310,
+      "bytes_http_emitidos": 386,
+      "bytes_http_recibidos": 386,
+      "bytes_modelo": 310,
+      "bytes_http_identicos": true,
+      "sha256_http": "9d8daa1cae68f7893363e9be3d5eb8b912de30250fd9fa3ba71e88ce537020da",
+      "campos_esperados": [
+        "content",
+        "isError",
+        "structuredContent"
+      ],
+      "campos_recibidos": [
+        "content",
+        "structuredContent",
+        "isError"
+      ],
+      "registros_esperados": 1,
+      "registros_recibidos": 1,
+      "registros_persistidos": 1,
+      "diferencias": [],
+      "persistencia": true,
+      "semantica": true,
+      "json_normalizado": true,
+      "sha256": "9dd074c3ef61a914df94d3e379574d25aca65440929770e205f7250518be4b4d",
+      "sha256_esperado": "9dd074c3ef61a914df94d3e379574d25aca65440929770e205f7250518be4b4d",
+      "estado": "APROBADA"
+    },
+    {
+      "campos_sdk": [
+        "content",
+        "is_error",
+        "structured_content"
+      ],
+      "categoria": "result",
+      "indice": 24,
+      "modelo": "CallToolResult",
+      "ms": 3.8691998925060034,
+      "rpc": 28,
+      "utc": "2026-12-15T01:24:27.115113+00:00",
+      "arquitectura": "A",
+      "ejecucion": "20261215T012426596537Z",
+      "prueba": "PT-09",
+      "herramienta": "muestra",
+      "argumentos": {
+        "caso": "s13"
+      },
+      "bytes_esperados": 300,
+      "bytes_recibidos": 300,
+      "bytes_http_emitidos": 374,
+      "bytes_http_recibidos": 374,
+      "bytes_modelo": 300,
+      "bytes_http_identicos": true,
+      "sha256_http": "3cfed5debe7b399c1fcf714738ba682231b80464f4318a968dfc49e8f5449dc6",
+      "campos_esperados": [
+        "content",
+        "isError",
+        "structuredContent"
+      ],
+      "campos_recibidos": [
+        "content",
+        "structuredContent",
+        "isError"
+      ],
+      "registros_esperados": 1,
+      "registros_recibidos": 1,
+      "registros_persistidos": 1,
+      "diferencias": [],
+      "persistencia": true,
+      "semantica": true,
+      "json_normalizado": true,
+      "sha256": "7de1a8e89837109c8fd97bea89438cb1859cc421a9860fc7a741676c2f2327f4",
+      "sha256_esperado": "7de1a8e89837109c8fd97bea89438cb1859cc421a9860fc7a741676c2f2327f4",
+      "estado": "APROBADA"
+    },
+    {
+      "campos_sdk": [
+        "content",
+        "is_error",
+        "structured_content"
+      ],
+      "categoria": "result",
+      "indice": 25,
+      "modelo": "CallToolResult",
+      "ms": 3.7345001474022865,
+      "rpc": 29,
+      "utc": "2026-12-15T01:24:27.129030+00:00",
+      "arquitectura": "A",
+      "ejecucion": "20261215T012426596537Z",
+      "prueba": "PT-09",
+      "herramienta": "muestra",
+      "argumentos": {
+        "caso": "s14"
+      },
+      "bytes_esperados": 311,
+      "bytes_recibidos": 311,
+      "bytes_http_emitidos": 387,
+      "bytes_http_recibidos": 387,
+      "bytes_modelo": 311,
+      "bytes_http_identicos": true,
+      "sha256_http": "c925dfd8cad0df16465303bde158e33fe299ae9cdd0e569a81b99726b7e11322",
+      "campos_esperados": [
+        "content",
+        "isError",
+        "structuredContent"
+      ],
+      "campos_recibidos": [
+        "content",
+        "structuredContent",
+        "isError"
+      ],
+      "registros_esperados": 1,
+      "registros_recibidos": 1,
+      "registros_persistidos": 1,
+      "diferencias": [],
+      "persistencia": true,
+      "semantica": true,
+      "json_normalizado": true,
+      "sha256": "38dee05c3e837f70061fac2ac3ba78cec2a759d64e28e368efbfc80081412595",
+      "sha256_esperado": "38dee05c3e837f70061fac2ac3ba78cec2a759d64e28e368efbfc80081412595",
+      "estado": "APROBADA"
+    },
+    {
+      "campos_sdk": [
+        "content",
+        "is_error",
+        "structured_content"
+      ],
+      "categoria": "result",
+      "indice": 26,
+      "modelo": "CallToolResult",
+      "ms": 4.166000057011843,
+      "rpc": 30,
+      "utc": "2026-12-15T01:24:27.141714+00:00",
+      "arquitectura": "A",
+      "ejecucion": "20261215T012426596537Z",
+      "prueba": "PT-09",
+      "herramienta": "muestra",
+      "argumentos": {
+        "caso": "s15"
+      },
+      "bytes_esperados": 300,
+      "bytes_recibidos": 300,
+      "bytes_http_emitidos": 374,
+      "bytes_http_recibidos": 374,
+      "bytes_modelo": 300,
+      "bytes_http_identicos": true,
+      "sha256_http": "99ed587e49599ba3562259368faa9aed9fdcd7b22d978a271c458d1a6156e678",
+      "campos_esperados": [
+        "content",
+        "isError",
+        "structuredContent"
+      ],
+      "campos_recibidos": [
+        "content",
+        "structuredContent",
+        "isError"
+      ],
+      "registros_esperados": 1,
+      "registros_recibidos": 1,
+      "registros_persistidos": 1,
+      "diferencias": [],
+      "persistencia": true,
+      "semantica": true,
+      "json_normalizado": true,
+      "sha256": "b4e7860ba009cfb7e68c7bd966f22ae6438f27bb33a7a90f2ba5e8453734fb26",
+      "sha256_esperado": "b4e7860ba009cfb7e68c7bd966f22ae6438f27bb33a7a90f2ba5e8453734fb26",
+      "estado": "APROBADA"
+    },
+    {
+      "campos_sdk": [
+        "content",
+        "is_error",
+        "structured_content"
+      ],
+      "categoria": "result",
+      "indice": 27,
+      "modelo": "CallToolResult",
+      "ms": 3.7678000517189503,
+      "rpc": 31,
+      "utc": "2026-12-15T01:24:27.153992+00:00",
+      "arquitectura": "A",
+      "ejecucion": "20261215T012426596537Z",
+      "prueba": "PT-09",
+      "herramienta": "muestra",
+      "argumentos": {
+        "caso": "s16"
+      },
+      "bytes_esperados": 310,
+      "bytes_recibidos": 310,
+      "bytes_http_emitidos": 386,
+      "bytes_http_recibidos": 386,
+      "bytes_modelo": 310,
+      "bytes_http_identicos": true,
+      "sha256_http": "f8ed15dda36ce81c49b972640993d00e9185746134d0edca85b7155d2a2b9158",
+      "campos_esperados": [
+        "content",
+        "isError",
+        "structuredContent"
+      ],
+      "campos_recibidos": [
+        "content",
+        "structuredContent",
+        "isError"
+      ],
+      "registros_esperados": 1,
+      "registros_recibidos": 1,
+      "registros_persistidos": 1,
+      "diferencias": [],
+      "persistencia": true,
+      "semantica": true,
+      "json_normalizado": true,
+      "sha256": "f9b874c0ab1c4549a4134f076f884cb3a8d469d1f5f634d9bf338af1a73ba353",
+      "sha256_esperado": "f9b874c0ab1c4549a4134f076f884cb3a8d469d1f5f634d9bf338af1a73ba353",
+      "estado": "APROBADA"
+    },
+    {
+      "campos_sdk": [
+        "content",
+        "is_error",
+        "structured_content"
+      ],
+      "categoria": "result",
+      "indice": 28,
+      "modelo": "CallToolResult",
+      "ms": 3.7930000107735395,
+      "rpc": 32,
+      "utc": "2026-12-15T01:24:27.166195+00:00",
+      "arquitectura": "A",
+      "ejecucion": "20261215T012426596537Z",
+      "prueba": "PT-09",
+      "herramienta": "muestra",
+      "argumentos": {
+        "caso": "s17"
+      },
+      "bytes_esperados": 300,
+      "bytes_recibidos": 300,
+      "bytes_http_emitidos": 374,
+      "bytes_http_recibidos": 374,
+      "bytes_modelo": 300,
+      "bytes_http_identicos": true,
+      "sha256_http": "782337c8139d4b0c6ca237c99290563571bbb38c41ebc789262e4e03d403d120",
+      "campos_esperados": [
+        "content",
+        "isError",
+        "structuredContent"
+      ],
+      "campos_recibidos": [
+        "content",
+        "structuredContent",
+        "isError"
+      ],
+      "registros_esperados": 1,
+      "registros_recibidos": 1,
+      "registros_persistidos": 1,
+      "diferencias": [],
+      "persistencia": true,
+      "semantica": true,
+      "json_normalizado": true,
+      "sha256": "4c1f66590b66c7798affbef18b7e70cc941d921ccf1ef776432cf1f4824a1cb4",
+      "sha256_esperado": "4c1f66590b66c7798affbef18b7e70cc941d921ccf1ef776432cf1f4824a1cb4",
+      "estado": "APROBADA"
+    },
+    {
+      "campos_sdk": [
+        "content",
+        "is_error",
+        "structured_content"
+      ],
+      "categoria": "result",
+      "indice": 29,
+      "modelo": "CallToolResult",
+      "ms": 3.7777998950332403,
+      "rpc": 33,
+      "utc": "2026-12-15T01:24:27.178999+00:00",
+      "arquitectura": "A",
+      "ejecucion": "20261215T012426596537Z",
+      "prueba": "PT-09",
+      "herramienta": "muestra",
+      "argumentos": {
+        "caso": "s18"
+      },
+      "bytes_esperados": 311,
+      "bytes_recibidos": 311,
+      "bytes_http_emitidos": 387,
+      "bytes_http_recibidos": 387,
+      "bytes_modelo": 311,
+      "bytes_http_identicos": true,
+      "sha256_http": "b8c1a6af5c60ec456e425961937c675859599806385c0fd4c57b5fc476f10cb0",
+      "campos_esperados": [
+        "content",
+        "isError",
+        "structuredContent"
+      ],
+      "campos_recibidos": [
+        "content",
+        "structuredContent",
+        "isError"
+      ],
+      "registros_esperados": 1,
+      "registros_recibidos": 1,
+      "registros_persistidos": 1,
+      "diferencias": [],
+      "persistencia": true,
+      "semantica": true,
+      "json_normalizado": true,
+      "sha256": "87e577dd4969f860bb7486d02af0f6ad21703af0fe47a200da2f7968aa5507ad",
+      "sha256_esperado": "87e577dd4969f860bb7486d02af0f6ad21703af0fe47a200da2f7968aa5507ad",
+      "estado": "APROBADA"
+    },
+    {
+      "campos_sdk": [
+        "content",
+        "is_error",
+        "structured_content"
+      ],
+      "categoria": "result",
+      "indice": 30,
+      "modelo": "CallToolResult",
+      "ms": 4.299100022763014,
+      "rpc": 34,
+      "utc": "2026-12-15T01:24:27.191449+00:00",
+      "arquitectura": "A",
+      "ejecucion": "20261215T012426596537Z",
+      "prueba": "PT-09",
+      "herramienta": "muestra",
+      "argumentos": {
+        "caso": "s19"
+      },
+      "bytes_esperados": 300,
+      "bytes_recibidos": 300,
+      "bytes_http_emitidos": 374,
+      "bytes_http_recibidos": 374,
+      "bytes_modelo": 300,
+      "bytes_http_identicos": true,
+      "sha256_http": "94710f72f09901a6f79a10c05c298304acd23024c1441b36e65ebd541cb26638",
+      "campos_esperados": [
+        "content",
+        "isError",
+        "structuredContent"
+      ],
+      "campos_recibidos": [
+        "content",
+        "structuredContent",
+        "isError"
+      ],
+      "registros_esperados": 1,
+      "registros_recibidos": 1,
+      "registros_persistidos": 1,
+      "diferencias": [],
+      "persistencia": true,
+      "semantica": true,
+      "json_normalizado": true,
+      "sha256": "bfabb3d7a87534290305ca461ed750d5cbc4674c21b5fdbef5a9b2bcec2d5c26",
+      "sha256_esperado": "bfabb3d7a87534290305ca461ed750d5cbc4674c21b5fdbef5a9b2bcec2d5c26",
+      "estado": "APROBADA"
+    },
+    {
+      "campos_sdk": [
+        "content",
+        "is_error",
+        "structured_content"
+      ],
+      "categoria": "result",
+      "indice": 31,
+      "modelo": "CallToolResult",
+      "ms": 4.638999933376908,
+      "rpc": 35,
+      "utc": "2026-12-15T01:24:27.206239+00:00",
+      "arquitectura": "A",
+      "ejecucion": "20261215T012426596537Z",
+      "prueba": "PT-10",
+      "herramienta": "pagina",
+      "argumentos": {
+        "caso": "pagina",
+        "pagina": 0
+      },
+      "bytes_esperados": 747,
+      "bytes_recibidos": 747,
+      "bytes_http_emitidos": 881,
+      "bytes_http_recibidos": 881,
+      "bytes_modelo": 747,
+      "bytes_http_identicos": true,
+      "sha256_http": "272a647cf8a671f9439b955bfc282e6b7fa905131536d061f1759761c992e749",
+      "campos_esperados": [
+        "content",
+        "isError",
+        "structuredContent"
+      ],
+      "campos_recibidos": [
+        "content",
+        "structuredContent",
+        "isError"
+      ],
+      "registros_esperados": 3,
+      "registros_recibidos": 3,
+      "registros_persistidos": 3,
+      "diferencias": [],
+      "persistencia": true,
+      "semantica": true,
+      "json_normalizado": true,
+      "sha256": "892155555f4ac3ce864c6946c93823861e1ee098e46ee63ea74ef06e8d2954b3",
+      "sha256_esperado": "892155555f4ac3ce864c6946c93823861e1ee098e46ee63ea74ef06e8d2954b3",
+      "estado": "APROBADA"
+    },
+    {
+      "campos_sdk": [
+        "content",
+        "is_error",
+        "structured_content"
+      ],
+      "categoria": "result",
+      "indice": 32,
+      "modelo": "CallToolResult",
+      "ms": 4.056100035086274,
+      "rpc": 36,
+      "utc": "2026-12-15T01:24:27.218954+00:00",
+      "arquitectura": "A",
+      "ejecucion": "20261215T012426596537Z",
+      "prueba": "PT-10",
+      "herramienta": "pagina",
+      "argumentos": {
+        "caso": "pagina",
+        "pagina": 1
+      },
+      "bytes_esperados": 736,
+      "bytes_recibidos": 736,
+      "bytes_http_emitidos": 868,
+      "bytes_http_recibidos": 868,
+      "bytes_modelo": 736,
+      "bytes_http_identicos": true,
+      "sha256_http": "5236128ae9696fb232b299d946871fb009cee18306f7f5f1f117553a7677bb3c",
+      "campos_esperados": [
+        "content",
+        "isError",
+        "structuredContent"
+      ],
+      "campos_recibidos": [
+        "content",
+        "structuredContent",
+        "isError"
+      ],
+      "registros_esperados": 3,
+      "registros_recibidos": 3,
+      "registros_persistidos": 3,
+      "diferencias": [],
+      "persistencia": true,
+      "semantica": true,
+      "json_normalizado": true,
+      "sha256": "dc33eaf529e5080f0a0472922b2be2fa5fb5f1132f468b09354cf88e9b118e0c",
+      "sha256_esperado": "dc33eaf529e5080f0a0472922b2be2fa5fb5f1132f468b09354cf88e9b118e0c",
+      "estado": "APROBADA"
+    },
+    {
+      "campos_sdk": [
+        "content",
+        "is_error",
+        "structured_content"
+      ],
+      "categoria": "result",
+      "indice": 33,
+      "modelo": "CallToolResult",
+      "ms": 4.005099879577756,
+      "rpc": 37,
+      "utc": "2026-12-15T01:24:27.231177+00:00",
+      "arquitectura": "A",
+      "ejecucion": "20261215T012426596537Z",
+      "prueba": "PT-10",
+      "herramienta": "pagina",
+      "argumentos": {
+        "caso": "pagina",
+        "pagina": 2
+      },
+      "bytes_esperados": 747,
+      "bytes_recibidos": 747,
+      "bytes_http_emitidos": 881,
+      "bytes_http_recibidos": 881,
+      "bytes_modelo": 747,
+      "bytes_http_identicos": true,
+      "sha256_http": "1bf33774c8a829f7da5323bc27d14b77d1d67c47b8b3877d7414f9291994f324",
+      "campos_esperados": [
+        "content",
+        "isError",
+        "structuredContent"
+      ],
+      "campos_recibidos": [
+        "content",
+        "structuredContent",
+        "isError"
+      ],
+      "registros_esperados": 3,
+      "registros_recibidos": 3,
+      "registros_persistidos": 3,
+      "diferencias": [],
+      "persistencia": true,
+      "semantica": true,
+      "json_normalizado": true,
+      "sha256": "6366d3c83508c49a03e52209ad007c6a674ec4979930cbee4560d3cedaddc770",
+      "sha256_esperado": "6366d3c83508c49a03e52209ad007c6a674ec4979930cbee4560d3cedaddc770",
+      "estado": "APROBADA"
+    },
+    {
+      "campos_sdk": [
+        "content",
+        "is_error",
+        "structured_content"
+      ],
+      "categoria": "result",
+      "indice": 34,
+      "modelo": "CallToolResult",
+      "ms": 3.9078001864254475,
+      "rpc": 38,
+      "utc": "2026-12-15T01:24:27.246025+00:00",
+      "arquitectura": "A",
+      "ejecucion": "20261215T012426596537Z",
+      "prueba": "PT-10",
+      "herramienta": "pagina",
+      "argumentos": {
+        "caso": "pagina",
+        "pagina": 3
+      },
+      "bytes_esperados": 741,
+      "bytes_recibidos": 741,
+      "bytes_http_emitidos": 873,
+      "bytes_http_recibidos": 873,
+      "bytes_modelo": 741,
+      "bytes_http_identicos": true,
+      "sha256_http": "f3525813d84cf2dcd95e0a3b7a493124e93248f25fe0462387313ea0652dd882",
+      "campos_esperados": [
+        "content",
+        "isError",
+        "structuredContent"
+      ],
+      "campos_recibidos": [
+        "content",
+        "structuredContent",
+        "isError"
+      ],
+      "registros_esperados": 3,
+      "registros_recibidos": 3,
+      "registros_persistidos": 3,
+      "diferencias": [],
+      "persistencia": true,
+      "semantica": true,
+      "json_normalizado": true,
+      "sha256": "b43ddd0582b3bb05004249c9e326da084b6564af5ca36bbce3c2c362291dcb76",
+      "sha256_esperado": "b43ddd0582b3bb05004249c9e326da084b6564af5ca36bbce3c2c362291dcb76",
+      "estado": "APROBADA"
+    },
+    {
+      "campos_sdk": [
+        "content",
+        "is_error",
+        "structured_content"
+      ],
+      "categoria": "result",
+      "indice": 35,
+      "modelo": "CallToolResult",
+      "ms": 4.440699936822057,
+      "rpc": 39,
+      "utc": "2026-12-15T01:24:27.258866+00:00",
+      "arquitectura": "A",
+      "ejecucion": "20261215T012426596537Z",
+      "prueba": "PT-10",
+      "herramienta": "pagina",
+      "argumentos": {
+        "caso": "pagina",
+        "pagina": 4
+      },
+      "bytes_esperados": 756,
+      "bytes_recibidos": 756,
+      "bytes_http_emitidos": 890,
+      "bytes_http_recibidos": 890,
+      "bytes_modelo": 756,
+      "bytes_http_identicos": true,
+      "sha256_http": "2f0565fa27e19170b420ae87875249e0bafc0df668d9108ec990d9f46b34dbae",
+      "campos_esperados": [
+        "content",
+        "isError",
+        "structuredContent"
+      ],
+      "campos_recibidos": [
+        "content",
+        "structuredContent",
+        "isError"
+      ],
+      "registros_esperados": 3,
+      "registros_recibidos": 3,
+      "registros_persistidos": 3,
+      "diferencias": [],
+      "persistencia": true,
+      "semantica": true,
+      "json_normalizado": true,
+      "sha256": "fbb1bc8d207ff26b10f9525839ad0988856c4fa8e95f6a84d3765c2aa62ed12a",
+      "sha256_esperado": "fbb1bc8d207ff26b10f9525839ad0988856c4fa8e95f6a84d3765c2aa62ed12a",
+      "estado": "APROBADA"
+    },
+    {
+      "campos_sdk": [
+        "content",
+        "is_error",
+        "structured_content"
+      ],
+      "categoria": "result",
+      "indice": 36,
+      "modelo": "CallToolResult",
+      "ms": 3.741099964827299,
+      "rpc": 40,
+      "utc": "2026-12-15T01:24:27.271989+00:00",
+      "arquitectura": "A",
+      "ejecucion": "20261215T012426596537Z",
+      "prueba": "PT-12",
+      "herramienta": "pagina",
+      "argumentos": {
+        "caso": "pagina",
+        "pagina": 0
+      },
+      "bytes_esperados": 747,
+      "bytes_recibidos": 747,
+      "bytes_http_emitidos": 881,
+      "bytes_http_recibidos": 881,
+      "bytes_modelo": 747,
+      "bytes_http_identicos": true,
+      "sha256_http": "4357e12b567acc02948f4d2af3bdc3f4576263ad0b76b47db499747963ee40b9",
+      "campos_esperados": [
+        "content",
+        "isError",
+        "structuredContent"
+      ],
+      "campos_recibidos": [
+        "content",
+        "structuredContent",
+        "isError"
+      ],
+      "registros_esperados": 3,
+      "registros_recibidos": 3,
+      "registros_persistidos": 3,
+      "diferencias": [],
+      "persistencia": true,
+      "semantica": true,
+      "json_normalizado": true,
+      "sha256": "892155555f4ac3ce864c6946c93823861e1ee098e46ee63ea74ef06e8d2954b3",
+      "sha256_esperado": "892155555f4ac3ce864c6946c93823861e1ee098e46ee63ea74ef06e8d2954b3",
+      "estado": "APROBADA"
+    },
+    {
+      "campos_sdk": [
+        "content",
+        "is_error",
+        "structured_content"
+      ],
+      "categoria": "result",
+      "indice": 37,
+      "modelo": "CallToolResult",
+      "ms": 4.739699885249138,
+      "rpc": 41,
+      "utc": "2026-12-15T01:24:27.284163+00:00",
+      "arquitectura": "A",
+      "ejecucion": "20261215T012426596537Z",
+      "prueba": "PT-12",
+      "herramienta": "pagina",
+      "argumentos": {
+        "caso": "pagina",
+        "pagina": 1
+      },
+      "bytes_esperados": 736,
+      "bytes_recibidos": 736,
+      "bytes_http_emitidos": 868,
+      "bytes_http_recibidos": 868,
+      "bytes_modelo": 736,
+      "bytes_http_identicos": true,
+      "sha256_http": "7eb9b13d3c67cf2e34c7c825cf5512801d07f10123ad896fbb1f093e0bebeafe",
+      "campos_esperados": [
+        "content",
+        "isError",
+        "structuredContent"
+      ],
+      "campos_recibidos": [
+        "content",
+        "structuredContent",
+        "isError"
+      ],
+      "registros_esperados": 3,
+      "registros_recibidos": 3,
+      "registros_persistidos": 3,
+      "diferencias": [],
+      "persistencia": true,
+      "semantica": true,
+      "json_normalizado": true,
+      "sha256": "dc33eaf529e5080f0a0472922b2be2fa5fb5f1132f468b09354cf88e9b118e0c",
+      "sha256_esperado": "dc33eaf529e5080f0a0472922b2be2fa5fb5f1132f468b09354cf88e9b118e0c",
+      "estado": "APROBADA"
+    },
+    {
+      "campos_sdk": [
+        "content",
+        "is_error",
+        "structured_content"
+      ],
+      "categoria": "result",
+      "indice": 38,
+      "modelo": "CallToolResult",
+      "ms": 3.8385000079870224,
+      "rpc": 42,
+      "utc": "2026-12-15T01:24:27.297937+00:00",
+      "arquitectura": "A",
+      "ejecucion": "20261215T012426596537Z",
+      "prueba": "PT-12",
+      "herramienta": "pagina",
+      "argumentos": {
+        "caso": "pagina",
+        "pagina": 2
+      },
+      "bytes_esperados": 747,
+      "bytes_recibidos": 747,
+      "bytes_http_emitidos": 881,
+      "bytes_http_recibidos": 881,
+      "bytes_modelo": 747,
+      "bytes_http_identicos": true,
+      "sha256_http": "6d6f9a143ec8905556627802766b6c9693a4174af50407d936d1b0cc36082029",
+      "campos_esperados": [
+        "content",
+        "isError",
+        "structuredContent"
+      ],
+      "campos_recibidos": [
+        "content",
+        "structuredContent",
+        "isError"
+      ],
+      "registros_esperados": 3,
+      "registros_recibidos": 3,
+      "registros_persistidos": 3,
+      "diferencias": [],
+      "persistencia": true,
+      "semantica": true,
+      "json_normalizado": true,
+      "sha256": "6366d3c83508c49a03e52209ad007c6a674ec4979930cbee4560d3cedaddc770",
+      "sha256_esperado": "6366d3c83508c49a03e52209ad007c6a674ec4979930cbee4560d3cedaddc770",
+      "estado": "APROBADA"
+    },
+    {
+      "campos_sdk": [
+        "content",
+        "is_error",
+        "structured_content"
+      ],
+      "categoria": "result",
+      "indice": 39,
+      "modelo": "CallToolResult",
+      "ms": 4.126299871131778,
+      "rpc": 43,
+      "utc": "2026-12-15T01:24:27.310513+00:00",
+      "arquitectura": "A",
+      "ejecucion": "20261215T012426596537Z",
+      "prueba": "PT-12",
+      "herramienta": "pagina",
+      "argumentos": {
+        "caso": "pagina",
+        "pagina": 3
+      },
+      "bytes_esperados": 741,
+      "bytes_recibidos": 741,
+      "bytes_http_emitidos": 873,
+      "bytes_http_recibidos": 873,
+      "bytes_modelo": 741,
+      "bytes_http_identicos": true,
+      "sha256_http": "9f352f30895695cb47c764bac882d0f68545930fa97d1fb80f6e1ce493b8051a",
+      "campos_esperados": [
+        "content",
+        "isError",
+        "structuredContent"
+      ],
+      "campos_recibidos": [
+        "content",
+        "structuredContent",
+        "isError"
+      ],
+      "registros_esperados": 3,
+      "registros_recibidos": 3,
+      "registros_persistidos": 3,
+      "diferencias": [],
+      "persistencia": true,
+      "semantica": true,
+      "json_normalizado": true,
+      "sha256": "b43ddd0582b3bb05004249c9e326da084b6564af5ca36bbce3c2c362291dcb76",
+      "sha256_esperado": "b43ddd0582b3bb05004249c9e326da084b6564af5ca36bbce3c2c362291dcb76",
+      "estado": "APROBADA"
+    },
+    {
+      "campos_sdk": [
+        "content",
+        "is_error",
+        "structured_content"
+      ],
+      "categoria": "result",
+      "indice": 40,
+      "modelo": "CallToolResult",
+      "ms": 4.054299788549542,
+      "rpc": 44,
+      "utc": "2026-12-15T01:24:27.323684+00:00",
+      "arquitectura": "A",
+      "ejecucion": "20261215T012426596537Z",
+      "prueba": "PT-12",
+      "herramienta": "pagina",
+      "argumentos": {
+        "caso": "pagina",
+        "pagina": 4
+      },
+      "bytes_esperados": 756,
+      "bytes_recibidos": 756,
+      "bytes_http_emitidos": 890,
+      "bytes_http_recibidos": 890,
+      "bytes_modelo": 756,
+      "bytes_http_identicos": true,
+      "sha256_http": "f6d6eed2164d5ebc39fab0e857290048d45e6a55fc905504fe7092f007ba9025",
+      "campos_esperados": [
+        "content",
+        "isError",
+        "structuredContent"
+      ],
+      "campos_recibidos": [
+        "content",
+        "structuredContent",
+        "isError"
+      ],
+      "registros_esperados": 3,
+      "registros_recibidos": 3,
+      "registros_persistidos": 3,
+      "diferencias": [],
+      "persistencia": true,
+      "semantica": true,
+      "json_normalizado": true,
+      "sha256": "fbb1bc8d207ff26b10f9525839ad0988856c4fa8e95f6a84d3765c2aa62ed12a",
+      "sha256_esperado": "fbb1bc8d207ff26b10f9525839ad0988856c4fa8e95f6a84d3765c2aa62ed12a",
+      "estado": "APROBADA"
+    }
+  ]
+}

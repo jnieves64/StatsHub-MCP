@@ -1,0 +1,22 @@
+{
+"29":"30 secuenciales, una inicialización, un catálogo, cierre y 30 éxitos",
+"30":"Dos pares equivalentes de 30, una o 30 inicializaciones respectivamente",
+"31":"Pérdida de sesión explícita, nueva sesión, mismo trabajo y UUID distinto, completa",
+"32":"Separar HTTP, catálogo, llamadas, reintento 503 y acierto local",
+"33":"El plazo registrado equivale al inicio UTC más presupuesto y no cambia",
+"34":"Otro PID reabre el mismo plazo sin sumar segundos ni repetir confirmados",
+"35":"Rechazar antes del envío al faltar margen para persistencia y cierre",
+"36":"Llamada lenta interrumpida localmente, un cargo incierto sin reenvío",
+"37":"Dos cargos disponibles, ambos para obligatorios pese a prioridad opcional alta",
+"38":"Respetar orden inverso de dependencias y bloquear dependencia sin resolver",
+"39":"Estimación por grupo decrece al consumir cuota y registra incertidumbre",
+"40":"120 llamadas variables con extremos y tamaños distintos, p99 calculable",
+"41":"Aplicar simultáneamente ventana, presupuesto y plazo con trabajos pendientes",
+"42":"429 con fecha HTTP, esperar hasta la fecha y respetar cuota reducida",
+"43":"Dos series de 60 en cada nivel, alcanzar picos 1,2,4 sin pérdida",
+"44":"Finalización desordenada en cuatro sesiones, cuerpos y claves correctos",
+"45":"Aislar preparado corrupto, hash incorrecto y cuerpo incompleto sin reemitir",
+"46":"ENOSPC simulado, rollback, recuperación local desde archivo sin nueva llamada",
+"47":"Corte de proceso junto al límite, recuperar pendientes y no ampliar plazo",
+"48":"300 trabajos en Python independiente, persistencia verificada y cuatro ventanas virtuales"
+}

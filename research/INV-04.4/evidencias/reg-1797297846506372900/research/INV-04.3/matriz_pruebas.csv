@@ -1,0 +1,19 @@
+﻿prueba,estado,inicio,esperado,obtenido,planificadas,enviadas,recibidas,persistidas,reutilizadas,reintentos,duplicados,identicos,actualizaciones,errores,ms,evidencia
+PT-13,APROBADA,Componentes conectados,Una respuesta y una versión,"1 checkpoints, 1 vigentes, 1 versiones",1,1,1,1,0,0,0,0,0,,168.333,evidencias/20261215T012406762081Z/snapshot-13.json
+PT-14,APROBADA,Dos órdenes y cuatro variaciones,Una identidad equivalente y cuatro distintas,"2 checkpoints, 1 vigentes, 1 versiones",2,1,1,1,1,0,0,0,0,,66.316,evidencias/20261215T012406762081Z/snapshot-14.json
+PT-15,APROBADA,"TTL 10, edad 5",Un acierto local,"2 checkpoints, 1 vigentes, 1 versiones",2,1,1,1,1,0,0,0,0,,68.447,evidencias/20261215T012406762081Z/snapshot-15.json
+PT-16,APROBADA,"TTL 10, edad 10 y actualización forzada",Tres envíos,"3 checkpoints, 1 vigentes, 1 versiones",3,3,3,3,0,0,0,2,0,,121.93,evidencias/20261215T012406762081Z/snapshot-16.json
+PT-17,APROBADA,"Dos por 10 s, tres trabajos","Envíos en 100,100,110","3 checkpoints, 3 vigentes, 3 versiones",3,3,3,3,0,0,0,0,0,,110.026,evidencias/20261215T012406762081Z/snapshot-17.json
+PT-18,APROBADA,"Máximo 3, reserva 1",Dos enviados y dos pendientes,"2 checkpoints, 2 vigentes, 2 versiones",4,2,2,2,0,0,0,0,0,,85.842,evidencias/20261215T012406762081Z/snapshot-18.json
+PT-19,APROBADA,Nueva ejecución sobre PT-18,Cero envíos adicionales,"2 checkpoints, 2 vigentes, 2 versiones",2,0,0,0,0,0,0,0,0,,1124.27,evidencias/20261215T012406762081Z/snapshot-19.json
+PT-20,APROBADA,Siete fallos inducidos,Clasificar siete errores y conservar seis cuerpos,"7 checkpoints, 0 vigentes, 0 versiones",7,7,6,6,0,0,0,0,0,"tool,protocol,http_400,http_429,http_503,timeout,invalid",648.553,evidencias/20261215T012406762081Z/snapshot-20.json
+PT-21,APROBADA,"Máximo 7, dos reintentos, cuatro trabajos",Tres reintentos y última consulta atendida,"3 checkpoints, 1 vigentes, 1 versiones",4,7,7,7,0,3,0,0,0,"http_429,http_429,http_429,http_503,http_503,http_503",218.051,evidencias/20261215T012406762081Z/snapshot-21.json
+PT-22,APROBADA,"30 trabajos, salida 77",23 confirmados y siete pendientes,"23 checkpoints, 23 vigentes, 23 versiones",30,23,23,23,0,0,0,0,0,,1764.807,evidencias/20261215T012406762081Z/snapshot-22.json
+PT-23,APROBADA,Reabrir PT-22,"Siete envíos, 30 claves distintas","30 checkpoints, 30 vigentes, 30 versiones",7,7,7,7,0,0,0,0,0,,1385.229,evidencias/20261215T012406762081Z/snapshot-23.json
+PT-24,APROBADA,Salida 77 dentro de transacción,Rollback y recuperación local sin reenvío,"1 checkpoints, 1 vigentes, 1 versiones",1,1,1,1,0,0,0,0,0,,2266.591,evidencias/20261215T012406762081Z/snapshot-24.json
+PT-25,APROBADA,"Dos procesos, mismo registro",Dos respuestas y una versión,"2 checkpoints, 1 vigentes, 1 versiones",2,2,2,2,0,0,0,1,0,,2576.985,evidencias/20261215T012406762081Z/snapshot-25.json
+PT-26,APROBADA,Cinco parches con conflicto final,Tres versiones y rechazo de base obsoleta,"5 checkpoints, 1 vigentes, 3 versiones",5,5,5,5,0,0,0,1,2,conflict,256.119,evidencias/20261215T012406762081Z/snapshot-26.json
+PT-27,APROBADA,Cuatro parches parciales,"Nulo, valor, nulo y extra intacto","4 checkpoints, 1 vigentes, 3 versiones",4,4,4,4,0,0,0,1,2,,139.751,evidencias/20261215T012406762081Z/snapshot-27.json
+PT-28,APROBADA,Proceso Python autónomo,Salida 0 y respuesta íntegra,"1 checkpoints, 1 vigentes, 1 versiones",1,1,1,1,0,0,0,0,0,,1351.525,evidencias/20261215T012406762081Z/snapshot-28.json
+EX-01,APROBADA,Corte después de recibir el cuerpo,Cuarentena sin reenvío,"0 checkpoints, 0 vigentes, 0 versiones",1,1,1,1,0,0,0,0,0,unknown,2300.958,evidencias/20261215T012406762081Z/snapshot-29.json
+EX-02,APROBADA,Corte tras aceptación sin respuesta,Incierto sin reenvío ni cuerpo inventado,"0 checkpoints, 0 vigentes, 0 versiones",1,1,0,0,0,0,0,0,0,unknown,2268.818,evidencias/20261215T012406762081Z/snapshot-32.json

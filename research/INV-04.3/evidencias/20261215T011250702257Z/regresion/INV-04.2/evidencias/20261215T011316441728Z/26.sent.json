@@ -1,0 +1,1 @@
+{"jsonrpc": "2.0", "id": 26, "result": {"content": [{"type": "text", "text": "SINTÉTICO"}], "isError": false, "structuredContent": {"registros": [{"id": "SYN-9-11", "sintetico": true, "equipo": "SYN-E1", "encuentro": "SYN-M5", "jugador": "SYN-J11", "titular": false, "minutos": 15, "remates": 1, "tiros_a_puerta": 0, "faltas": 2, "pases": 21, "xG": 1.375, "nota": null}]}}}
