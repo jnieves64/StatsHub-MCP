@@ -1,0 +1,31 @@
+{
+  "version": "0.1.0",
+  "status": "CANDIDATE",
+  "files": [
+    {
+      "path": "00_CONTEXTO_MAESTRO.md",
+      "bytes": 3425,
+      "sha256": "28c0e748550b9131d2dda002f553df57811daaff58df11f21a3a9251fb449a73"
+    },
+    {
+      "path": "01_ESTADO_PROYECTO.md",
+      "bytes": 3302,
+      "sha256": "5586308840c5d4b808206148170dac61e48b8ac90ed7d7999669bfc4f840bf98"
+    },
+    {
+      "path": "06_PROTOCOLO_TRABAJO.md",
+      "bytes": 3184,
+      "sha256": "5f427b88c1aa2daa87d1192c979dda43e6bc2d7796908e3c64c0d78ad60dfe68"
+    },
+    {
+      "path": "09_REGISTRO_PENDIENTES_DOCUMENTALES.md",
+      "bytes": 10933,
+      "sha256": "4b5e96572dcaaf7081216a0ece773ff6858411037de432d77156f9da4a4b9c48"
+    },
+    {
+      "path": "REGISTRO_RESTRICCIONES.md",
+      "bytes": 2955,
+      "sha256": "a79e8fc5fbdeb8487a4d1b95290c11c487a8aeb1b13a4b8d9f34685ca04b8454"
+    }
+  ]
+}

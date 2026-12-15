@@ -1,0 +1,2 @@
+# Actualización de pendientes INV
+No se sobrescribe el inventario histórico. Los seis informes de pruebas históricas se localizaron en los adjuntos, no en el repositorio Windows; queda pendiente su protocolo y aprobación. INV-04.1–04.4 e INV-05 tienen fuentes preservadas; falta acreditar actas y cobertura completa de expedientes. INV-06 tiene plan, no resultado. INV-01/02/03/04.5/07/08 requieren recuperación de originales o confirmación de que nunca se generaron. No cerrar HD-01–08 ni HT-01–08 por consolidación. Los pendientes originales se mantienen en CSV y en SGC-01.2.

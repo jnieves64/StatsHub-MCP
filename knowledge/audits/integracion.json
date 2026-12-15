@@ -1,0 +1,48 @@
+{
+  "packages": [
+    {
+      "package": "SGC-01.2_documentos.zip",
+      "sha256": "099becb99b318c5c29dbd399fd4858c74c47bdafd2a6c06b3ef65b8e164e24dc",
+      "entries": 6,
+      "verified": 5
+    },
+    {
+      "package": "SGC-01.3_documentos.zip",
+      "sha256": "9f49c5c1cd8f3e3457f0ce58dd9b1e85954175a950bc18807cec865722332eef",
+      "entries": 42,
+      "verified": 41
+    },
+    {
+      "package": "SGC-01.4_documentos.zip",
+      "sha256": "b269aabb85cbba163fa2b33b2de29aa5aeab0c7cccd176d0208839e5055dd0c1",
+      "entries": 6,
+      "verified": 5
+    },
+    {
+      "package": "SGC-01.5_documentos.zip",
+      "sha256": "c6aa22d0431fe082cf3a772e467726b3e8870c252423a7ffcf7a944615d6ecef",
+      "entries": 160,
+      "verified": 159
+    },
+    {
+      "package": "SGC-01.6_documentos.zip",
+      "sha256": "ed34432641bdf8e97ffb0badf0a9f83a1d850cbe90b49a5eb7f311b48ff2ad51",
+      "entries": 8,
+      "verified": 7
+    },
+    {
+      "package": "SGC-01.7_documentos.zip",
+      "sha256": "c3868dc6150c2abc378c5211ab2a16f9d9a4acc38e677b275c4d3cf66334e512",
+      "entries": 14,
+      "verified": 13
+    }
+  ],
+  "entries": 236,
+  "unique": 215,
+  "duplicates": 21,
+  "limitations": [
+    "No auditoría semántica ni escaneo exhaustivo de secretos",
+    "No instalación Windows ni sincronización Drive",
+    "No ejecución de experimentos"
+  ]
+}

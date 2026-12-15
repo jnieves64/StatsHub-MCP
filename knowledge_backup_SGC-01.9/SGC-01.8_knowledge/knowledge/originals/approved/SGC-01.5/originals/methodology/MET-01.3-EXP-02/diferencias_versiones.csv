@@ -1,0 +1,11 @@
+﻿componente,EXP01,EXP02,autorizacion,contraste
+Núcleo matemático,estadistica.py,nucleo.py,Copia literal,SHA-256 de ambos archivos y PT-D50
+Registro contractual,64 variables,64 variables,Copia literal,Comparación con catálogo MET-01.2
+Principios,12 enunciados,12 enunciados,Sin cambio de redacción,Comparación de las 12 cadenas
+Inventario,42 procedimientos agrupados,72 elementos y 10 dimensiones,HA-11,PT-D31 PT-D32
+Autocorrelación,1≤k<n,0≤k<n con paso uniforme declarado,HA-12,PT-D44 PT-D46
+Pendiente,intervalos unitarios,tiempos crecientes irregulares,HA-13,PT-D45 PT-D46
+Perfiles,parcial,CORE FULL CUSTOM,HA-14,PT-D47 a PT-D50
+Rendimiento,subconjunto,constructor y serialización,HA-15,EX-D15
+Marco,filas recibidas,identificado cuantitativo o desconocido,HA-16,PT-D51 a PT-D54
+Aplicabilidad,por familia,por elemento y variante,HA-17,PT-D55 PT-D56

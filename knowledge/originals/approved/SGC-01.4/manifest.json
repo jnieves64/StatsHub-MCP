@@ -1,0 +1,22 @@
+{
+  "PENDIENTES_REQ_ACTUALIZACION.md": {
+    "sha256": "238beff615bcf86350ce2e6edebd109c103c4a78e1616f74d0b40b8df512d97a",
+    "bytes": 1364
+  },
+  "PENDIENTES_REQ_HISTORICOS.csv": {
+    "sha256": "b50a57917958b9e32c5333177c1a7f4896544118c30c4ba6ed66613c92c26d1d",
+    "bytes": 829
+  },
+  "README.md": {
+    "sha256": "9e913dc9a3c80b0e68d15ac8eb16ea1b782bc46ff3001f2103a564465c2748be",
+    "bytes": 288
+  },
+  "REQ_CONSOLIDADO.md": {
+    "sha256": "7ff9cfe34757b659c52eb0665996948a025b34999b117a13396f32bfe68703aa",
+    "bytes": 6822
+  },
+  "originals/Lead_Sharp_Analyst_Football_Instrucciones_v2.md": {
+    "sha256": "f6aa2372671aae88bd903a9794f9d9e4db49ee5fe8cd5565d309826c712ec14d",
+    "bytes": 32037
+  }
+}

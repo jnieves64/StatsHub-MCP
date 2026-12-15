@@ -1,0 +1,13 @@
+﻿id,enunciado,procedimientos,pruebas,controles,criterios
+PD-01,Toda estadística deberá identificar la muestra sobre la cual se calculó.,D-01 D-42,PT-D01 PT-D02 PT-D28 PT-D29,EX-D06 EX-D07,CA-D04 CA-D08
+PD-02,Ninguna medida aislada representará completamente el comportamiento de una variable.,D-02 D-03 D-04 D-05 D-06 D-07 D-08 D-09 D-10 D-11 D-12 D-13 D-14 D-15 D-16 D-23 D-24 D-25 D-26 D-27 D-28 D-29 D-30 D-42,PT-D03 PT-D09 PT-D17 PT-D18 PT-D29,EX-D03,CA-D10 CA-D11
+PD-03,La tendencia central deberá acompañarse de medidas de dispersión.,D-02 D-03 D-04 D-05 D-06 D-07 D-08 D-09 D-10 D-11 D-12 D-13 D-14 D-15 D-16,PT-D03 PT-D04 PT-D05 PT-D06 PT-D07 PT-D08 PT-D09 PT-D10 PT-D11 PT-D12 PT-D13,EX-D03 EX-D04,CA-D11
+PD-04,Los conteos conservarán su distribución empírica discreta.,D-17 D-18 D-19 D-20 D-21 D-22 D-31,PT-D14 PT-D15 PT-D16 PT-D20,EX-D01 EX-D04,CA-D11
+PD-05,Los ceros confirmados formarán parte de la distribución.,D-17 D-18 D-19 D-20 D-21 D-22 D-23 D-24 D-25 D-26 D-27 D-28 D-29 D-30,PT-D02 PT-D14 PT-D19,EX-D06,CA-D05
+PD-06,Los datos desconocidos no se tratarán como ceros.,D-01,PT-D01 PT-D02 PT-D19,EX-D06,CA-D05
+PD-07,El orden cronológico de las observaciones deberá conservarse.,D-35 D-36 D-37 D-38,PT-D22 PT-D23 PT-D24 PT-D25 PT-D26,EX-D02 EX-D06,CA-D09
+PD-08,Los valores extremos no se eliminarán automáticamente.,D-39 D-40 D-41,PT-D07 PT-D13 PT-D27,EX-D06,CA-D07
+PD-09,Las estadísticas absolutas y normalizadas se analizarán separadamente.,D-32 D-33 D-34,PT-D21,EX-D03 EX-D06,CA-D06
+PD-10,La frecuencia histórica no se interpretará automáticamente como probabilidad futura.,D-17 D-18 D-19 D-20 D-21 D-22 D-31,PT-D14 PT-D15 PT-D20,EX-D01,CA-D10
+PD-11,"Los diagnósticos serán indicadores de investigación, no conclusiones predictivas definitivas.",D-42,PT-D26 PT-D29,EX-D02,CA-D10
+PD-12,"Todos los procedimientos deberán ser reproducibles, versionados y matemáticamente trazables.",D-01 D-02 D-03 D-04 D-05 D-06 D-07 D-08 D-09 D-10 D-11 D-12 D-13 D-14 D-15 D-16 D-17 D-18 D-19 D-20 D-21 D-22 D-23 D-24 D-25 D-26 D-27 D-28 D-29 D-30 D-31 D-32 D-33 D-34 D-35 D-36 D-37 D-38 D-39 D-40 D-41 D-42,PT-D30,EX-D01 EX-D02 EX-D03 EX-D04 EX-D05 EX-D06 EX-D07 EX-D08,CA-D01 CA-D02 CA-D03 CA-D04 CA-D05 CA-D06 CA-D07 CA-D08 CA-D09 CA-D10 CA-D11 CA-D12 CA-D13 CA-D14 CA-D15 CA-D16

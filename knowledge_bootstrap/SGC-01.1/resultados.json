@@ -1,0 +1,117 @@
+{
+  "alcance": "SGC-01.1",
+  "archivos": 7299,
+  "comprobacion_adicional": "tmpva8h63pl sin entradas en dos listados autorizados de metadatos con código de salida 0. No se cuenta como archivo protegido.",
+  "criterios": {
+    "CA-S01": {
+      "estado": "PASS",
+      "evidencia": "Raíz resuelta y directorios de proyecto presentes"
+    },
+    "CA-S02": {
+      "estado": "PASS",
+      "evidencia": "exclusiones.csv y estados de alcance"
+    },
+    "CA-S03": {
+      "estado": "PASS",
+      "evidencia": "inventario_archivos.csv e inventario_documental.csv"
+    },
+    "CA-S04": {
+      "estado": "PASS",
+      "evidencia": "inventario_investigaciones.csv y referencias_documentales.csv"
+    },
+    "CA-S05": {
+      "estado": "PASS",
+      "evidencia": "Procedencia por fila y cotejo de manifiestos"
+    },
+    "CA-S06": {
+      "estado": "PASS",
+      "evidencia": "duplicados_exactos.csv y conflictos_versiones.csv"
+    },
+    "CA-S07": {
+      "estado": "PASS",
+      "evidencia": "pendientes_documentales.csv"
+    },
+    "CA-S08": {
+      "estado": "PASS",
+      "evidencia": "diagnostico_MET-01.4.md y quince bloques"
+    },
+    "CA-S09": {
+      "estado": "PASS",
+      "evidencia": "Inventarios iguales en el alcance verificable"
+    },
+    "CA-S10": {
+      "estado": "PASS",
+      "evidencia": "Inspección de comandos y módulos estándar"
+    },
+    "CA-S11": {
+      "estado": "PASS",
+      "evidencia": "Exclusiones preventivas por rutas, tipología y selección de fuentes"
+    },
+    "CA-S12": {
+      "estado": "PASS",
+      "evidencia": "Verificación independiente de ambos ZIP, manifiesto y CRC"
+    }
+  },
+  "decisiones": 15,
+  "discrepancias_de_hash": 0,
+  "documentos_locales": 456,
+  "documentos_y_entradas": 602,
+  "duplicados_con_zip": {
+    "copias_adicionales": 567,
+    "grupos": 278,
+    "miembros": 845
+  },
+  "duplicados_locales": {
+    "copias_adicionales": 421,
+    "grupos": 159,
+    "miembros": 580
+  },
+  "entradas": 146,
+  "estado": "PASS sujeto a verificación independiente de paquetes",
+  "excluidos_contenido": 907,
+  "fuentes": {
+    "archivos": 183,
+    "bytes": 431994,
+    "ruta": "C:\\Users\\jnieves4\\StatsHub-MCP\\knowledge_bootstrap\\SGC-01.1\\SGC-01.1_fuentes_documentales.zip",
+    "sha256": "ccc9ba333d829232f371a16e002736c40519afad87e1017672c5513cfd89d153"
+  },
+  "hallazgos": 11,
+  "homonimos": 49,
+  "integridad": {
+    "altas": [],
+    "bajas": [],
+    "cambios": [],
+    "inaccesibles_en_entorno": [
+      "methodology/MET-01.3/tmpva8h63pl"
+    ]
+  },
+  "integridad_documental": {
+    "ID-01 ORIGINAL": 143,
+    "PENDIENTE_VERIFICACIÓN": 459
+  },
+  "investigaciones_con_documentos": [
+    "INV-04.1",
+    "INV-04.2",
+    "INV-04.3",
+    "INV-04.4",
+    "INV-05",
+    "INV-06",
+    "MET-01.2-EXP-01",
+    "MET-01.3-EXP-01",
+    "MET-01.3-EXP-02"
+  ],
+  "met014": "BLOCKED",
+  "objetos_buscados": 52,
+  "pendientes": 61,
+  "python": "3.15.3 (tags/v3.15.3:3c3c05e, Dec  8 2026, 12:38:11) [MSC v.1952 64 bit (AMD64)]",
+  "raiz": "C:\\Users\\jnieves4\\StatsHub-MCP",
+  "referencias": 6922,
+  "registros_hallazgos": 15,
+  "relaciones_explicitas": 4,
+  "verificados": 6392,
+  "zip_historicos": [
+    "methodology/MET-01.2/MET-01.2_evidencias_auditoria.zip",
+    "methodology/MET-01.3-EXP-02/MET-01.3-EXP-02_evidencias_auditoria.zip",
+    "methodology/MET-01.3/MET-01.3_evidencias_auditoria.zip"
+  ]
+}

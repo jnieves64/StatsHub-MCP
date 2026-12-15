@@ -1,0 +1,16 @@
+﻿id,asunto,decision,ruta,lineas,estado
+FD-01,Asimetría y exceso de curtosis,Autorización reportada de las dos correcciones. Referencias anteriores conservadas,methodology/MET-01.3/aclaracion.md,2,AP-05 APROBACIÓN_NO_VERIFICADA
+ADR-01,ADR-01 · Núcleo operativo,Elegir CLI modular local,research/INV-05/decisiones_arquitectonicas.md,5-13,AP-01 PROPUESTA
+ADR-02,ADR-02 · Integración,Adaptador inyectado por proveedor,research/INV-05/decisiones_arquitectonicas.md,20-28,AP-01 PROPUESTA
+ADR-03,ADR-03 · Sesiones,Reutilizable configurable con alternativa por intento,research/INV-05/decisiones_arquitectonicas.md,35-43,AP-01 PROPUESTA
+ADR-04,ADR-04 · Control,Libro SQLite global con conciliación,research/INV-05/decisiones_arquitectonicas.md,50-58,AP-01 PROPUESTA
+ADR-05,ADR-05 · Unidades y derechos,Bloquear consumo y retención desconocidos,research/INV-05/decisiones_arquitectonicas.md,65-73,AP-01 PROPUESTA
+ADR-06,ADR-06 · Almacenamiento,Dos bases con acuses idempotentes,research/INV-05/decisiones_arquitectonicas.md,80-88,AP-01 PROPUESTA
+ADR-07,ADR-07 · Originales,Preferir BLOB autorizado y preparación temporal permitida,research/INV-05/decisiones_arquitectonicas.md,95-103,AP-01 PROPUESTA
+ADR-08,ADR-08 · Identidad temporal,Instantáneas por tiempo efectivo y conocimiento,research/INV-05/decisiones_arquitectonicas.md,110-118,AP-01 PROPUESTA
+ADR-09,ADR-09 · Presencia,"Distinguir cero, ausente y nulo",research/INV-05/decisiones_arquitectonicas.md,125-133,AP-01 PROPUESTA
+ADR-10,ADR-10 · Cálculo,Posterior como referencia y comparar incremental,research/INV-05/decisiones_arquitectonicas.md,140-148,AP-01 PROPUESTA
+ADR-11,ADR-11 · Plazo,Persistir un solo vencimiento desde preparación,research/INV-05/decisiones_arquitectonicas.md,155-163,AP-01 PROPUESTA
+ADR-12,ADR-12 · Incertidumbre,Retener cargo y no repetir automáticamente,research/INV-05/decisiones_arquitectonicas.md,170-178,AP-01 PROPUESTA
+ADR-13,ADR-13 · Credenciales,Mantener memoria y diferir persistencia,research/INV-05/decisiones_arquitectonicas.md,185-193,AP-01 PROPUESTA
+ADR-14,ADR-14 · Piloto,Ficha de autorización y una lectura candidata,research/INV-05/decisiones_arquitectonicas.md,200-208,AP-01 PROPUESTA

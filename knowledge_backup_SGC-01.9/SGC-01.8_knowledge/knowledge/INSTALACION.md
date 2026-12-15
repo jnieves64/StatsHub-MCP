@@ -1,0 +1,3 @@
+# Instalación controlada
+
+En Windows, entregar este ZIP a Codex. Verificar SHA-256 externo, extraer en carpeta temporal fuera del proyecto, ejecutar únicamente tools/verificar.py con Python local. Confirmar raíz real del proyecto y ausencia de knowledge; si existe, detenerse sin sobrescribir. Copiar la carpeta knowledge completa a una carpeta provisional hermana y verificar allí; renombrar a knowledge solo si destino sigue ausente. Verificar nuevamente. Inventariar hashes del proyecto antes/después excluyendo exclusivamente la nueva carpeta; reportar cualquier diferencia y detenerse. No borrar archivos, no instalar, no red, no Git, no ejecutar scripts históricos. No sincronizar con Drive. Entregar ruta, hashes, resultado del verificador y comparación de inventarios.

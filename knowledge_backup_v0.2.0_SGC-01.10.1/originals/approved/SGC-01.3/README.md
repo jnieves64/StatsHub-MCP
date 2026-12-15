@@ -1,0 +1,2 @@
+# Entrega SGC-01.3
+Candidata 0.1.0. Leer INV_CONSOLIDADO.md y PRUEBAS_01_06.md; consultar originales mediante INDICE_FUENTES_INV.json. Los pendientes históricos y su actualización se conservan separados. No instalar aún en knowledge/; incorporación controlada en SGC-01.8. No se modifica SGC-01.2 aprobado. Siguiente actividad tras aprobación: SGC-01.4 REQ. MET-01.4-C sigue bloqueada. No se verificó exhaustivamente la ausencia de secretos en cada fuente; revisar antes de sincronizar con Drive. No se incluyen los DOCX deportivos originales en el paquete.

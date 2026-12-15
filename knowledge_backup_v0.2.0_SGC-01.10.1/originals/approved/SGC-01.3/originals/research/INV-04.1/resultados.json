@@ -1,0 +1,109 @@
+{
+  "id": "INV-04.1",
+  "fecha": "2026-12-14",
+  "ruta": "C:\\Users\\pc\\StatsHub-MCP",
+  "python": "3.15.3 (tags/v3.15.3:3c3c05e, Dec  8 2026, 12:38:11) [MSC v.1952 64 bit (AMD64)]",
+  "interprete": "C:\\Users\\pc\\StatsHub-MCP\\.venv\\Scripts\\python.exe",
+  "git": "2.42.0.windows.2",
+  "sha256": {
+    "main.py": "F3BF333519A300C58DD56A54B71A4F290B0B555EBC2DC74F774447E067135507",
+    "src/client.py": "A534D49B9EDF8FDD625540E4525133B3479BB00869C4ED8FB55FFF3367AD6CE0",
+    "src/auth.py": "D26627C62888FDA1953CA45DD1A2DC0F892E57CDFE36F99A08B55656999C20AF",
+    "src/storage.py": "ECC35D85191085863A245D6E5C9F029D8D62D85DEC635DE2B5DC67D9F2B9B22E",
+    "src/callback_server.py": "5E221080EE65361995B5C4EBB6E8295AD243D13BCC2B79A208EA098F2D376045",
+    "requirements.txt": "B910ACC94AA18484B8F6A2D8348BDE55B4A332D1B0B4090ECE2AB90DB3EF9353",
+    ".gitignore": "4988D84D73D6B2542D8E1DA035A46F0D1CA8E744D8E20F92D650E112BB270521"
+  },
+  "dependencias_verificadas": {
+    "annotated-doc": "0.0.7",
+    "annotated-types": "0.8.0",
+    "anyio": "4.16.0",
+    "attrs": "26.1.0",
+    "cffi": "2.1.1",
+    "click": "8.5.1",
+    "colorama": "0.4.6",
+    "cryptography": "51.0.1",
+    "h11": "0.16.0",
+    "httpcore2": "2.18.1",
+    "httpx2": "2.18.1",
+    "idna": "3.22",
+    "jsonschema": "4.26.0",
+    "jsonschema-specifications": "2025.9.1",
+    "markdown-it-py": "4.3.0",
+    "mcp": "2.3.0",
+    "mcp-types": "2.3.0",
+    "mdurl": "0.1.2",
+    "opentelemetry-api": "1.46.1",
+    "pycparser": "3.12",
+    "pydantic": "2.14.4",
+    "pydantic_core": "2.50.5",
+    "Pygments": "2.21.0",
+    "PyJWT": "2.15.1",
+    "python-dotenv": "1.2.4",
+    "python-multipart": "0.0.34",
+    "pywin32": "312",
+    "referencing": "0.37.0",
+    "rich": "15.0.0",
+    "rpds-py": "2026.9.1",
+    "shellingham": "1.5.4",
+    "sse-starlette": "3.8.0",
+    "starlette": "1.10.0",
+    "truststore": "0.10.5",
+    "typer": "0.29.3",
+    "typing-inspection": "0.4.5",
+    "typing_extensions": "4.16.0",
+    "uvicorn": "0.57.0"
+  },
+  "pruebas": {
+    "sintaxis": [
+      "main.py",
+      "src/client.py",
+      "src/auth.py",
+      "src/storage.py",
+      "src/callback_server.py"
+    ],
+    "importacion": "src.client y dependencias",
+    "call_tool_disponible": true,
+    "sqlite": "en memoria, ida y vuelta",
+    "json_sintetico": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Prueba sintetica"
+        }
+      ],
+      "structuredContent": {
+        "valores": [
+          0,
+          null,
+          7
+        ]
+      },
+      "isError": false,
+      "_meta": {
+        "test": true
+      }
+    }
+  },
+  "documentado": [
+    "MCP remoto",
+    "Streamable HTTP",
+    "OAuth MCP",
+    "DCR",
+    "mcpServer/tool/call",
+    "mcpToolCall"
+  ],
+  "no_demostrado": [
+    "StatsHub desde Codex",
+    "fidelidad de bytes originales",
+    "puente automatico a Python",
+    "SQLite en disco"
+  ],
+  "acciones": {
+    "conexiones_statshub": 0,
+    "consultas": 0,
+    "registros": 0,
+    "tokens_solicitados": 0,
+    "main_ejecutado": false
+  }
+}

@@ -1,0 +1,1538 @@
+Queda formalmente aprobado el dictamen MET-01.3-D2, el cierre de MET-01.3 con nivel **N3 — Validada sintéticamente**, la resolución de HA-11 a HA-17 y la incorporación de HA-18 a HA-21 al registro maestro de hallazgos.
+
+Avanzamos hacia una de las investigaciones más determinantes para la calidad estadística de nuestra aplicación. Hasta ahora hemos establecido cómo representar y analizar las observaciones. A partir de esta etapa determinaremos **qué observaciones debemos utilizar, bajo qué condiciones y con qué relevancia estadística**.
+
+# **MET-01.4-A — Definición conceptual de muestras, filtros y ponderaciones**
+
+PROGRAMA MAESTRO DE INVESTIGACIÓN METODOLÓGICA
+
+## **MET-01.4 — Muestras, filtros y ponderaciones**
+
+Etapas metodológicas completadas
+
+**3/16 · 18,75%**
+
+**MET-01.4-A — Definición conceptual**
+
+En desarrollo
+
+**MET-01.4-B — Fundamentación bibliográfica y formulación matemática**
+
+Pendiente
+
+**MET-01.4-C — Experimentación mediante Codex**
+
+Pendiente
+
+**MET-01.4-D — Auditoría independiente y dictamen**
+
+Pendiente
+
+Objetivo de madurez
+
+**N3**
+
+# **1. Planteamiento del problema**
+
+Una de las principales debilidades de los sistemas de análisis deportivo consiste en utilizar muestras históricas sin evaluar suficientemente su representatividad respecto al encuentro que se pretende analizar.
+
+Por ejemplo, para estimar los remates de un jugador, podríamos utilizar:
+
+- Sus últimos cinco partidos.
+- Sus últimos diez partidos como titular.
+- Todos sus encuentros de la temporada.
+- Sus partidos como visitante.
+- Sus encuentros desempeñando una posición determinada.
+- Sus actuaciones frente a rivales con características similares.
+
+Todas estas muestras pueden ser matemáticamente válidas y, sin embargo, representar comportamientos estadísticos diferentes.
+
+El problema no consiste únicamente en recuperar una cantidad determinada de partidos. Consiste en determinar qué información histórica resulta pertinente para el objetivo del análisis.
+
+## **1.1. El conflicto entre cantidad y comparabilidad**
+
+Consideremos el siguiente ejemplo exclusivamente sintético.
+
+### **Comportamiento histórico de un jugador**
+
+20 apariciones · Remates por encuentro · De la más antigua a la más reciente
+
+Últimos 20
+
+# **2,45**
+
+Remates/partido
+
+Últimos 10
+
+# **3,60**
+
+Remates/partido
+
+Últimos 5
+
+# **4,40**
+
+Remates/partido
+
+La muestra extensa contiene más información histórica, pero podría incorporar comportamientos que ya no representan adecuadamente el contexto actual.
+
+La muestra reciente podría reflejar mejor el comportamiento presente, pero también ser más sensible a fluctuaciones aleatorias.
+
+Ninguna de las dos debe considerarse automáticamente superior.
+
+Esta investigación deberá establecer los mecanismos necesarios para evaluar ese conflicto sin adoptar decisiones arbitrarias.
+
+# **2. Objetivos de la investigación**
+
+## **2.1. Objetivo general**
+
+Desarrollar un marco metodológico reproducible para construir, filtrar, comparar y ponderar muestras históricas, preservando su integridad estadística, comparabilidad contextual, disponibilidad temporal y trazabilidad.
+
+## **2.2. Objetivos específicos**
+
+| ID     | Objetivo                                                                 |
+| ------ | ------------------------------------------------------------------------ |
+| OE-M01 | Definir las unidades de observación y los universos históricos.          |
+| OE-M02 | Diferenciar observaciones solicitadas, disponibles, elegibles y válidas. |
+| OE-M03 | Establecer una arquitectura de muestras históricas complementarias.      |
+| OE-M04 | Clasificar los filtros según su finalidad y obligatoriedad.              |
+| OE-M05 | Definir ventanas históricas configurables.                               |
+| OE-M06 | Establecer mecanismos de comparación entre muestras.                     |
+| OE-M07 | Investigar ponderaciones estadísticas y temporales.                      |
+| OE-M08 | Representar el tamaño efectivo de muestras ponderadas.                   |
+| OE-M09 | Detectar solapamientos, dependencia y sesgos de selección.               |
+| OE-M10 | Impedir la incorporación de información futura.                          |
+| OE-M11 | Resolver HA-19, HA-20 y HA-21.                                           |
+| OE-M12 | Integrar el sistema de muestras con MET-01.3.                            |
+| OE-M13 | Preservar la eficiencia computacional y reutilización de datos.          |
+
+# **3. Dependencias metodológicas**
+
+MET-01.4 no constituirá un componente aislado. Utilizará los resultados de las investigaciones anteriores y proporcionará las muestras necesarias para las siguientes.
+
+**MET-01.2**
+
+Contratos matemáticos y semánticos
+
+**MET-01.3**
+
+Estadística descriptiva y diagnóstico
+
+**MET-01.4**\
+Muestras, filtros y ponderaciones
+
+Selección y representación de información histórica
+
+**MET-01.5**
+
+Exposición y roles
+
+**MET-01.6**
+
+Modelización colectiva
+
+**MET-01.7**
+
+Modelización individual
+
+**MET-01.8**
+
+Modelos probabilísticos
+
+**MET-01.11**
+
+Validación temporal
+
+**MET-01.12**
+
+Calidad y suficiencia
+
+MET-01.4 definirá cómo construir y representar muestras, pero no establecerá todavía qué tamaño garantiza una predicción fiable. Esa decisión dependerá de la variable, el modelo y la validación empírica posterior.
+
+# **4. Alternativas metodológicas**
+
+Antes de formular la arquitectura definitiva, debemos comparar tres enfoques posibles.
+
+## **Alternativa A — Muestras históricas fijas**
+
+Utilizar siempre una cantidad predeterminada de encuentros, por ejemplo, los últimos diez partidos elegibles.
+
+| Aspecto                        | Evaluación       |
+| ------------------------------ | ---------------- |
+| Implementación                 | Sencilla         |
+| Reproducibilidad               | Alta             |
+| Comparabilidad entre entidades | Alta en cantidad |
+| Adaptabilidad contextual       | Baja             |
+| Riesgo de muestra insuficiente | Variable         |
+| Coste computacional            | Bajo             |
+
+Su principal limitación consiste en asumir que una misma ventana representa adecuadamente a todos los equipos, jugadores y variables.
+
+## **Alternativa B — Muestras estrictamente contextuales**
+
+Seleccionar únicamente observaciones que coincidan con las características del próximo encuentro.
+
+Por ejemplo, partidos como visitante, en la misma competición, desempeñando la misma posición y frente a rivales de características similares.
+
+| Aspecto                         | Evaluación          |
+| ------------------------------- | ------------------- |
+| Implementación                  | Compleja            |
+| Comparabilidad contextual       | Potencialmente alta |
+| Disponibilidad de observaciones | Limitada            |
+| Riesgo de sobresegmentación     | Alto                |
+| Estabilidad estadística         | Variable            |
+| Coste computacional             | Medio-alto          |
+
+Su principal limitación consiste en reducir excesivamente las muestras mediante la acumulación de filtros.
+
+## **Alternativa C — Arquitectura jerárquica, adaptativa y multimuestreo**
+
+Construir varias muestras complementarias a partir de un universo histórico común, evaluar sus características y conservar las diferencias entre ellas.
+
+**Universo histórico común**
+
+Observaciones únicas, válidas temporalmente y trazables
+
+General
+
+Reciente
+
+Competitiva
+
+Localía
+
+Funcional
+
+Contextual
+
+**Evaluación individual de muestras**
+
+Cobertura · Dispersión · Comparabilidad · Exposición · Solapamiento
+
+**Selección y combinación condicionadas**
+
+Según objetivos, restricciones y futura evidencia empírica
+
+| Aspecto                     | Evaluación                         |
+| --------------------------- | ---------------------------------- |
+| Implementación              | Modular, de complejidad media-alta |
+| Adaptabilidad               | Alta                               |
+| Aprovechamiento histórico   | Alto                               |
+| Trazabilidad                | Alta                               |
+| Riesgo de sobresegmentación | Controlable                        |
+| Coste computacional         | Optimizable mediante reutilización |
+
+### **Recomendación: alternativa C**
+
+Es la alternativa más coherente con la arquitectura jerárquica de muestras que aprobamos durante la definición de requisitos del sistema.
+
+No obliga a elegir anticipadamente entre recencia, cantidad o comparabilidad. Permite investigar su utilidad y establecer posteriormente políticas respaldadas por evidencia.
+
+# **5. Arquitectura conceptual de observaciones**
+
+## **5.1. Unidad de observación**
+
+Una observación será el registro estadístico asociado a una unidad identificable y a un periodo determinado.
+
+Conservaremos las cuatro unidades fundamentales de MET-01.2.
+
+| Unidad            | Ejemplo                             |
+| ----------------- | ----------------------------------- |
+| Encuentro         | Total de córners de un partido.     |
+| Equipo-encuentro  | Remates de un equipo en un partido. |
+| Jugador-encuentro | Faltas cometidas por un jugador.    |
+| Árbitro-encuentro | Tarjetas mostradas por el árbitro.  |
+
+La identidad de una observación deberá incluir la entidad, el encuentro, la variable, el periodo, la modalidad estadística, la definición y su versión.
+
+Dos observaciones con el mismo valor no son necesariamente duplicadas. Dos registros procedentes de diferentes consultas tampoco representan necesariamente observaciones independientes.
+
+## **5.2. Universo histórico**
+
+Definiremos el universo histórico como el conjunto de observaciones potencialmente disponibles antes de una fecha de corte determinada.
+
+Conceptualmente:
+
+\\[ U\_{\tau}=\\{o_i:t\_{\text{disponible},i}\leq\tau\\} \\]
+
+Donde:
+
+- \\(o_i\\) representa una observación histórica.
+- \\(\tau\\) representa la fecha de corte del análisis.
+- \\(t\_{\text{disponible},i}\\) representa el instante en que la información estuvo disponible.
+
+El instante del encuentro y el instante de disponibilidad de sus estadísticas deberán mantenerse diferenciados.
+
+## **5.3. Fecha de corte y conocimiento disponible**
+
+La disponibilidad histórica debe evaluarse respecto al momento en que se habría generado el análisis.
+
+No será suficiente comprobar que un partido ocurrió antes del encuentro objetivo.
+
+Si una estadística fue corregida posteriormente, una validación retrospectiva estricta deberá distinguir entre la versión conocida originalmente y la versión corregida.
+
+Cuando no pueda demostrarse qué información estaba disponible en el momento histórico, deberá registrarse esa limitación.
+
+# **6. Arquitectura jerárquica de muestras históricas**
+
+Recuperaremos las ocho familias de muestras definidas previamente en REQ-01.4, ampliando su tratamiento metodológico.
+
+| ID    | Familia                  | Finalidad                                                        |
+| ----- | ------------------------ | ---------------------------------------------------------------- |
+| MH-01 | General                  | Representar el comportamiento histórico amplio.                  |
+| MH-02 | Reciente                 | Evaluar el comportamiento de las últimas apariciones elegibles.  |
+| MH-03 | Competitiva              | Diferenciar competiciones y entornos competitivos.               |
+| MH-04 | Localía                  | Representar actuaciones como local, visitante o en sede neutral. |
+| MH-05 | Funcional                | Diferenciar posiciones, roles y condiciones de participación.    |
+| MH-06 | Contextual               | Evaluar observaciones con características comparables.           |
+| MH-07 | Enfrentamientos directos | Examinar antecedentes frente al mismo rival.                     |
+| MH-08 | Comercial ajustada       | Representar modalidades estadísticas comerciales separadas.      |
+
+## **6.1. MH-01 — Muestra general**
+
+Será la referencia histórica amplia de una entidad y variable.
+
+Permitirá calcular distribuciones empíricas, variabilidad general, frecuencia de ceros, tendencias y posibles cambios de comportamiento.
+
+No significa necesariamente utilizar toda la carrera de un jugador. Su horizonte deberá estar explícitamente delimitado.
+
+## **6.2. MH-02 — Muestra reciente**
+
+Representará las últimas observaciones elegibles respecto a la fecha de corte.
+
+Podrá contener ventanas como L5, L10, L15, L20, L30 y L50.
+
+Estas denominaciones representan tamaños objetivo, no garantías de disponibilidad ni reglas definitivas de suficiencia.
+
+## **6.3. MH-03 — Muestra competitiva**
+
+Permitirá diferenciar el comportamiento en ligas nacionales, competiciones europeas y otros torneos.
+
+Una competición no se considerará automáticamente equivalente a otra.
+
+La combinación entre competiciones requerirá justificación y, posteriormente, evidencia sobre su comparabilidad.
+
+## **6.4. MH-04 — Muestra por localía**
+
+Diferenciará actuaciones como local, visitante y sede neutral.
+
+La localía deberá asociarse correctamente a la entidad analizada, no simplemente a la posición de los equipos en el registro del encuentro.
+
+## **6.5. MH-05 — Muestra funcional**
+
+Representará condiciones de participación como titularidad, posición, rol táctico y exposición.
+
+En esta etapa definiremos su interfaz y mecanismos de filtrado.
+
+La interpretación detallada de minutos, sustituciones y roles corresponderá a MET-01.5.
+
+## **6.6. MH-06 — Muestra contextual**
+
+Permitirá construir muestras según características del rival, estilo de juego, ritmo, comportamiento territorial u otras condiciones relevantes.
+
+No inventaremos equivalencias tácticas ni fijaremos todavía umbrales de similitud.
+
+MET-01.9 proporcionará posteriormente los mecanismos cuantitativos necesarios.
+
+## **6.7. MH-07 — Enfrentamientos directos**
+
+Los antecedentes frente al mismo rival se conservarán como una muestra complementaria.
+
+No recibirán automáticamente mayor relevancia que las muestras generales o recientes.
+
+Un enfrentamiento antiguo puede involucrar entrenadores, jugadores y estructuras tácticas completamente diferentes.
+
+## **6.8. MH-08 — Muestra comercial ajustada**
+
+Representará estadísticas modificadas conforme a una modalidad comercial específica.
+
+Las observaciones reales del jugador deberán permanecer separadas de las estadísticas ajustadas por sustituciones u otras reglas comerciales.
+
+No asumiremos equivalencia entre la función Super suplente de StatsHub y Suplente de Oro de Betano sin una homologación posterior.
+
+# **7. Clasificación metodológica de filtros**
+
+Los filtros no tendrán todos la misma función ni podrán relajarse de la misma manera.
+
+Propongo conservar tres niveles fundamentales.
+
+**F1 — Filtros obligatorios de integridad**
+
+Identidad, fecha de corte, definición estadística, periodo, modalidad y validez matemática.
+
+No pueden relajarse para aumentar artificialmente la muestra.
+
+**F2 — Filtros de comparabilidad**
+
+Competición, localía, titularidad, posición, exposición y otras características funcionales.
+
+Su flexibilización exige construir una muestra diferente y documentar sus limitaciones.
+
+**F3 — Filtros contextuales**
+
+Características tácticas, perfiles de rivales, circunstancias competitivas y similitud contextual.
+
+Requieren información suficiente y criterios cuantitativos posteriormente validados.
+
+## **7.1. Estados de evaluación de filtros**
+
+Cada observación podrá producir uno de cuatro resultados frente a un filtro.
+
+| Estado           | Significado                                 |
+| ---------------- | ------------------------------------------- |
+| `MATCH`          | Cumple la condición.                        |
+| `NO_MATCH`       | Incumple la condición.                      |
+| `UNKNOWN`        | No existe información suficiente.           |
+| `NOT_APPLICABLE` | El filtro no corresponde a esa observación. |
+
+La ausencia de información sobre la posición de un jugador no demuestra que desempeñó una posición diferente.
+
+Por tanto, `UNKNOWN` no podrá convertirse silenciosamente en `NO_MATCH`.
+
+## **7.2. Filtros combinados**
+
+El sistema deberá admitir intersecciones, uniones y exclusiones explícitas.
+
+Por ejemplo:
+
+\\[ S=A\cap B\cap C \\]
+
+Donde:
+
+- \\(A\\): encuentros como titular.
+- \\(B\\): encuentros como visitante.
+- \\(C\\): encuentros de una competición determinada.
+
+La pertenencia a cada conjunto deberá conservarse individualmente.
+
+Esto permitirá identificar qué filtro reduce la muestra y qué observaciones podrían recuperarse mediante una política alternativa.
+
+## **7.3. Efecto de la sobresegmentación**
+
+### **Simulador de filtrado histórico**
+
+Universo sintético de 40 observaciones
+
+Titularidad
+
+Misma competición
+
+Como visitante
+
+Mismo rol
+
+Rival comparable
+
+Observaciones elegibles
+
+# **21/40**
+
+Retención histórica
+
+# **52.5%**
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12
+
+13
+
+14
+
+15
+
+16
+
+17
+
+18
+
+19
+
+20
+
+21
+
+22
+
+23
+
+24
+
+25
+
+26
+
+27
+
+28
+
+29
+
+30
+
+31
+
+32
+
+33
+
+34
+
+35
+
+36
+
+37
+
+38
+
+39
+
+40
+
+Una muestra más específica no es necesariamente una muestra estadísticamente superior.
+
+# **8. Ventanas históricas**
+
+## **8.1. Ventanas por número de apariciones**
+
+Representarán las últimas \\(N\\) observaciones elegibles anteriores a la fecha de corte.
+
+Por ejemplo:
+
+\\[ S\_{L10}=\text{últimas 10 apariciones elegibles} \\]
+
+Deberemos distinguir entre dos operaciones:
+
+| Operación                         | Interpretación                                              |
+| --------------------------------- | ----------------------------------------------------------- |
+| Filtrar y después seleccionar L10 | Últimas diez apariciones que cumplen los filtros.           |
+| Seleccionar L10 y después filtrar | Apariciones elegibles dentro de los últimos diez registros. |
+
+Estas operaciones no son equivalentes.
+
+La primera será la convención principal para las muestras denominadas últimas \\(N\\) apariciones elegibles.
+
+La segunda podrá utilizarse cuando el objetivo sea analizar una ventana reciente fija, conservando explícitamente su denominador original.
+
+## **8.2. Ventanas por tiempo calendario**
+
+Permitirán seleccionar observaciones comprendidas dentro de un intervalo temporal.
+
+Por ejemplo:
+
+- Últimos 30 días.
+- Últimos 90 días.
+- Últimos 180 días.
+- Últimos 365 días.
+
+Estos horizontes serán parámetros experimentales, no ventanas recomendadas universalmente.
+
+## **8.3. Ventanas por temporada**
+
+Podrán representar la temporada actual, temporadas anteriores o periodos competitivos explícitos.
+
+Las transiciones entre temporadas deberán conservarse como información contextual.
+
+## **8.4. Ventanas funcionales o estructurales**
+
+Podrán delimitar periodos asociados a cambios documentados de entrenador, equipo, posición, rol o condiciones de participación.
+
+La fecha de inicio de estos periodos no podrá determinarse utilizando información posterior a la fecha de corte.
+
+## **8.5. Comparación simultánea de ventanas**
+
+### **Comparación de ventanas históricas**
+
+L5L10L15L20
+
+Media
+
+# **3.60**
+
+Desviación muestral
+
+# **1.26**
+
+Tamaño válido
+
+# **10**
+
+La línea discontinua representa la media de la ventana seleccionada.
+
+El sistema deberá comparar no solamente las medias, sino también la dispersión, distribución, cobertura, exposición y estabilidad de cada ventana.
+
+# **9. Marco de cobertura y elegibilidad**
+
+Reutilizaremos el marco explícito desarrollado en MET-01.3-EXP-02, ampliándolo para representar correctamente los procesos de selección histórica.
+
+## **9.1. Separación entre elegibilidad y validez**
+
+Una observación puede ser elegible según los filtros y, sin embargo, no disponer de una estadística válida.
+
+Por ejemplo, un jugador pudo ser titular en el encuentro solicitado, pero el proveedor no suministró sus remates.
+
+También puede existir una estadística válida correspondiente a un encuentro que no cumple los filtros seleccionados.
+
+Por ello, elegibilidad y validez deberán evaluarse como dimensiones diferentes.
+
+| Observación | Elegibilidad | Estado estadístico |
+| ----------- | ------------ | ------------------ |
+| A           | Elegible     | OBSERVED           |
+| B           | Elegible     | ZERO               |
+| C           | Elegible     | ABSENT             |
+| D           | No elegible  | OBSERVED           |
+| E           | Desconocida  | OBSERVED           |
+| F           | Elegible     | INVALID            |
+
+Solo A y B podrán incorporarse al cálculo de la muestra válida de este ejemplo.
+
+## **9.2. Ampliación de marcos**
+
+Propongo distinguir seis componentes:
+
+| Símbolo               | Componente                                                  |
+| --------------------- | ----------------------------------------------------------- |
+| \\(N_u\\)             | Universo histórico identificado.                            |
+| \\(N_s\\)             | Tamaño objetivo solicitado.                                 |
+| \\(N_d\\)             | Observaciones disponibles dentro del marco correspondiente. |
+| \\(N_e\\)             | Observaciones elegibles.                                    |
+| \\(n\\)               | Observaciones válidas seleccionadas.                        |
+| \\(N\_{\text{eff}}\\) | Tamaño efectivo asociado a una ponderación.                 |
+
+Es importante que el universo consultado pueda superar el tamaño solicitado.
+
+Por ejemplo, para obtener diez apariciones como titular, podríamos necesitar revisar quince encuentros históricos.
+
+El sistema no deberá considerar los quince registros como un error de cobertura.
+
+## **9.3. Indicadores de cobertura diferenciados**
+
+Además de los indicadores existentes, investigaremos medidas que distingan:
+
+- Disponibilidad de información.
+- Retención por filtros.
+- Validez de observaciones elegibles.
+- Cumplimiento del tamaño objetivo.
+- Cobertura temporal.
+- Cobertura contextual.
+- Disponibilidad de exposición.
+
+Estas razones deberán identificar explícitamente sus numeradores y denominadores.
+
+No se consolidarán automáticamente en una puntuación global.
+
+# **10. Ponderaciones estadísticas**
+
+Una muestra puede conservar todas sus observaciones válidas y, al mismo tiempo, asignarles diferentes niveles de influencia.
+
+La ponderación será una transformación explícita de la muestra, no una modificación de los valores históricos.
+
+## **10.1. Media ponderada**
+
+Para observaciones \\(x_1,\ldots,x_n\\), con pesos no negativos:
+
+\\[ \bar{x}\_w= \frac{\sum\_{i=1}^{n}w_ix_i} {\sum\_{i=1}^{n}w_i} \\]
+
+La suma de los pesos deberá ser estrictamente positiva.
+
+El motor conservará simultáneamente los resultados sin ponderación y los resultados ponderados.
+
+## **10.2. Familias de ponderación propuestas**
+
+| ID    | Familia                  | Fundamento                                                  |
+| ----- | ------------------------ | ----------------------------------------------------------- |
+| WP-01 | Uniforme                 | Todas las observaciones tienen igual influencia.            |
+| WP-02 | Recencia por aparición   | Mayor influencia de observaciones recientes según su orden. |
+| WP-03 | Recencia calendario      | Influencia determinada por antigüedad temporal.             |
+| WP-04 | Exposición               | Ponderación asociada a oportunidades de observación.        |
+| WP-05 | Comparabilidad funcional | Influencia asociada a condiciones funcionales.              |
+| WP-06 | Similitud contextual     | Influencia asociada a características comparables.          |
+| WP-07 | Composición de pesos     | Combinación explícita de mecanismos compatibles.            |
+
+No todas las ponderaciones serán aplicables a todas las variables.
+
+En particular, ponderar por exposición puede cambiar la magnitud que estamos estimando. No debe confundirse con una mejora automática de calidad.
+
+## **10.3. Ponderación uniforme**
+
+\\[ w_i=1 \\]
+
+Será la referencia básica contra la cual compararemos las demás alternativas.
+
+## **10.4. Ponderación exponencial por recencia**
+
+Una alternativa candidata consiste en reducir progresivamente la influencia de las observaciones antiguas.
+
+\\[ w_i=2^{-d_i/h} \\]
+
+Donde \\(d_i\\) representa la antigüedad y \\(h\\) la vida media de la ponderación.
+
+La vida media indica la antigüedad a partir de la cual una observación recibe la mitad del peso de una observación actual.
+
+### **Simulador de ponderación por recencia**
+
+20 observaciones sintéticas · Vida media expresada en apariciones
+
+Vida media
+
+**5 apariciones**
+
+Media sin ponderar
+
+# **2.50**
+
+Media ponderada
+
+# **3.42**
+
+Observaciones reales
+
+# **20**
+
+Tamaño efectivo por pesos
+
+# **12.75**
+
+Una ponderación más agresiva aumenta la influencia reciente, pero concentra la información en menos observaciones.
+
+La forma exponencial es una candidata metodológica. No estamos aprobando todavía una vida media concreta ni demostrando que esta ponderación mejore las predicciones.
+
+# **11. Tamaño efectivo de muestra**
+
+Una muestra ponderada de veinte observaciones no necesariamente contiene la misma cantidad de información estadística que una muestra uniforme de veinte observaciones.
+
+Como indicador de concentración de pesos, investigaremos:
+
+\\[ N\_{\text{eff}}= \frac{\left(\sum_iw_i\right)^2} {\sum_iw_i^2} \\]
+
+Para pesos no negativos y suma positiva.
+
+## **11.1. Ejemplo conceptual**
+
+**Pesos uniformes**
+
+\\(N\_{\mathrm{eff}}=10.00\\)
+
+10 observaciones originales
+
+**Pesos moderadamente concentrados**
+
+\\(N\_{\mathrm{eff}}=7.86\\)
+
+10 observaciones originales
+
+**Pesos altamente concentrados**
+
+\\(N\_{\mathrm{eff}}=1.19\\)
+
+10 observaciones originales
+
+Este indicador no representa por sí solo el tamaño efectivo derivado de autocorrelación, dependencia entre encuentros o diseños muestrales complejos.
+
+Deberemos diferenciar:
+
+- Tamaño nominal.
+- Tamaño válido.
+- Tamaño con peso positivo.
+- Tamaño efectivo por concentración de pesos.
+- Tamaño efectivo ajustado por dependencia, cuando pueda estimarse.
+
+La última dimensión se investigará posteriormente en MET-01.10 y MET-01.11.
+
+# **12. Solapamiento y dependencia entre muestras**
+
+Uno de los riesgos de utilizar múltiples muestras históricas consiste en contabilizar repetidamente las mismas observaciones como si fueran evidencias independientes.
+
+Por ejemplo, L5 está contenida en L10 cuando ambas utilizan los mismos filtros y fecha de corte.
+
+Tamaños sumados incorrectamente
+
+# **35**
+
+Observaciones únicas
+
+# **20**
+
+## **12.1. Indicadores de solapamiento**
+
+Investigaremos medidas como:
+
+\\[ O(A,B)=|A\cap B| \\]
+
+Y el índice de Jaccard:
+
+\\[ J(A,B)=\frac{|A\cap B|}{|A\cup B|} \\]
+
+Estas medidas permitirán identificar el grado de información compartida entre muestras.
+
+No constituyen por sí mismas medidas de dependencia estadística.
+
+Dos muestras sin observaciones compartidas también pueden estar relacionadas por factores temporales, competitivos o estructurales.
+
+## **12.2. Política de combinación**
+
+No combinaremos automáticamente las medias de L5, L10 y L20 como si representaran tres fuentes independientes.
+
+Cuando se construya una muestra combinada, deberá identificarse la contribución efectiva de cada observación única y su ponderación final.
+
+# **13. Selección adaptativa y estrategias de ampliación**
+
+La arquitectura deberá admitir que una muestra contextual tenga menos observaciones de las solicitadas.
+
+Sin embargo, no estableceremos una regla universal de ampliación.
+
+## **13.1. Estrategias candidatas**
+
+| ID    | Estrategia                                               |
+| ----- | -------------------------------------------------------- |
+| EA-01 | Ampliar el horizonte histórico manteniendo los filtros.  |
+| EA-02 | Relajar un filtro de comparabilidad autorizado.          |
+| EA-03 | Construir una muestra complementaria más general.        |
+| EA-04 | Aplicar ponderaciones en lugar de exclusiones estrictas. |
+| EA-05 | Conservar la muestra limitada con sus restricciones.     |
+| EA-06 | Abstenerse cuando no exista una muestra adecuada.        |
+
+## **13.2. Ejemplo de ampliación controlada**
+
+1. **Muestra contextual inicial**
+
+   Objetivo: 15 observaciones. Disponibles y elegibles: 6.
+2. **Ampliación del horizonte**
+
+   Se conservan los filtros. Se recuperan 10 observaciones.
+3. **Muestra complementaria**
+
+   Se flexibiliza un filtro F2 autorizado. Se obtienen 18 observaciones.
+4. **Evaluación comparativa**
+
+   Se conservan las tres muestras, sus diferencias y sus limitaciones.
+
+La tercera muestra no sustituirá silenciosamente a la primera.
+
+Cada ampliación deberá producir una nueva identidad de muestra y conservar su relación con la configuración original.
+
+Los filtros F1 no podrán relajarse mediante estas estrategias.
+
+# **14. Prevención de sesgos**
+
+MET-01.4 deberá establecer controles explícitos frente a las principales fuentes de sesgo asociadas a la construcción de muestras.
+
+| ID    | Riesgo                            | Control conceptual                                            |
+| ----- | --------------------------------- | ------------------------------------------------------------- |
+| BS-01 | Información futura                | Fecha de corte y disponibilidad histórica.                    |
+| BS-02 | Selección retrospectiva favorable | Configuraciones congeladas antes de evaluar resultados.       |
+| BS-03 | Sesgo de supervivencia            | Identificar entidades y observaciones excluidas del universo. |
+| BS-04 | Sobresegmentación                 | Evaluar la reducción provocada por cada filtro.               |
+| BS-05 | Sesgo por disponibilidad          | Diferenciar ausencia de datos y falta de elegibilidad.        |
+| BS-06 | Sesgo de recencia                 | Comparar muestras recientes y amplias.                        |
+| BS-07 | Duplicación                       | Identidad única y control de solapamiento.                    |
+| BS-08 | Selección por resultado           | No excluir observaciones únicamente por su valor estadístico. |
+| BS-09 | Cambio de definición              | Versionado de contratos y modalidades.                        |
+| BS-10 | Dependencia ignorada              | Registrar relaciones entre observaciones y muestras.          |
+| BS-11 | Optimización excesiva de ventanas | Validación cronológica fuera de muestra.                      |
+| BS-12 | Ponderación circular              | No asignar pesos según el resultado que se desea justificar.  |
+
+Especialmente importante será evitar que el sistema pruebe numerosas combinaciones de filtros y posteriormente elija aquella que produzca la frecuencia histórica más favorable a una apuesta.
+
+Eso constituiría una selección retrospectiva sesgada, no una demostración de valor esperado.
+
+# **15. Resolución de hallazgos heredados**
+
+MET-01.4 incorporará tres obligaciones procedentes de la auditoría MET-01.3-D2.
+
+## **HA-19 — Índice temporal ausente**
+
+Resolución obligatoria
+
+El sistema deberá validar los ejes temporales antes de ejecutar procedimientos que dependan de ellos.
+
+| Situación                  | Tratamiento conceptual              |
+| -------------------------- | ----------------------------------- |
+| Índice disponible y válido | Procedimiento habilitado.           |
+| Índice ausente             | INCOMPLETE.                         |
+| Índice incompatible        | INVALID.                            |
+| Cronología contradictoria  | Bloqueo del procedimiento afectado. |
+
+Una entrada temporal incompleta no deberá provocar una excepción no controlada que interrumpa todos los procedimientos descriptivos compatibles.
+
+## **HA-20 — Semántica de secuencias**
+
+Resolución obligatoria
+
+Diferenciaremos tres ejes de continuidad.
+
+| Eje        | Significado                                          |
+| ---------- | ---------------------------------------------------- |
+| Aparición  | Participaciones consecutivas de la entidad.          |
+| Encuentro  | Encuentros consecutivos dentro de un marco definido. |
+| Calendario | Continuidad según una unidad temporal explícita.     |
+
+Ejemplo: dos apariciones separadas por cuatro días
+
+Día 1
+
+✓
+
+Día 2
+
+—
+
+Día 3
+
+—
+
+Día 4
+
+—
+
+Día 5
+
+✓
+
+**Continuidad por aparición**
+
+Si se confirma que no hubo apariciones intermedias.
+
+**2**
+
+**Continuidad por día calendario**
+
+No existe una secuencia de dos días consecutivos.
+
+**1**
+
+Los ejes desconocidos deberán rechazarse explícitamente.
+
+## **HA-21 — Cobertura acumulada y discontinuidades**
+
+Resolución obligatoria
+
+El marco temporal esperado deberá mantenerse separado del conjunto de registros recibidos.
+
+Ejemplo:
+
+| Índice esperado | Estado    |
+| --------------- | --------- |
+| 0               | Observado |
+| 1               | Ausente   |
+| 2               | Observado |
+
+La cobertura respecto a los registros recibidos es 2/2, pero la cobertura respecto al marco esperado es 2/3.
+
+Ambos resultados pueden ser matemáticamente correctos. El problema aparece cuando se presentan como si representaran la misma dimensión.
+
+MET-01.4 deberá distinguir los denominadores y transmitirlos correctamente al módulo descriptivo.
+
+### **Otros hallazgos abiertos**
+
+HA-07, HA-08 y HA-09 conservarán sus mitigaciones locales. HA-10 continuará reservado para MET-01.5 y HA-18 para MET-01.12.
+
+No ampliaremos artificialmente el alcance de MET-01.4 intentando resolver todos los hallazgos históricos simultáneamente.
+
+# **16. Contrato conceptual de una muestra**
+
+Cada muestra deberá constituir un objeto identificable, reproducible y reutilizable.
+
+La siguiente estructura representa una propuesta conceptual, no una implementación definitiva.
+
+```
+{
+  "sample_id": "SAMPLE-001",
+  "parent_sample_id": null,
+  "entity_id": "ENTITY-001",
+  "observation_unit": "PLAYER_MATCH",
+  "variable_id": "OFF-01",
+  "contract_version": "1.0.0",
+  "sample_family": "MH-02",
+  "cutoff": "2026-12-06T16:30:00Z",
+  "window": {
+    "type": "LAST_N_ELIGIBLE",
+    "target_n": 15
+  },
+  "filters": [],
+  "observation_ids": [],
+  "excluded_observations": [],
+  "unknown_eligibility": [],
+  "coverage": {},
+  "weighting": {
+    "method": "UNIFORM",
+    "parameters": {}
+  },
+  "temporal_axis": {},
+  "diagnostics": {},
+  "limitations": [],
+  "provenance": {},
+  "method_version": "1.0.0"
+}
+```
+
+## **16.1. Características obligatorias**
+
+La identidad de la muestra deberá depender de su configuración y de las observaciones seleccionadas.
+
+Una modificación de filtros, fecha de corte, versión estadística, ponderación o conjunto de observaciones deberá quedar registrada.
+
+La muestra original no podrá sobrescribirse silenciosamente.
+
+También deberá ser posible reconstruir sus resultados sin realizar nuevas consultas externas, siempre que los datos históricos necesarios estén disponibles localmente.
+
+# **17. Arquitectura de procesamiento**
+
+La implementación deberá favorecer la reutilización de observaciones, evitando que cada muestra requiera una extracción independiente desde StatsHub.
+
+**01 — Repositorio histórico**
+
+Observaciones únicas, versiones y procedencia
+
+**02 — Validación de integridad**
+
+Identidad, contrato, modalidad y fecha de corte
+
+**03 — Universo histórico admisible**
+
+Datos disponibles para la entidad y variable
+
+**04 — Motor de filtros**
+
+Evaluación individual de condiciones F1, F2 y F3
+
+**05 — Constructor de muestras**
+
+Familias MH-01 a MH-08 y ventanas configurables
+
+**06 — Marco de cobertura**
+
+Disponibilidad, elegibilidad, validez y discontinuidades
+
+**07 — Motor de ponderación**
+
+Pesos, parámetros y tamaño efectivo
+
+**08 — Integración MET-01.3**
+
+Perfiles CORE, FULL y CUSTOM
+
+**09 — Comparador de muestras**
+
+Diferencias, solapamiento y limitaciones
+
+Esta arquitectura será particularmente importante para mantener el consumo de consultas externas dentro de las restricciones del proveedor.
+
+La creación de diez muestras diferentes a partir del mismo universo histórico no debería requerir diez extracciones independientes.
+
+# **18. Inventario conceptual de procedimientos**
+
+Para evitar las discrepancias de cobertura que encontramos durante MET-01.3, propongo definir desde esta etapa un inventario explícito de procedimientos.
+
+**MP-01 — Universo e identidad**
+
+6 elementos
+
+MP-01.01
+
+Construcción del universo histórico
+
+MP-01.02
+
+Identificación de unidades de observación
+
+MP-01.03
+
+Control de duplicados
+
+MP-01.04
+
+Selección de versiones compatibles
+
+MP-01.05
+
+Validación de fecha de corte
+
+MP-01.06
+
+Control de disponibilidad histórica
+
+**MP-02 — Construcción de muestras**
+
+8 elementos
+
+MP-02.01
+
+Muestra general
+
+MP-02.02
+
+Muestra reciente
+
+MP-02.03
+
+Muestra competitiva
+
+MP-02.04
+
+Muestra por localía
+
+MP-02.05
+
+Muestra funcional
+
+MP-02.06
+
+Muestra contextual
+
+MP-02.07
+
+Enfrentamientos directos
+
+MP-02.08
+
+Muestra comercial ajustada
+
+**MP-03 — Filtrado**
+
+8 elementos
+
+MP-03.01
+
+Filtros F1
+
+MP-03.02
+
+Filtros F2
+
+MP-03.03
+
+Filtros F3
+
+MP-03.04
+
+Evaluación multestado
+
+MP-03.05
+
+Intersección de filtros
+
+MP-03.06
+
+Unión de filtros
+
+MP-03.07
+
+Exclusión explícita
+
+MP-03.08
+
+Trazabilidad de decisiones
+
+**MP-04 — Ventanas históricas**
+
+6 elementos
+
+MP-04.01
+
+Últimas N observaciones elegibles
+
+MP-04.02
+
+Filtrado dentro de ventana fija
+
+MP-04.03
+
+Ventana calendario
+
+MP-04.04
+
+Ventana por temporada
+
+MP-04.05
+
+Ventana funcional o estructural
+
+MP-04.06
+
+Comparación de ventanas
+
+**MP-05 — Cobertura y elegibilidad**
+
+8 elementos
+
+MP-05.01
+
+Marco solicitado
+
+MP-05.02
+
+Marco disponible
+
+MP-05.03
+
+Marco elegible
+
+MP-05.04
+
+Marco válido
+
+MP-05.05
+
+Elegibilidad desconocida
+
+MP-05.06
+
+Retención por filtros
+
+MP-05.07
+
+Cumplimiento del tamaño objetivo
+
+MP-05.08
+
+Cobertura temporal
+
+**MP-06 — Ponderaciones**
+
+9 elementos
+
+MP-06.01
+
+Pesos uniformes
+
+MP-06.02
+
+Recencia por aparición
+
+MP-06.03
+
+Recencia calendario
+
+MP-06.04
+
+Ponderación por exposición
+
+MP-06.05
+
+Ponderación funcional
+
+MP-06.06
+
+Ponderación contextual
+
+MP-06.07
+
+Composición de pesos
+
+MP-06.08
+
+Normalización de pesos
+
+MP-06.09
+
+Tamaño efectivo por pesos
+
+**MP-07 — Comparación y ampliación**
+
+8 elementos
+
+MP-07.01
+
+Intersección de muestras
+
+MP-07.02
+
+Unión de muestras
+
+MP-07.03
+
+Diferencia entre muestras
+
+MP-07.04
+
+Índice de Jaccard
+
+MP-07.05
+
+Ampliación de horizonte
+
+MP-07.06
+
+Flexibilización controlada
+
+MP-07.07
+
+Muestras complementarias
+
+MP-07.08
+
+Abstención documentada
+
+**MP-08 — Integridad temporal**
+
+7 elementos
+
+MP-08.01
+
+Validación de ejes
+
+MP-08.02
+
+Identificación de discontinuidades
+
+MP-08.03
+
+Continuidad por aparición
+
+MP-08.04
+
+Continuidad por encuentro
+
+MP-08.05
+
+Continuidad calendario
+
+MP-08.06
+
+Cobertura acumulada esperada
+
+MP-08.07
+
+Prevención de información futura
+
+**MP-09 — Integración y reproducibilidad**
+
+7 elementos
+
+MP-09.01
+
+Identidad de muestra
+
+MP-09.02
+
+Versionado de configuración
+
+MP-09.03
+
+Reconstrucción de muestras
+
+MP-09.04
+
+Integración descriptiva
+
+MP-09.05
+
+Reutilización de observaciones
+
+MP-09.06
+
+Registro de procedencia
+
+MP-09.07
+
+Serialización canónica
+
+### **Consolidación del inventario**
+
+| Familia                                | Elementos |
+| -------------------------------------- | --------- |
+| MP-01 — Universo e identidad           | 6         |
+| MP-02 — Construcción de muestras       | 8         |
+| MP-03 — Filtrado                       | 8         |
+| MP-04 — Ventanas                       | 6         |
+| MP-05 — Cobertura y elegibilidad       | 8         |
+| MP-06 — Ponderaciones                  | 9         |
+| MP-07 — Comparación y ampliación       | 8         |
+| MP-08 — Integridad temporal            | 7         |
+| MP-09 — Integración y reproducibilidad | 7         |
+| **Total**                              | **67**    |
+
+Los 67 elementos constituyen el inventario conceptual candidato. No implican necesariamente 67 funciones independientes.
+
+Algunos procedimientos, especialmente la ponderación funcional y contextual, solo podrán validarse sintéticamente mediante parámetros externos hasta que las investigaciones posteriores proporcionen sus definiciones definitivas.
+
+# **19. Principios metodológicos de selección muestral**
+
+Propongo establecer los siguientes 20 principios como referencia transversal de MET-01.4.
+
+| ID    | Principio                                                                          |
+| ----- | ---------------------------------------------------------------------------------- |
+| PS-01 | Toda muestra deberá tener un objetivo estadístico identificable.                   |
+| PS-02 | Toda observación deberá respetar la fecha de corte.                                |
+| PS-03 | La disponibilidad histórica deberá distinguirse de la fecha del encuentro.         |
+| PS-04 | Las observaciones duplicadas no aumentarán el tamaño muestral.                     |
+| PS-05 | Los filtros de integridad no podrán relajarse.                                     |
+| PS-06 | Elegibilidad y validez estadística serán dimensiones independientes.               |
+| PS-07 | Los estados desconocidos no se convertirán silenciosamente en exclusiones o ceros. |
+| PS-08 | El tamaño solicitado no se inferirá de los registros recibidos.                    |
+| PS-09 | No existirá un tamaño universal de muestra óptima.                                 |
+| PS-10 | Toda ventana histórica deberá identificar su unidad y orden de selección.          |
+| PS-11 | La recencia no garantizará automáticamente mayor relevancia.                       |
+| PS-12 | Toda ponderación deberá tener una justificación y parámetros explícitos.           |
+| PS-13 | Los resultados ponderados conservarán su referencia sin ponderar.                  |
+| PS-14 | El tamaño efectivo por pesos no se confundirá con independencia estadística.       |
+| PS-15 | Las muestras solapadas no se tratarán como evidencias independientes.              |
+| PS-16 | Las ampliaciones y flexibilizaciones producirán muestras diferenciadas.            |
+| PS-17 | Las exclusiones no se decidirán únicamente por el resultado observado.             |
+| PS-18 | Las discontinuidades temporales deberán conservarse.                               |
+| PS-19 | Las muestras podrán ser reconstruidas y auditadas.                                 |
+| PS-20 | La selección histórica no se interpretará por sí sola como validación predictiva.  |
+
+# **20. Delimitación de decisiones metodológicas**
+
+Para evitar que esta investigación invada las etapas posteriores, propongo diferenciar tres niveles de decisión.
+
+## **20.1. Decisiones que corresponde aprobar ahora**
+
+| Decisión                 | Propuesta                                        |
+| ------------------------ | ------------------------------------------------ |
+| Arquitectura de muestras | Jerárquica, adaptativa y multimuestreo.          |
+| Familias históricas      | Ocho familias MH.                                |
+| Clasificación de filtros | F1, F2 y F3.                                     |
+| Ventanas                 | Configurables y explícitas.                      |
+| Ponderaciones            | Modulares y comparables con referencia uniforme. |
+| Inventario conceptual    | 67 elementos en nueve familias.                  |
+| Principios               | 20 principios PS.                                |
+| Hallazgos heredados      | Resolución obligatoria de HA-19 a HA-21.         |
+
+## **20.2. Decisiones que investigaremos en MET-01.4-B**
+
+| Tema                         | Investigación requerida                             |
+| ---------------------------- | --------------------------------------------------- |
+| Muestreo y representatividad | Fundamentación estadística.                         |
+| Ventanas temporales          | Formulación y convenciones.                         |
+| Ponderación exponencial      | Propiedades y alternativas.                         |
+| Tamaño efectivo              | Interpretación, restricciones y limitaciones.       |
+| Solapamiento                 | Medidas y propiedades matemáticas.                  |
+| Cobertura                    | Definiciones formales de conjuntos y denominadores. |
+| Filtrado multestado          | Reglas de composición.                              |
+| Sesgos de selección          | Controles y experimentación.                        |
+| Continuidad temporal         | Resolución matemática de HA-19 a HA-21.             |
+
+## **20.3. Decisiones que no debemos congelar todavía**
+
+| Decisión                                   | Etapa posterior               |
+| ------------------------------------------ | ----------------------------- |
+| Tamaño mínimo para una predicción fiable   | MET-01.11 y MET-01.12         |
+| Vida media óptima de ponderación           | Validación empírica posterior |
+| Pesos definitivos por posición o rol       | MET-01.5 y MET-01.7           |
+| Umbrales de similitud táctica              | MET-01.9                      |
+| Ajuste por dependencia                     | MET-01.10                     |
+| Política definitiva de ampliación          | MET-01.12                     |
+| Selección automática de muestras ganadoras | MET-01.13                     |
+| Presupuesto de tiempo por módulo           | MET-01.15                     |
+
+La distinción es fundamental: podemos validar sintéticamente que un algoritmo de ponderación funciona correctamente sin demostrar todavía que mejora una predicción de remates, faltas o córners.
+
+# **21. Plan de investigación MET-01.4**
+
+**MET-01.4-A — Definición conceptual**
+
+Arquitectura, inventario, principios, alternativas y delimitación del alcance.
+
+Formulada en esta respuesta.
+
+**MET-01.4-B — Fundamentación bibliográfica y matemática**
+
+Investigación de literatura estadística, selección de convenciones, formalización de procedimientos, fixtures y protocolo experimental.
+
+**MET-01.4-C — Experimentación mediante Codex**
+
+Implementación sintética aislada, oráculos independientes, mutaciones, regresiones, rendimiento e integración con MET-01.3.
+
+**MET-01.4-D — Auditoría independiente**
+
+Verificación de evidencias, cobertura conceptual, resolución de hallazgos y dictamen de madurez.
+
+Mantendremos las restricciones experimentales anteriores: Python local, cero consultas a StatsHub, cero instalaciones adicionales, protección de investigaciones previas e independencia de servicios de IA durante la ejecución del código.
+
+# **22. Limitaciones de esta formulación**
+
+Esta etapa es exclusivamente conceptual.
+
+No he realizado todavía la revisión bibliográfica específica de MET-01.4-B, ejecutado código nuevo ni comprobado empíricamente la utilidad predictiva de las alternativas de selección o ponderación.
+
+Las fórmulas presentadas constituyen referencias matemáticas candidatas que deberán formalizarse y contrastarse durante la siguiente etapa.
+
+El inventario de 67 elementos, los 20 principios, las siete familias de ponderación y las seis estrategias de ampliación son propuestas metodológicas nuevas que requieren tu aprobación.
+
+Los ejemplos numéricos son sintéticos y no representan estadísticas reales de jugadores o equipos.
+
+# **23. Recomendación y aprobación metodológica**
+
+Recomiendo adoptar la **alternativa C — Arquitectura jerárquica, adaptativa y multimuestreo**.
+
+Su principal ventaja es que permite conservar diferentes perspectivas históricas sin asumir anticipadamente que una ventana, filtro o ponderación resulta superior para todas las variables.
+
+Esto nos permitirá investigar posteriormente cuáles configuraciones aportan información predictiva real y cuáles simplemente producen resultados históricos aparentemente favorables.
+
+MET-01.4-A — PROPUESTA CONCEPTUAL
+
+## **Arquitectura jerárquica de muestras**
+
+# **67**
+
+Elementos conceptuales
+
+# **9**
+
+Familias de procedimientos
+
+# **20**
+
+Principios metodológicos
+
+# **8**
+
+Familias de muestras
+
+# **3**
+
+Niveles de filtros
+
+# **7**
+
+Familias de ponderación
+
+# **6**
+
+Estrategias de ampliación
+
+# **12**
+
+Riesgos de sesgo
+
+# **3**
+
+Hallazgos por resolver
+
+Estado
+
+**Formulada, pendiente de aprobación**
+
+Madurez objetivo de la investigación
+
+**N3**
+
+Aprobar alternativa C y definición conceptualRevisar propuesta conceptual
+
+Una vez aprobada esta definición, avanzaremos hacia la fundamentación bibliográfica y matemática. Allí estableceremos las convenciones formales de los procedimientos, sus restricciones, referencias independientes y criterios experimentales antes de trasladar la investigación a Codex.

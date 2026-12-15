@@ -1,0 +1,12 @@
+﻿id,antecedente,tratamiento,pruebas,estado
+HA-07,Identidad desconocida,Validación previa contra el registro,PT-D54,Abierto en MET-01.2 con mitigación local
+HA-08,Estados limitados a conteo,Validación por siete dominios,PT-D54 PT-D56,Abierto en MET-01.2 con mitigación local
+HA-09,Repetición de observaciones,Clave de encuentro y contexto homogéneo,PT-D54,Abierto en MET-01.2 con mitigación local
+HA-10,Exposición nula,Intensidad conjunta UNVERIFIED sin descartar registros,PT-D38,Abierto para MET-01.5
+HA-11,Inventario parcial,82 salidas reconciliadas,PT-D31 PT-D32 PT-D48,Revisión D2 pendiente
+HA-12,Retardo cero rechazado,Validación de k desde cero,PT-D44,Revisión D2 pendiente
+HA-13,Eje único restrictivo,Reglas propias de pendiente ventanas y autocorrelación,PT-D45 PT-D46 EX-D11,Revisión D2 pendiente
+HA-14,Funciones ausentes del perfil,Selección CORE FULL CUSTOM y diez diagnósticos,PT-D47 PT-D48 PT-D49 PT-D50 PT-D57 PT-D58 PT-D59 EX-D10,Revisión D2 pendiente
+HA-15,Medición parcial,Constructor real y recuento de estados,EX-D15,Revisión D2 pendiente
+HA-16,Marco derivado de recibidas,Marco explícito y denominadores separados,PT-D51 PT-D52 PT-D53 PT-D54,Revisión D2 pendiente
+HA-17,Aplicabilidad agregada,Matrices descriptiva diagnóstica y técnica,PT-D55 PT-D56,Revisión D2 pendiente

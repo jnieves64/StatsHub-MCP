@@ -1,0 +1,42 @@
+﻿objeto,estado,fuente,necesidad,prioridad
+MET-01.1,ID-07 NO_LOCALIZADO,,Sin coincidencia inequívoca en las fuentes autorizadas,documental
+MET-01.2,ID-03 PARCIAL,methodology/MET-01.2/informe_tecnico.md L1,"Recuperar formulación matriz, decisión y acta de aprobación. Véanse las filas de experimentos.",documental
+MET-01.3,ID-03 PARCIAL,methodology/MET-01.3/informe_tecnico.md L1,"Recuperar formulación matriz, decisión y acta de aprobación. Véanse las filas de experimentos.",documental
+MET-01.4,ID-07 NO_LOCALIZADO,,Sin coincidencia inequívoca en las fuentes autorizadas,alta
+MET-01.5,ID-05 REFERENCIADO,methodology/MET-01.3-EXP-02/informe_tecnico.md L22,Remisión de HA-10. Falta documento propio.,documental
+MET-01.6,ID-07 NO_LOCALIZADO,,Sin coincidencia inequívoca en las fuentes autorizadas,documental
+MET-01.7,ID-07 NO_LOCALIZADO,,Sin coincidencia inequívoca en las fuentes autorizadas,documental
+MET-01.8,ID-07 NO_LOCALIZADO,,Sin coincidencia inequívoca en las fuentes autorizadas,documental
+MET-01.9,ID-07 NO_LOCALIZADO,,Sin coincidencia inequívoca en las fuentes autorizadas,documental
+MET-01.10,ID-07 NO_LOCALIZADO,,Sin coincidencia inequívoca en las fuentes autorizadas,documental
+MET-01.11,ID-07 NO_LOCALIZADO,,Sin coincidencia inequívoca en las fuentes autorizadas,documental
+MET-01.12,ID-07 NO_LOCALIZADO,,Sin coincidencia inequívoca en las fuentes autorizadas,documental
+MET-01.13,ID-07 NO_LOCALIZADO,,Sin coincidencia inequívoca en las fuentes autorizadas,documental
+MET-01.14,ID-07 NO_LOCALIZADO,,Sin coincidencia inequívoca en las fuentes autorizadas,documental
+MET-01.15,ID-07 NO_LOCALIZADO,,Sin coincidencia inequívoca en las fuentes autorizadas,documental
+MET-01.16,ID-07 NO_LOCALIZADO,,Sin coincidencia inequívoca en las fuentes autorizadas,documental
+MET-01.4-A,ID-07 NO_LOCALIZADO,,Sin coincidencia inequívoca en las fuentes autorizadas,alta
+MET-01.4-B,ID-07 NO_LOCALIZADO,,Sin coincidencia inequívoca en las fuentes autorizadas,alta
+MET-01.4-EXP-01,ID-07 NO_LOCALIZADO,,Sin coincidencia inequívoca en las fuentes autorizadas,alta
+MET-01.2-C,ID-05 REFERENCIADO,methodology/MET-01.2/catalogo_variables.json L48,El campo fuente remite a la definición. Recuperar el documento completo.,documental
+MET-01.2-D,ID-03 PARCIAL,methodology/MET-01.3/informe_tecnico.md L114,"Hay constancia secundaria de N3 y hallazgos. El identificador D procede del encargo y el contexto, no se recuperó el acta.",documental
+MET-01.3-D,ID-05 REFERENCIADO,methodology/MET-01.3/informe_tecnico.md L4,Falta el dictamen independiente completo. La remisión a revisión no acredita que se haya efectuado.,documental
+MET-01.3-D2,ID-05 REFERENCIADO,methodology/MET-01.3-EXP-02/informe_tecnico.md L4,Falta el dictamen independiente completo. La remisión a revisión no acredita que se haya efectuado.,documental
+MET-01.4 / Elementos MP,ID-07 NO_LOCALIZADO,Inventario documental local y ZIP cotejados,El encargo enumera las nueve familias y sus elementos. No se localizó la formulación B con reglas completas.,alta
+MET-01.4 / Principios PS,ID-07 NO_LOCALIZADO,Inventario documental local y ZIP cotejados,Faltan enunciados oficiales. PD y PM corresponden a otras etapas.,alta
+MET-01.4 / Convenciones CM-M,ID-07 NO_LOCALIZADO,Inventario documental local y ZIP cotejados,No se localizaron las diez convenciones numeradas.,alta
+MET-01.4 / Indicadores IC-M,ID-07 NO_LOCALIZADO,Inventario documental local y ZIP cotejados,Las razones de ejemplo no identifican los ocho contratos.,alta
+MET-01.4 / Decisiones AM-M,ID-07 NO_LOCALIZADO,Inventario documental local y ZIP cotejados,No se localizaron las doce decisiones.,alta
+MET-01.4 / Fixtures FM,ID-07 NO_LOCALIZADO,Inventario documental local y ZIP cotejados,El encargo refiere valores principales. Faltan los fixtures normativos completos.,alta
+"MET-01.4 / Filtros F1, F2, F3",ID-07 NO_LOCALIZADO,Inventario documental local y ZIP cotejados,Se mencionan en el encargo. No se recuperó la definición íntegra de operadores y políticas.,alta
+MET-01.4 / Contratos de ventanas y ponderaciones,ID-07 NO_LOCALIZADO,Inventario documental local y ZIP cotejados,Hay antecedentes descriptivos en MET-01.3. No se identificó una formulación propia de MET-01.4.,alta
+MET-01.4 / Pruebas PT-M,ID-07 NO_LOCALIZADO,Inventario documental local y ZIP cotejados,Se conoce el índice del encargo. Los códigos M de MET-01.2 no prueban cobertura en MET-01.4.,alta
+MET-01.4 / Controles EX-M,ID-07 NO_LOCALIZADO,Inventario documental local y ZIP cotejados,Faltan contratos completos con su adscripción a MET-01.4.,alta
+MET-01.4 / Mutaciones MUT-M,ID-07 NO_LOCALIZADO,Inventario documental local y ZIP cotejados,El listado del encargo no constituye evidencia local de pruebas ejecutadas.,alta
+MET-01.4 / Criterios CA-M,ID-07 NO_LOCALIZADO,Inventario documental local y ZIP cotejados,El encargo resume los criterios. Falta formulación normativa.,alta
+MET-01.4 / Entregables de la sección 23,ID-07 NO_LOCALIZADO,Inventario documental local y ZIP cotejados,No hay lista nominal recuperada.,alta
+MET-01.4 / Especificación normativa MET-01.4-B,ID-07 NO_LOCALIZADO,Inventario documental local y ZIP cotejados,"Se requiere el texto íntegro aprobado, con versión y constancia de aprobación.",alta
+MET-01.4 / Protocolo MET-01.4-EXP-01,ID-07 NO_LOCALIZADO,Inventario documental local y ZIP cotejados,El texto conversacional suministrado no se encontró como documento local verificable.,alta
+HA-19,ID-07 NO_LOCALIZADO,Sin registro local inequívoco,Recuperar dictamen original y referencia de etapa.,alta
+HA-20,ID-07 NO_LOCALIZADO,Sin registro local inequívoco,Recuperar dictamen original y referencia de etapa.,alta
+HA-21,ID-07 NO_LOCALIZADO,Sin registro local inequívoco,Recuperar dictamen original y referencia de etapa.,alta

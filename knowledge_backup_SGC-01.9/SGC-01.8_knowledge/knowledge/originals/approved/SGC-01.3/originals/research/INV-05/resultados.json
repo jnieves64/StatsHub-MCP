@@ -1,0 +1,154 @@
+{
+  "id": "INV-05",
+  "fecha_local": "2026-12-14",
+  "estado": "Candidata documental para revisión",
+  "produccion_validada": false,
+  "alternativa": "B",
+  "capas": 9,
+  "inventario": {
+    "Reutilizable directamente": 4,
+    "Reutilizable mediante adaptación": 15,
+    "Exclusivamente experimental": 5,
+    "Pendiente de implementación": 6,
+    "Pendiente de validación real": 2,
+    "Dependiente de condiciones comerciales o legales": 2
+  },
+  "codigos": {
+    "D": "Reutilizable directamente",
+    "A": "Reutilizable mediante adaptación",
+    "X": "Exclusivamente experimental",
+    "P": "Pendiente de implementación",
+    "V": "Pendiente de validación real",
+    "C": "Dependiente de condiciones comerciales o legales"
+  },
+  "riesgos": 17,
+  "decisiones": [
+    {
+      "id": "ADR-01",
+      "titulo": "Núcleo operativo",
+      "estado": "Aprobable con evidencia existente"
+    },
+    {
+      "id": "ADR-02",
+      "titulo": "Integración",
+      "estado": "Pendiente de validación real"
+    },
+    {
+      "id": "ADR-03",
+      "titulo": "Sesiones",
+      "estado": "Pendiente de validación real"
+    },
+    {
+      "id": "ADR-04",
+      "titulo": "Control",
+      "estado": "Provisional"
+    },
+    {
+      "id": "ADR-05",
+      "titulo": "Unidades y derechos",
+      "estado": "Pendiente de confirmación del proveedor"
+    },
+    {
+      "id": "ADR-06",
+      "titulo": "Almacenamiento",
+      "estado": "Provisional"
+    },
+    {
+      "id": "ADR-07",
+      "titulo": "Originales",
+      "estado": "Pendiente de confirmación del proveedor"
+    },
+    {
+      "id": "ADR-08",
+      "titulo": "Identidad temporal",
+      "estado": "Provisional"
+    },
+    {
+      "id": "ADR-09",
+      "titulo": "Presencia",
+      "estado": "Aprobable con evidencia existente"
+    },
+    {
+      "id": "ADR-10",
+      "titulo": "Cálculo",
+      "estado": "Provisional"
+    },
+    {
+      "id": "ADR-11",
+      "titulo": "Plazo",
+      "estado": "Aprobable con evidencia existente"
+    },
+    {
+      "id": "ADR-12",
+      "titulo": "Incertidumbre",
+      "estado": "Aprobable con evidencia existente"
+    },
+    {
+      "id": "ADR-13",
+      "titulo": "Credenciales",
+      "estado": "Pendiente de autorización del usuario"
+    },
+    {
+      "id": "ADR-14",
+      "titulo": "Piloto",
+      "estado": "Pendiente de autorización del usuario"
+    }
+  ],
+  "antecedentes": {
+    "real_declarado": "INV-03, autenticación, inicialización y catálogo sin consultas estadísticas",
+    "sinteticos": {
+      "04.2": {
+        "pruebas": 12,
+        "cuerpos": 41
+      },
+      "04.3": {
+        "obligatorias": 16,
+        "adicionales": 2
+      },
+      "04.4": {
+        "obligatorias": 20,
+        "escenarios": 29,
+        "ventanas_simuladas": 20
+      }
+    }
+  },
+  "ventana": {
+    "max_s": 3600,
+    "reparto": null,
+    "validada_integral": false
+  },
+  "inv06": {
+    "autorizada": false,
+    "ejecutada": false,
+    "presupuesto_actual": 0,
+    "limites_futuros": null,
+    "pendientes": [
+      "Permisos por uso y retención",
+      "Saldo y cargos por dimensión",
+      "Autorización de OAuth y lectura concreta",
+      "Política de custodia y limpieza",
+      "Comprobación de límites del SDK"
+    ]
+  },
+  "acciones": {
+    "conexiones_statshub": 0,
+    "consultas_reales": 0,
+    "oauth": 0,
+    "tokens": 0,
+    "credenciales": 0,
+    "instalaciones": 0,
+    "servicios_externos": 0,
+    "costes_adicionales": 0,
+    "ejecuciones_main": 0,
+    "baterias": 0,
+    "implementacion_producto": false,
+    "commits": 0,
+    "publicaciones": 0
+  },
+  "integridad": {
+    "archivos": 7062,
+    "antes": "18CC5D9FF3B0849A4F8681F0E5AC2C6F3B1D058E8EB2420FC9F5E5B3F28CEDAE",
+    "despues": "18CC5D9FF3B0849A4F8681F0E5AC2C6F3B1D058E8EB2420FC9F5E5B3F28CEDAE",
+    "algoritmo": "SHA-256 sobre UTF-8 sin BOM de las líneas ruta relativa Windows|SHA-256 hexadecimal mayúscula, orden ordinal y LF sin LF final"
+  }
+}

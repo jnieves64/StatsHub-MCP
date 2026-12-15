@@ -1,0 +1,32 @@
+{
+  "algoritmo": "SHA-256",
+  "archivos": {
+    "alcance.py": "ce17b62ed2f8451f1b4decb75b7c02a38c06ea4a02a77ee1f10a4ac8f183db9d",
+    "conflictos_versiones.csv": "dcf5f50bf144930b41dfa8fc09d0a5980fcc60c4704c6e77c0d487b07ad27859",
+    "decisiones_localizadas.csv": "d4b6afb4d0cc9ed3fcb49bd4772c4d11ac795e26aa3db935d79a0ec2a9d89f51",
+    "diagnostico.py": "b469d95898244a2add7596e71d98f22248b72acd11f07bb83fa2cd4eccff2bd8",
+    "diagnostico_MET-01.4.md": "8be112682162f729df2a5d4fa922ca7f3959707bc8bba80d87a58d7e4bab158c",
+    "duplicados_exactos.csv": "96d723c37670a060b8a438aba95f0f72b077b8c3d947d6560dce9cc915ee18a4",
+    "exclusiones.csv": "cce2a6ccbc73bf7411d3b2736fbde65aa5589ea549281c3068808ae47e0b89fa",
+    "hallazgos_localizados.csv": "20f206d341a68b90b0a4e4ab08baf703dbd789c4e659e8b1d6c41d6d831d046d",
+    "informe.py": "c76dacf864e1e5f1f7344994816db3c9ccb8177a3c18af5bd445993446fe95b3",
+    "informe_inventario.md": "d3f5a7f6e37c9d73852d3e5e154d4680d7eab25b9dc070e10bc21cf4c62a7a9d",
+    "integridad_antes.csv": "89916dc7f77dbd530295f0fe68992f06953acf1e67d4a8684dc2eba36af80d63",
+    "integridad_despues.csv": "89916dc7f77dbd530295f0fe68992f06953acf1e67d4a8684dc2eba36af80d63",
+    "inventario.py": "30e93d25c79da601de2723d634810131eac094d7df375ae6a7bb4bd7e0e4f2e7",
+    "inventario_archivos.csv": "303748e4c04dc93d1f78ef00043d5b91356055e4f7da713047fda7d1f03de9fa",
+    "inventario_documental.csv": "4f5cf6064b18043b87acf623e96f7b17ad2e8c7209678d8c00777ae6b3e29809",
+    "inventario_investigaciones.csv": "f2728afdfe652718b00533e972b51927e893bcafdd0340387f5bb36cb4bfdf8f",
+    "inventario_paquetes_zip.csv": "eb4297421a4b72f2e93f67d96a7614bd96c71f60004dee9f176f7ee5baddb078",
+    "pendientes_documentales.csv": "005ee316b9509bbf77764779b883a0b23006c9fc3df734f7df20cdce32680eb7",
+    "referencias_documentales.csv": "67e1fa965ea8b161019dec389f7a7617d0cf92e5830f8294446d7b351f2fe46c",
+    "resultados.json": "3b567ee4beb7a0e63d05bb50262bbec66f3925311e8c208c781d380835a82aa1",
+    "verificar.py": "308777db83b295c4eb0968b0fb1bcfa59ab8a8b4b935a081273148bb5468d6dc"
+  },
+  "fuentes": {
+    "archivos": 183,
+    "bytes": 431994,
+    "ruta": "C:\\Users\\jnieves4\\StatsHub-MCP\\knowledge_bootstrap\\SGC-01.1\\SGC-01.1_fuentes_documentales.zip",
+    "sha256": "ccc9ba333d829232f371a16e002736c40519afad87e1017672c5513cfd89d153"
+  }
+}

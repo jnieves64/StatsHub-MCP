@@ -1,0 +1,54 @@
+﻿clase,nombre,variantes,fuentes,interpretacion
+HOMÓNIMO,meta.json,2,DOC-0003 DOC-0006 DOC-0010 DOC-0013,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,criterios_aceptacion.md,3,DOC-0016 DOC-0037 DOC-0079 DOC-0134 DOC-0201 DOC-0259,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,informe_tecnico.md,7,DOC-0019 DOC-0043 DOC-0085 DOC-0140 DOC-0218 DOC-0276 DOC-0307 DOC-0316 DOC-0352 DOC-0566,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,manifest.json,3,DOC-0020 DOC-0044 DOC-0088 DOC-0143 DOC-0227 DOC-0285,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,matriz_pruebas.csv,6,DOC-0021 DOC-0045 DOC-0094 DOC-0149 DOC-0229 DOC-0287 DOC-0353 DOC-0406 DOC-0556 DOC-0567,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,matriz_trazabilidad.csv,3,DOC-0022 DOC-0046 DOC-0096 DOC-0151 DOC-0230 DOC-0288,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,motor.py,2,DOC-0023 DOC-0048 DOC-0574,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,protocolo.md,3,DOC-0025 DOC-0051 DOC-0111 DOC-0166 DOC-0237 DOC-0295,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,pruebas.py,2,DOC-0026 DOC-0052 DOC-0112 DOC-0167,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,repetir.py,2,DOC-0029 DOC-0055 DOC-0114 DOC-0169,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,resultados.json,13,DOC-0030 DOC-0056 DOC-0115 DOC-0170 DOC-0242 DOC-0300 DOC-0308 DOC-0317 DOC-0326 DOC-0333 DOC-0335 DOC-0339 DOC-0346 DOC-0348 DOC-0354 DOC-0373 DOC-0388 DOC-0395 DOC-0402 DOC-0404 DOC-0407 DOC-0562 DOC-0570 DOC-0599,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,verificar.py,3,DOC-0032 DOC-0058 DOC-0122 DOC-0177 DOC-0245 DOC-0303,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,fuentes.md,7,DOC-0040 DOC-0214 DOC-0272 DOC-0306 DOC-0315 DOC-0351 DOC-0565 DOC-0590,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,fundamento_teorico.md,2,DOC-0041 DOC-0215 DOC-0273,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,informe.py,2,DOC-0042 DOC-0217 DOC-0275,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,a.json,2,DOC-0059 DOC-0064 DOC-0179 DOC-0184,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,a_meta.json,2,DOC-0060 DOC-0065 DOC-0180 DOC-0185,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,b.json,2,DOC-0061 DOC-0066 DOC-0181 DOC-0186,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,b_meta.json,2,DOC-0062 DOC-0067 DOC-0182 DOC-0187,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,antes.json,6,DOC-0068 DOC-0123 DOC-0190 DOC-0248 DOC-0310 DOC-0328 DOC-0341 DOC-0397,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,catalogo.py,2,DOC-0071 DOC-0126 DOC-0197 DOC-0255,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,catalogo_procedimientos.csv,2,DOC-0072 DOC-0127 DOC-0198 DOC-0256,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,catalogo_procedimientos.json,2,DOC-0073 DOC-0128 DOC-0199 DOC-0257,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,despues.json,2,DOC-0080 DOC-0135 DOC-0202 DOC-0260,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,fixtures.json,2,DOC-0083 DOC-0138 DOC-0208 DOC-0266,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,hallazgos.csv,2,DOC-0084 DOC-0139 DOC-0216 DOC-0274,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,mutaciones.json,2,DOC-0098 DOC-0153 DOC-0231 DOC-0289,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,oraculo.py,2,DOC-0102 DOC-0157 DOC-0232 DOC-0290,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,paquete.py,2,DOC-0103 DOC-0158 DOC-0233 DOC-0291,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,plan.py,3,DOC-0105 DOC-0160 DOC-0234 DOC-0292 DOC-0358 DOC-0381 DOC-0411 DOC-0575,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,principios_descriptivos.csv,2,DOC-0109 DOC-0164 DOC-0236 DOC-0294,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,resultados_rendimiento.csv,2,DOC-0117 DOC-0172 DOC-0243 DOC-0301,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,revision.json,2,DOC-0118 DOC-0173 DOC-0244 DOC-0302,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,zip_sha256.txt,2,DOC-0178 DOC-0304,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,bateria.py,2,DOC-0192 DOC-0250 DOC-0362 DOC-0385 DOC-0415,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,comparativa.csv,4,DOC-0309 DOC-0327 DOC-0340 DOC-0396,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,run.json,4,DOC-0312 DOC-0330 DOC-0343 DOC-0399,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,verificacion.json,4,DOC-0313 DOC-0331 DOC-0344 DOC-0400,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,casos.json,2,DOC-0314 DOC-0332 DOC-0345 DOC-0350 DOC-0374 DOC-0377 DOC-0389 DOC-0401 DOC-0405,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,banco.py,2,DOC-0318 DOC-0334 DOC-0347 DOC-0375 DOC-0390 DOC-0403,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,arquitectura.md,2,DOC-0319 DOC-0365,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,esquema.sql,2,DOC-0320 DOC-0367 DOC-0376 DOC-0391,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,before.json,3,DOC-0322 DOC-0325 DOC-0338 DOC-0394 DOC-0434 DOC-0491 DOC-0553,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,after.json,3,DOC-0324 DOC-0337 DOC-0393 DOC-0552,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,inicial.json,2,DOC-0349 DOC-0371,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,errors.py,2,DOC-0357 DOC-0380 DOC-0410 DOC-0573,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,plan.json,79,DOC-0368 DOC-0369 DOC-0370 DOC-0418 DOC-0419 DOC-0420 DOC-0421 DOC-0422 DOC-0423 DOC-0424 DOC-0425 DOC-0426 DOC-0427 DOC-0428 DOC-0429 DOC-0430 DOC-0431 DOC-0432 DOC-0433 DOC-0437 DOC-0439 DOC-0441 DOC-0443 DOC-0445 DOC-0447 DOC-0449 DOC-0451 DOC-0453 DOC-0454 DOC-0456 DOC-0458 DOC-0460 DOC-0462 DOC-0464 DOC-0466 DOC-0468 DOC-0470 DOC-0472 DOC-0474 DOC-0476 DOC-0478 DOC-0480 DOC-0482 DOC-0484 DOC-0486 DOC-0488 DOC-0489 DOC-0490 DOC-0494 DOC-0496 DOC-0498 DOC-0500 DOC-0502 DOC-0504 DOC-0506 DOC-0508 DOC-0510 DOC-0512 DOC-0514 DOC-0516 DOC-0518 DOC-0520 DOC-0522 DOC-0524 DOC-0526 DOC-0528 DOC-0530 DOC-0532 DOC-0534 DOC-0536 DOC-0538 DOC-0540 DOC-0542 DOC-0544 DOC-0547 DOC-0549 DOC-0551 DOC-0558 DOC-0561,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,audit.json,54,DOC-0436 DOC-0438 DOC-0440 DOC-0442 DOC-0444 DOC-0446 DOC-0448 DOC-0450 DOC-0452 DOC-0455 DOC-0457 DOC-0459 DOC-0461 DOC-0463 DOC-0465 DOC-0467 DOC-0469 DOC-0471 DOC-0473 DOC-0475 DOC-0477 DOC-0479 DOC-0481 DOC-0483 DOC-0485 DOC-0493 DOC-0495 DOC-0497 DOC-0499 DOC-0501 DOC-0503 DOC-0505 DOC-0507 DOC-0509 DOC-0511 DOC-0513 DOC-0515 DOC-0517 DOC-0519 DOC-0521 DOC-0523 DOC-0525 DOC-0527 DOC-0529 DOC-0531 DOC-0533 DOC-0535 DOC-0537 DOC-0539 DOC-0541 DOC-0543 DOC-0545 DOC-0548 DOC-0550,Contenido diferente. Relación y autoridad sin verificar
+HOMÓNIMO,full.process.json,2,DOC-0487 DOC-0546,Contenido diferente. Relación y autoridad sin verificar
+RELACIÓN EXPLÍCITA,FD-01,Ver fuentes,methodology/MET-01.3/aclaracion.md L2 y referencias.json,Versiones relacionadas. Correcciones declaradas y preservación de referencias históricas
+RELACIÓN EXPLÍCITA,Inventario descriptivo,Ver fuentes,methodology/MET-01.3-EXP-02/informe_tecnico.md L10,42 procedimientos agrupados frente a 82 elementos. Diferencia de alcance declarada
+RELACIÓN EXPLÍCITA,PT-D58,Ver fuentes,methodology/MET-01.3-EXP-02/contraste_generador.json y preliminar.json,Cambio de clasificación de heterogeneidad con grupos ausentes. Revisión reportada
+RELACIÓN EXPLÍCITA,HA-07 a HA-10,Ver fuentes,methodology/MET-01.3/hallazgos.csv y methodology/MET-01.3-EXP-02/hallazgos.csv,Seguimiento de mitigaciones en capas distintas. No implica cierre

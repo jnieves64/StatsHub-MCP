@@ -1,0 +1,1068 @@
+[
+  {
+    "path": "originals/methodology/MET-01.2/A/contenido.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.2/A/contenido.json",
+    "sha256": "c5149fee18f24db09d881d2800f0a07f6262589c631356e028ac91db16ea4cf2",
+    "bytes": 200013
+  },
+  {
+    "path": "originals/methodology/MET-01.2/A/estados.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.2/A/estados.json",
+    "sha256": "c24371dc5f0d7aaf09c89562e9b81504101236435e55bb0da37ba2913525d252",
+    "bytes": 353
+  },
+  {
+    "path": "originals/methodology/MET-01.2/A/meta.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.2/A/meta.json",
+    "sha256": "3c53f9a339807b30aa71338d918b75e85dc29d40d3c19c5157ba1185c61509b7",
+    "bytes": 379
+  },
+  {
+    "path": "originals/methodology/MET-01.2/B/contenido.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.2/B/contenido.json",
+    "sha256": "c5149fee18f24db09d881d2800f0a07f6262589c631356e028ac91db16ea4cf2",
+    "bytes": 200013
+  },
+  {
+    "path": "originals/methodology/MET-01.2/B/estados.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.2/B/estados.json",
+    "sha256": "c24371dc5f0d7aaf09c89562e9b81504101236435e55bb0da37ba2913525d252",
+    "bytes": 353
+  },
+  {
+    "path": "originals/methodology/MET-01.2/B/meta.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.2/B/meta.json",
+    "sha256": "9595f7625c6f9ac30190c5a72e8f1e12543da358ad449be0fcdc52be75b00672",
+    "bytes": 379
+  },
+  {
+    "path": "originals/methodology/MET-01.2/aislado.py",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.2/aislado.py",
+    "sha256": "fd545bafe66f811dd80e4393520b985683fb228e9e6f29fe830648e4bd8b4066",
+    "bytes": 480
+  },
+  {
+    "path": "originals/methodology/MET-01.2/catalogo_variables.csv",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.2/catalogo_variables.csv",
+    "sha256": "78c5d8fea2ee79ecdb297343b1fa0c427d4d50236acc0a7e0fbb2f9626435bee",
+    "bytes": 35356
+  },
+  {
+    "path": "originals/methodology/MET-01.2/catalogo_variables.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.2/catalogo_variables.json",
+    "sha256": "de22e89789c2e0bea329de282c88ba4107aea6a63ae7772a803762426b8aca78",
+    "bytes": 71406
+  },
+  {
+    "path": "originals/methodology/MET-01.2/criterios_aceptacion.md",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.2/criterios_aceptacion.md",
+    "sha256": "f71c526104ac6a19502f804b4d3364135c81f9497230bc3921e67c2219c1e11f",
+    "bytes": 1082
+  },
+  {
+    "path": "originals/methodology/MET-01.2/fixtures.py",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.2/fixtures.py",
+    "sha256": "9958d6dceb367250d24a7588e23c92acf99ca655aa584653c40905be3ff0b7d4",
+    "bytes": 945
+  },
+  {
+    "path": "originals/methodology/MET-01.2/fuentes.md",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.2/fuentes.md",
+    "sha256": "3e5da7f82735a36288a8df5051a2b4a85323259b0e0f1f68a84cf7e96addc322",
+    "bytes": 691
+  },
+  {
+    "path": "originals/methodology/MET-01.2/fundamento_teorico.md",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.2/fundamento_teorico.md",
+    "sha256": "e2d8bd144bdd814c7eb8159d87392ee6064281b8ee1ada2e7d363e01c50185a0",
+    "bytes": 2124
+  },
+  {
+    "path": "originals/methodology/MET-01.2/informe.py",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.2/informe.py",
+    "sha256": "6de58cb540de0cbe48da758e79cc36f8e1a3e81e7f4e45cbdeb1d4286eb6238d",
+    "bytes": 7981
+  },
+  {
+    "path": "originals/methodology/MET-01.2/informe_tecnico.md",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.2/informe_tecnico.md",
+    "sha256": "58bb47549e044954a08290e9d5e624e3649b13c2de5293abe51541a9244a46e2",
+    "bytes": 7100
+  },
+  {
+    "path": "originals/methodology/MET-01.2/manifest.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.2/manifest.json",
+    "sha256": "2b1a0f3563353e9c4afb630e1a376d1afab4f97bc3eedef031ee5819b679d772",
+    "bytes": 2803
+  },
+  {
+    "path": "originals/methodology/MET-01.2/matriz_pruebas.csv",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.2/matriz_pruebas.csv",
+    "sha256": "bc09de61879c219b8f25386bd6ed3f9ee56b80e0d7d90ee4b0cb4155b0ee60b9",
+    "bytes": 40106
+  },
+  {
+    "path": "originals/methodology/MET-01.2/matriz_trazabilidad.csv",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.2/matriz_trazabilidad.csv",
+    "sha256": "bb97ec3dcfc73e05e998b7bf81765c060e727ccd9e2a47a4ca1394171ed94c61",
+    "bytes": 29995
+  },
+  {
+    "path": "originals/methodology/MET-01.2/metricas_derivadas.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.2/metricas_derivadas.json",
+    "sha256": "89a85b41cac0b3fc9bdabaa9717135ff7298609738ba5822b4c07ce326670b9c",
+    "bytes": 555
+  },
+  {
+    "path": "originals/methodology/MET-01.2/motor.py",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.2/motor.py",
+    "sha256": "39dec22ea5eb09f56b987695c659719b7dd0299c826083afd17600b3422d0f00",
+    "bytes": 5525
+  },
+  {
+    "path": "originals/methodology/MET-01.2/nombres.txt",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.2/nombres.txt",
+    "sha256": "b8c3035a3ab34c46ff57fcab1a7011c26dace0a9471ab73155da4297fce5f8ed",
+    "bytes": 1404
+  },
+  {
+    "path": "originals/methodology/MET-01.2/principios_matematicos.csv",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.2/principios_matematicos.csv",
+    "sha256": "8414b46a12d811a613212261f41a1237e18bfe45d74ac3fca1d5b9b0ee669043",
+    "bytes": 920
+  },
+  {
+    "path": "originals/methodology/MET-01.2/protocolo.md",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.2/protocolo.md",
+    "sha256": "ae3ae2bc437a5cbaba3c7f3ac641e4a16debf20ea359987273a5f5ee28edb3fa",
+    "bytes": 1351
+  },
+  {
+    "path": "originals/methodology/MET-01.2/pruebas.py",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.2/pruebas.py",
+    "sha256": "5adfb649dd35cc864c5ad177483591308737afaa3c9c3738cd021299ce4e4951",
+    "bytes": 9870
+  },
+  {
+    "path": "originals/methodology/MET-01.2/registro.py",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.2/registro.py",
+    "sha256": "a3ab1581e9a232392f0303a00fb9d0e79c99890a53614a48024bc4658508bf6f",
+    "bytes": 5848
+  },
+  {
+    "path": "originals/methodology/MET-01.2/reglas_integridad.csv",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.2/reglas_integridad.csv",
+    "sha256": "64144c20aad80348ccbc8b0b8bb7af306087153b19fdbfadf291189f0a00debd",
+    "bytes": 2757
+  },
+  {
+    "path": "originals/methodology/MET-01.2/repetir.py",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.2/repetir.py",
+    "sha256": "cbf924dd1bf4a686e77f4bdbe06ba68c879ba9365996d9b5d13d26df8f36957b",
+    "bytes": 1435
+  },
+  {
+    "path": "originals/methodology/MET-01.2/resultados.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.2/resultados.json",
+    "sha256": "90ff118831191a379e9a7b563d9bab21a51e7c2243de27ce6e2b9e60fd5da7e1",
+    "bytes": 127530
+  },
+  {
+    "path": "originals/methodology/MET-01.2/revision_local.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.2/revision_local.json",
+    "sha256": "4ad07f40c3443038ea8f71a2c62dbde31d1020c2ddae9c0b41b59ccaabf0e4ac",
+    "bytes": 685
+  },
+  {
+    "path": "originals/methodology/MET-01.2/verificar.py",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.2/verificar.py",
+    "sha256": "b84d19c658870cda0fd83601be84191bf2fcbaaf5feb81cb714e6c0dbfb2ec0a",
+    "bytes": 2791
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/A.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/A.json",
+    "sha256": "52e12915db7189d57d55b60d3dd329a67689af5f880d5cd0f7be9e429283c161",
+    "bytes": 82834
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/A_meta.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/A_meta.json",
+    "sha256": "e619966b84f0d266e6860ebaafa2efdc15f18b0e650ffa2cfc45b2b10089874a",
+    "bytes": 164
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/B.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/B.json",
+    "sha256": "52e12915db7189d57d55b60d3dd329a67689af5f880d5cd0f7be9e429283c161",
+    "bytes": 82834
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/B_meta.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/B_meta.json",
+    "sha256": "7b6c10033b47db316f3b1a9f6297a350a5495dfb8b952fef0ec16f85f27c1288",
+    "bytes": 164
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/auditoria_algebraica.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/auditoria_algebraica.json",
+    "sha256": "26f24ff59faf951d06811a0a3151728cc3c27d05efe48fbfb56889c24441c4e1",
+    "bytes": 2053
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/catalogo.py",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/catalogo.py",
+    "sha256": "94ecf34d40d696916d4d87058e5dfe89c68ee597184761ba75a73f2a61ab8897",
+    "bytes": 5771
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/catalogo_procedimientos.csv",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/catalogo_procedimientos.csv",
+    "sha256": "570077535c8ab272e961a423d46747e11340dbfc836e69a1482e13f8bc7ea995",
+    "bytes": 25016
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/catalogo_procedimientos.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/catalogo_procedimientos.json",
+    "sha256": "ef6b18d2be2afb98b58e781cb7a6db97e64c01db9f4d28a7fd36d63dbc138742",
+    "bytes": 38735
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/cerrar.py",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/cerrar.py",
+    "sha256": "66a8df2b4d729dc1d8782024a10ac69fcbef506677d289eb59d59dddff367069",
+    "bytes": 12846
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/contraste.py",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/contraste.py",
+    "sha256": "d20a1fb8f5dd1a4b6440e9eb873476c5c39037ded97b74f2b9444962767e4b77",
+    "bytes": 2186
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/contraste_generador.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/contraste_generador.json",
+    "sha256": "69d6f367f47c87e64c91f44c63c0e847d1743f09773137309ba490a1a7e79279",
+    "bytes": 3505
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/contrato_cobertura.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/contrato_cobertura.json",
+    "sha256": "911407eacdd8017f1aba11a00c1ad213c15c75b534fb68ca65d50a64fcfd8b03",
+    "bytes": 534
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/contratos_perfiles.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/contratos_perfiles.json",
+    "sha256": "6b8521006abd8cfaecef972f18f95045ba240b00b242d127f40536c9392c7ef5",
+    "bytes": 2292
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/criterios_aceptacion.md",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/criterios_aceptacion.md",
+    "sha256": "0cc5237a40f73f8342a12baf6ad1cdf2e6718a0e3bebf1157a8d6a89b21b6126",
+    "bytes": 834
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/diferencias_versiones.csv",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/diferencias_versiones.csv",
+    "sha256": "844809929603da38599b8f96ce39c9111feb552c1dda86c6e6416a05a5232315",
+    "bytes": 864
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/documentar.py",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/documentar.py",
+    "sha256": "60a0599b25311476745fece6f9a99635e6ca25eb6dd2200bc6b96796e25e638c",
+    "bytes": 5835
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/fixtures.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/fixtures.json",
+    "sha256": "1275ab9f2af7b00b502b389cf87661db0df8d1d870b0cae5de70aaaf645b901a",
+    "bytes": 339
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/hallazgos.csv",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/hallazgos.csv",
+    "sha256": "60f48c5e51d614ba57df7dce2b7d82c090a26467a01313db5123910688b1256f",
+    "bytes": 1319
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/informe_tecnico.md",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/informe_tecnico.md",
+    "sha256": "b546c26d21831ce00a2f53eda6f32d9f90865448ebfd67dc99d623a026e9b172",
+    "bytes": 16439
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/inventario_conceptual.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/inventario_conceptual.json",
+    "sha256": "d1f7a6e23fe7fc592ed936698b7d51bdcbd4c6572de7ba6e5a4b40f10725d363",
+    "bytes": 5055
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/local.py",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/local.py",
+    "sha256": "ac89f969e1c2661816c1173494cbf5abda76143a98ec334dac3c9d54a646f16d",
+    "bytes": 330
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/manifest.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/manifest.json",
+    "sha256": "d39d74aea5dfc76c8bb5267f8aee5a817eb0d42efd41e311f677022b1422b73e",
+    "bytes": 5034
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/marco.py",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/marco.py",
+    "sha256": "d6a7b829bd1d64eff5a06d5e904822b1648dc0aca7e4b1991621e05b71348a58",
+    "bytes": 2652
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/matriz_aplicabilidad_descriptiva.csv",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/matriz_aplicabilidad_descriptiva.csv",
+    "sha256": "a48419839869da54c687939eb783fff0cf925bece73770300ad4c977aff19670",
+    "bytes": 508791
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/matriz_aplicabilidad_diagnostica.csv",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/matriz_aplicabilidad_diagnostica.csv",
+    "sha256": "48b4710f9f369282e7bc1abd805dd9afefc6f3ff56df46c45ce50aaf8dfabddb",
+    "bytes": 61495
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/matriz_aplicabilidad_tecnica.csv",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/matriz_aplicabilidad_tecnica.csv",
+    "sha256": "8964453b166278a7bc07d8fc9978679475561648a1d8533d9a5f07f1d6718432",
+    "bytes": 203425
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/matriz_correspondencia.csv",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/matriz_correspondencia.csv",
+    "sha256": "570077535c8ab272e961a423d46747e11340dbfc836e69a1482e13f8bc7ea995",
+    "bytes": 25016
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/matriz_pruebas.csv",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/matriz_pruebas.csv",
+    "sha256": "2206afd588c9016d44706061bcd2e317036563bebc43b6283c7bd0b0cf92c5cd",
+    "bytes": 8114
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/matriz_resolucion_hallazgos.csv",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/matriz_resolucion_hallazgos.csv",
+    "sha256": "39da838d8e2276a6d9c44a36b9fbdd779ff3c6baebef9fde307129452418d970",
+    "bytes": 1401
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/matriz_trazabilidad.csv",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/matriz_trazabilidad.csv",
+    "sha256": "a5089385ba9ff12fbc4b27f5ba06ba3b29a95b13efcdb40ce065f5bb52859809",
+    "bytes": 96852
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/medir.py",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/medir.py",
+    "sha256": "a1f46e9559b530d324b474325e8548277b41d5f6a1ab74a1765f4a212b369b59",
+    "bytes": 2350
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/mutaciones.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/mutaciones.json",
+    "sha256": "8b68d067a7592d7382174e8e01e444db27cac3a702f65fd0f36f31fc75f8971b",
+    "bytes": 5764
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/notas.md",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/notas.md",
+    "sha256": "8cd609bb9da30bcc1c3357889bef093536f73afbee7379573972c9b51f8e6145",
+    "bytes": 4935
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/nucleo.py",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/nucleo.py",
+    "sha256": "7d07f06237f6d01cfed106dff9b66dca8404542baaf75e527f65c88d3f30abed",
+    "bytes": 5078
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/operaciones.py",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/operaciones.py",
+    "sha256": "cc9fcd8285ee7670ea8aa1631265dcd4cbbbee12087cd45cae98a2cfe7dc12fe",
+    "bytes": 5071
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/oraculo.py",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/oraculo.py",
+    "sha256": "bef9d7e1e553e85f45ce5e14910212e59a6972035bc5461ddb5f179ec5a6fbb5",
+    "bytes": 2511
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/paquete.py",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/paquete.py",
+    "sha256": "371e67004e100cdac3419ac2c2ccca9d0e20c42fecc8a3cfddfb0d43d752413d",
+    "bytes": 488
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/perfiles.py",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/perfiles.py",
+    "sha256": "0a29aae62eb6f7944e8167bddfbb47941ac01d78abe4076d843601dae5f61e84",
+    "bytes": 5755
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/plan.py",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/plan.py",
+    "sha256": "1036b4273cca4080cd4008a31299dbe124ee6aabeeae81aed48b0b5619578aef",
+    "bytes": 3983
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/plan_congelado.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/plan_congelado.json",
+    "sha256": "8e3f9dfcc276a0303492ff7b975ee8ffc40d8bfc36587118077814bef787f2cc",
+    "bytes": 6765
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/preliminar.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/preliminar.json",
+    "sha256": "7981d46d7c2b4d16acc7939ced8badd2f6930765141ed621e5ea1d2f13758263",
+    "bytes": 82827
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/preliminar_meta.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/preliminar_meta.json",
+    "sha256": "9c6410b60a8c339bf27afe638b2c64457af8bd703db9cf260f5f74364af2f8f6",
+    "bytes": 165
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/principios_descriptivos.csv",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/principios_descriptivos.csv",
+    "sha256": "7741068cf83a3438968f863f594116e9865dd6280008afd081226146fa2ca8af",
+    "bytes": 4094
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/principios_originales.csv",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/principios_originales.csv",
+    "sha256": "683fc17755d02a21a2ff12a601623fbdbb45c9b0a5cec2c3e9a880ff2aa0a518",
+    "bytes": 2326
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/protocolo.md",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/protocolo.md",
+    "sha256": "f6ac4a18ed9781ffe2b8b9efef9a9ab99c1fa2f2e49e8c5a7010c1b4564c4d76",
+    "bytes": 1816
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/pruebas.py",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/pruebas.py",
+    "sha256": "1918a0afa0422b45d1ae5fb0d40b9fa3a766d6149946b57cff7bf65ee2fe7ec9",
+    "bytes": 10284
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/regresar.py",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/regresar.py",
+    "sha256": "486be7f96a8bec18e9990431b9d8d849ae631dec3efaddbf2459662a90bd2ad5",
+    "bytes": 2262
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/repetir.py",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/repetir.py",
+    "sha256": "1ab6d0885a224fad1578e427a905557e8f49e16b0615e2792f240a358e465ee1",
+    "bytes": 965
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/resultados.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/resultados.json",
+    "sha256": "3d34429326a214d7fe040bc1eaf3b0e006c78e29c5c55bf077f52fb1a1f9adc8",
+    "bytes": 21940
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/resultados_regresion.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/resultados_regresion.json",
+    "sha256": "0e50390990f5120245987d68fc7845a70a6ae48415061d5e4a376941db577c0e",
+    "bytes": 112044
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/resultados_rendimiento.csv",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/resultados_rendimiento.csv",
+    "sha256": "6d2eeaf4045ea6cb76e55ba8d8973bf33293c19b0dfa311fbb6e89a1d2278913",
+    "bytes": 32454
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/revision.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/revision.json",
+    "sha256": "add291246fd592af6e628aeb1a0e1868146144d1f81c9cfaa2bed4bef7eb57de",
+    "bytes": 1557
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/series.py",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/series.py",
+    "sha256": "f300d9af89836e2eb45858bf3deb70402b2a2378eaa37f63c3f22e413444c84d",
+    "bytes": 2604
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/util.py",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/util.py",
+    "sha256": "ddf81feb54bdd4bc9a7dae0da54270905595d12af47a5899343356ce064d699c",
+    "bytes": 1782
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/variables.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/variables.json",
+    "sha256": "de22e89789c2e0bea329de282c88ba4107aea6a63ae7772a803762426b8aca78",
+    "bytes": 71406
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/verificar.py",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/verificar.py",
+    "sha256": "579161429adf49c4677bbe6ac0f6e381f7ae63d913be9ef1df351ddac6dbae73",
+    "bytes": 6069
+  },
+  {
+    "path": "originals/methodology/MET-01.3-EXP-02/zip_sha256.txt",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3-EXP-02/zip_sha256.txt",
+    "sha256": "20e170cd1ff59509c7ae06f6ab51301f017cd2352160b8dd8d374c221e7c698d",
+    "bytes": 64
+  },
+  {
+    "path": "originals/methodology/MET-01.3/A.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/A.json",
+    "sha256": "9b5c2747592417eb5132b116a4b9cf1a23b85ec5c53b50c4b890cd1ee85c1b87",
+    "bytes": 32406
+  },
+  {
+    "path": "originals/methodology/MET-01.3/A_meta.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/A_meta.json",
+    "sha256": "4439ac10cce88555cd4f0c50980ae3103f03c75dfcec89e394011fc789bba033",
+    "bytes": 265
+  },
+  {
+    "path": "originals/methodology/MET-01.3/B.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/B.json",
+    "sha256": "9b5c2747592417eb5132b116a4b9cf1a23b85ec5c53b50c4b890cd1ee85c1b87",
+    "bytes": 32406
+  },
+  {
+    "path": "originals/methodology/MET-01.3/B_meta.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/B_meta.json",
+    "sha256": "d8a9f2d9d86c1d96356a8b2122da299221e72e4e8e3c039b67e019ce16bbbab5",
+    "bytes": 264
+  },
+  {
+    "path": "originals/methodology/MET-01.3/aclaracion.md",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/aclaracion.md",
+    "sha256": "8fb3487552a37eea0c79fcb093ff1baf8eb468474f1b8fefdc9a426b0eb4dc82",
+    "bytes": 1043
+  },
+  {
+    "path": "originals/methodology/MET-01.3/adenda.py",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/adenda.py",
+    "sha256": "c74f32115b82a843a9a7ee2c5ac3181142c0b8cc2cd71d65a2a120d43bb21607",
+    "bytes": 1076
+  },
+  {
+    "path": "originals/methodology/MET-01.3/base.py",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/base.py",
+    "sha256": "5b79613e71fd64c7dff4145b7344eb250f81f58881db1305b97bf451e6b97e6d",
+    "bytes": 1426
+  },
+  {
+    "path": "originals/methodology/MET-01.3/bateria.py",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/bateria.py",
+    "sha256": "a43bee979cc043220cbb260d0829435342eb70e9992bc0cdc48db081a2ee8b2a",
+    "bytes": 5575
+  },
+  {
+    "path": "originals/methodology/MET-01.3/bloqueado_A.json.txt",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/bloqueado_A.json.txt",
+    "sha256": "bbf05f1de6871f591c98b8160d172c0740031d69425ef947900df07615d75924",
+    "bytes": 31318
+  },
+  {
+    "path": "originals/methodology/MET-01.3/bloqueado_A_meta.json.txt",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/bloqueado_A_meta.json.txt",
+    "sha256": "a797b6f6618e265820125613438fe1628cae3b0b1487c300a39bb86b570e6bc6",
+    "bytes": 264
+  },
+  {
+    "path": "originals/methodology/MET-01.3/bloqueado_B.json.txt",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/bloqueado_B.json.txt",
+    "sha256": "bbf05f1de6871f591c98b8160d172c0740031d69425ef947900df07615d75924",
+    "bytes": 31318
+  },
+  {
+    "path": "originals/methodology/MET-01.3/bloqueado_B_meta.json.txt",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/bloqueado_B_meta.json.txt",
+    "sha256": "73a3acc7bc30c7d15c541112de2961d0c6ad4b08817040a38ea66c0c7c344558",
+    "bytes": 264
+  },
+  {
+    "path": "originals/methodology/MET-01.3/catalogo.py",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/catalogo.py",
+    "sha256": "fbdd049213a2d5c5deca4406928795f4a18b1a7bb04bc96b9304f39007f5ac3e",
+    "bytes": 6608
+  },
+  {
+    "path": "originals/methodology/MET-01.3/catalogo_procedimientos.csv",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/catalogo_procedimientos.csv",
+    "sha256": "2a9ba696d3a2267a7521215a57d3756e7b46caf40d386e5339071b8b2d5af769",
+    "bytes": 11092
+  },
+  {
+    "path": "originals/methodology/MET-01.3/catalogo_procedimientos.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/catalogo_procedimientos.json",
+    "sha256": "ec5c80f9a28944a3b87220dab3ea1847814a129b3dc96174561a48cd2adedbeb",
+    "bytes": 18422
+  },
+  {
+    "path": "originals/methodology/MET-01.3/congelar.py",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/congelar.py",
+    "sha256": "78610b5f697b4a1d6841473db0d4f1338824772c124288757dabc43a19d7ddc7",
+    "bytes": 484
+  },
+  {
+    "path": "originals/methodology/MET-01.3/criterios_aceptacion.md",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/criterios_aceptacion.md",
+    "sha256": "6bc74529e8e11e5cfa173609a139043fb36e99b79649572210ca9b38588ccb1c",
+    "bytes": 1191
+  },
+  {
+    "path": "originals/methodology/MET-01.3/diagnostico.py",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/diagnostico.py",
+    "sha256": "4d74990944dde41a3e11ce9d6b25e471f6768bbbcd767f880fb85fce16fba47e",
+    "bytes": 2646
+  },
+  {
+    "path": "originals/methodology/MET-01.3/dimensiones_diagnosticas.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/dimensiones_diagnosticas.json",
+    "sha256": "7642725a08777e60da7515980f952e145688c8fd86fe64088e43623c1cea4140",
+    "bytes": 3672
+  },
+  {
+    "path": "originals/methodology/MET-01.3/ejecutar.py",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/ejecutar.py",
+    "sha256": "13f08cd187b6497450c03068faa20481d4de21bdedc62d23929bc524dcddd6cb",
+    "bytes": 880
+  },
+  {
+    "path": "originals/methodology/MET-01.3/entrada.py",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/entrada.py",
+    "sha256": "76b86a0a8928b522e746b2143fd01c9ee4a24f850ba0cccb8b425634e37c9d1c",
+    "bytes": 5354
+  },
+  {
+    "path": "originals/methodology/MET-01.3/estadistica.py",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/estadistica.py",
+    "sha256": "7d07f06237f6d01cfed106dff9b66dca8404542baaf75e527f65c88d3f30abed",
+    "bytes": 5078
+  },
+  {
+    "path": "originals/methodology/MET-01.3/fixtures.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/fixtures.json",
+    "sha256": "b6646cd3d5fad3efe7af4880ba10397427ca290ae1e4936fbf21c943a39c7f62",
+    "bytes": 112
+  },
+  {
+    "path": "originals/methodology/MET-01.3/forma_A.json.txt",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/forma_A.json.txt",
+    "sha256": "4d7dd953e7fe94567ae63776e8eeadc82255d12738034025b41d00ac79bc028c",
+    "bytes": 32421
+  },
+  {
+    "path": "originals/methodology/MET-01.3/forma_A_meta.json.txt",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/forma_A_meta.json.txt",
+    "sha256": "c2c0a2aeb406e804b64fa7cb353ee765436168d6632715015cbc964db01f4710",
+    "bytes": 264
+  },
+  {
+    "path": "originals/methodology/MET-01.3/forma_B.json.txt",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/forma_B.json.txt",
+    "sha256": "4d7dd953e7fe94567ae63776e8eeadc82255d12738034025b41d00ac79bc028c",
+    "bytes": 32421
+  },
+  {
+    "path": "originals/methodology/MET-01.3/forma_B_meta.json.txt",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/forma_B_meta.json.txt",
+    "sha256": "6802b09bb84105554bc9a930691cdfd94bafbb81a224332bc07ffc40da0b1343",
+    "bytes": 265
+  },
+  {
+    "path": "originals/methodology/MET-01.3/forma_estadistica.py.txt",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/forma_estadistica.py.txt",
+    "sha256": "7b86e5f3051bbbebb4b9e0da919de000641e93ba745ee2b8d6c2cf61a4fe0770",
+    "bytes": 4987
+  },
+  {
+    "path": "originals/methodology/MET-01.3/fuentes.md",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/fuentes.md",
+    "sha256": "9c0f59f4ff7de91f214297be86427961969fa37888c193d9cc901a9ad619e0ca",
+    "bytes": 946
+  },
+  {
+    "path": "originals/methodology/MET-01.3/fundamento_teorico.md",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/fundamento_teorico.md",
+    "sha256": "9a9e80f9e40474db230782a152345daf8e063ba3c7c19410dc2e8e3049376c19",
+    "bytes": 3578
+  },
+  {
+    "path": "originals/methodology/MET-01.3/hallazgos.csv",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/hallazgos.csv",
+    "sha256": "d7d1b40e8b72c603224da41c430ead2c9138e115135cfbf61cb997928f4a0f2e",
+    "bytes": 845
+  },
+  {
+    "path": "originals/methodology/MET-01.3/informe.py",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/informe.py",
+    "sha256": "5c4bfc00638874e612e3b884b96c1d804801350b1aa31d6dc47544a734bfbbcd",
+    "bytes": 9810
+  },
+  {
+    "path": "originals/methodology/MET-01.3/informe_tecnico.md",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/informe_tecnico.md",
+    "sha256": "e9e3c0827284c823f89391404e24aee3db9e1d444741ceb64b2a6dc494f34544",
+    "bytes": 14111
+  },
+  {
+    "path": "originals/methodology/MET-01.3/inicial_A.json.txt",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/inicial_A.json.txt",
+    "sha256": "29b1f2025330972aa196547df583b9f3515dd7a119b300a1399ee8d2d1f0eba7",
+    "bytes": 31318
+  },
+  {
+    "path": "originals/methodology/MET-01.3/inicial_A_meta.json.txt",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/inicial_A_meta.json.txt",
+    "sha256": "4e2edf7168396959fdd1640a09ea137f4ac64bcc0b9bcc60707a32f21dbd5aea",
+    "bytes": 264
+  },
+  {
+    "path": "originals/methodology/MET-01.3/inicial_B.json.txt",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/inicial_B.json.txt",
+    "sha256": "29b1f2025330972aa196547df583b9f3515dd7a119b300a1399ee8d2d1f0eba7",
+    "bytes": 31318
+  },
+  {
+    "path": "originals/methodology/MET-01.3/inicial_B_meta.json.txt",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/inicial_B_meta.json.txt",
+    "sha256": "d4621e6f885d50f71c4152d17a92d3b43a0dde32a91cd64c6002fb53a814f4d4",
+    "bytes": 264
+  },
+  {
+    "path": "originals/methodology/MET-01.3/inicial_estadistica.py.txt",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/inicial_estadistica.py.txt",
+    "sha256": "752d5e960344b9c6dafb5b02b948b7d66870061bc435a5c630d9a4e4a46b4b8e",
+    "bytes": 4905
+  },
+  {
+    "path": "originals/methodology/MET-01.3/inventario.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/inventario.json",
+    "sha256": "cc0ebd74622e7d0002f79cb14dcf2613363bbf0b78e5edd50569bcd36c1ffa09",
+    "bytes": 9850
+  },
+  {
+    "path": "originals/methodology/MET-01.3/inventario_autorizado.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/inventario_autorizado.json",
+    "sha256": "92f1394845b9352a55c95de80edc67a779aa912451c8469009082078e7136a3a",
+    "bytes": 9904
+  },
+  {
+    "path": "originals/methodology/MET-01.3/local.py",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/local.py",
+    "sha256": "ac89f969e1c2661816c1173494cbf5abda76143a98ec334dac3c9d54a646f16d",
+    "bytes": 330
+  },
+  {
+    "path": "originals/methodology/MET-01.3/manifest.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/manifest.json",
+    "sha256": "419fcf171c460cfbcc87db5c27abcaa1ac47de4f825ce71fe47f5cbcca4ccd33",
+    "bytes": 5259
+  },
+  {
+    "path": "originals/methodology/MET-01.3/matriz_aplicabilidad.csv",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/matriz_aplicabilidad.csv",
+    "sha256": "d60a49f6562680e3081ddce408ce58f4b530266e5473f48129243bfeb9576387",
+    "bytes": 11977
+  },
+  {
+    "path": "originals/methodology/MET-01.3/matriz_pruebas.csv",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/matriz_pruebas.csv",
+    "sha256": "82709bbfedc4b52959b5fcaaa04836e25622c49e0f0a5d7f58df0f78440c8929",
+    "bytes": 14702
+  },
+  {
+    "path": "originals/methodology/MET-01.3/matriz_trazabilidad.csv",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/matriz_trazabilidad.csv",
+    "sha256": "03b82a95808999e6e8f56d037daba3ecdba680b454c370f9f867a365d8260c91",
+    "bytes": 38142
+  },
+  {
+    "path": "originals/methodology/MET-01.3/mutaciones.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/mutaciones.json",
+    "sha256": "f11d9592861b289e0509a2f331a8168074f0203dcd63b6c673c69b2b3b2cb46c",
+    "bytes": 2942
+  },
+  {
+    "path": "originals/methodology/MET-01.3/oraculo.py",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/oraculo.py",
+    "sha256": "e6c4adb7249bb35b0815157b532060c78a7dd256b96d23b2f1e5ec8bba865227",
+    "bytes": 2547
+  },
+  {
+    "path": "originals/methodology/MET-01.3/paquete.py",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/paquete.py",
+    "sha256": "604a2cbe49f04af6341963a28694f216b46641b82eb96f720c8c40fbe870f94d",
+    "bytes": 530
+  },
+  {
+    "path": "originals/methodology/MET-01.3/plan.py",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/plan.py",
+    "sha256": "1f10f90db473c936a4db9263ea1451226d59452c4876ecfd9c76fa51d92ffad0",
+    "bytes": 7723
+  },
+  {
+    "path": "originals/methodology/MET-01.3/preliminar_rc.csv",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/preliminar_rc.csv",
+    "sha256": "eb61e73b5281eaf4fc7431ccbbde5bc15140b08bc12eaf2c74e138af53b9e207",
+    "bytes": 2272
+  },
+  {
+    "path": "originals/methodology/MET-01.3/principios_descriptivos.csv",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/principios_descriptivos.csv",
+    "sha256": "683fc17755d02a21a2ff12a601623fbdbb45c9b0a5cec2c3e9a880ff2aa0a518",
+    "bytes": 2326
+  },
+  {
+    "path": "originals/methodology/MET-01.3/protocolo.md",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/protocolo.md",
+    "sha256": "c8106a83ea174b6b0954088975f893bd16f66c8ee3fc0ade8b8c422534403329",
+    "bytes": 1389
+  },
+  {
+    "path": "originals/methodology/MET-01.3/referencias.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/referencias.json",
+    "sha256": "f8356b7930f2283f90181d92bbbb1a6d912c9a8153c127fe528ddd430aaebc18",
+    "bytes": 4871
+  },
+  {
+    "path": "originals/methodology/MET-01.3/regresion.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/regresion.json",
+    "sha256": "8855110951fcb087a2a585b92803f7127fbbf10f94fbc535b9169eba1285430d",
+    "bytes": 73399
+  },
+  {
+    "path": "originals/methodology/MET-01.3/regresion.py",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/regresion.py",
+    "sha256": "c174b83d7f67cae83e5030951d13ee6c627825bc61bf0adb782f33740efdce0f",
+    "bytes": 1663
+  },
+  {
+    "path": "originals/methodology/MET-01.3/rendimiento.py",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/rendimiento.py",
+    "sha256": "7790bccab350da4db983af10de7630d84fbbf10c2144e4c1f85729ddb37e9aad",
+    "bytes": 1849
+  },
+  {
+    "path": "originals/methodology/MET-01.3/resultados.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/resultados.json",
+    "sha256": "04f6e5f2ea2f323aaadb2683dc4d8fba0db2ebe0c779539912b5bf95b47fe397",
+    "bytes": 31774
+  },
+  {
+    "path": "originals/methodology/MET-01.3/resultados_rendimiento.csv",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/resultados_rendimiento.csv",
+    "sha256": "0234d871b6668177458c6fa4f7f337c2e7500818dce27cff32a2e7afc936f778",
+    "bytes": 2273
+  },
+  {
+    "path": "originals/methodology/MET-01.3/revision.json",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/revision.json",
+    "sha256": "9e7d75bd80f7c94aa82fcf227ec52a7577ac4300e389bcf7779b2a453449dc91",
+    "bytes": 1404
+  },
+  {
+    "path": "originals/methodology/MET-01.3/verificar.py",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/verificar.py",
+    "sha256": "d19a37fa6a7a05aa9edbec895d667c9e47a5e1001e2ae525d0a5d0a0e8f17276",
+    "bytes": 4050
+  },
+  {
+    "path": "originals/methodology/MET-01.3/zip_sha256.txt",
+    "source": "SGC-01.1_fuentes_documentales.zip",
+    "entry": "methodology/MET-01.3/zip_sha256.txt",
+    "sha256": "afecbe661bce2828227f68155f18dd53c218455df5dd78537ea8c8afc9ee6ffb",
+    "bytes": 64
+  },
+  {
+    "path": "evidence/MET-01.2_evidencias_auditoria.zip",
+    "source": "MET-01.2_evidencias_auditoria.zip",
+    "sha256": "ff46bf768242b3d0f15ad0e941d20371f8c6409d98d29a7c606f3a5adc331cf2",
+    "bytes": 779053
+  },
+  {
+    "path": "evidence/MET-01.3-EXP-02_evidencias_auditoria.zip",
+    "source": "MET-01.3-EXP-02_evidencias_auditoria.zip",
+    "sha256": "8551ad5335c3c2f7daf649cbc8e411c3ce7064b93c69d60843d787c7825d7ff4",
+    "bytes": 892538
+  },
+  {
+    "path": "evidence/MET-01.3_evidencias_auditoria.zip",
+    "source": "MET-01.3_evidencias_auditoria.zip",
+    "sha256": "d71c498f926638aa45ddbad37adc210584263090cddeaf7665a2be1e91dcbbfe",
+    "bytes": 834713
+  },
+  {
+    "path": "originals/MET-01.4-A_original.txt",
+    "source": "Pasted text(5).txt",
+    "sha256": "d4afa2c16b822192f2c6891a29fb475a129c07d86ffd79fab9ff08ff0cba2bdb",
+    "bytes": 48826
+  },
+  {
+    "path": "originals/diagnostico_MET-01.4.md",
+    "source": "diagnostico_MET-01.4.md",
+    "sha256": "8be112682162f729df2a5d4fa922ca7f3959707bc8bba80d87a58d7e4bab158c",
+    "bytes": 3148
+  }
+]

@@ -1,0 +1,641 @@
+﻿variable,elemento,dominio,regla,estado,justificacion,condiciones
+OFF-01,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+OFF-01,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+OFF-01,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+OFF-01,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+OFF-01,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+OFF-01,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+OFF-01,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+OFF-01,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+OFF-01,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+OFF-01,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+OFF-02,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+OFF-02,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+OFF-02,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+OFF-02,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+OFF-02,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+OFF-02,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+OFF-02,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+OFF-02,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+OFF-02,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+OFF-02,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+OFF-03,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+OFF-03,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+OFF-03,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+OFF-03,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+OFF-03,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+OFF-03,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+OFF-03,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+OFF-03,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+OFF-03,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+OFF-03,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+OFF-04,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+OFF-04,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+OFF-04,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+OFF-04,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+OFF-04,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+OFF-04,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+OFF-04,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+OFF-04,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+OFF-04,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+OFF-04,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+OFF-05,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+OFF-05,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+OFF-05,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+OFF-05,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+OFF-05,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+OFF-05,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+OFF-05,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+OFF-05,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+OFF-05,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+OFF-05,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+OFF-06,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+OFF-06,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+OFF-06,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+OFF-06,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+OFF-06,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+OFF-06,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+OFF-06,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+OFF-06,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+OFF-06,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+OFF-06,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+OFF-07,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+OFF-07,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+OFF-07,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+OFF-07,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+OFF-07,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+OFF-07,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+OFF-07,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+OFF-07,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+OFF-07,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+OFF-07,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+OFF-08,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+OFF-08,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+OFF-08,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+OFF-08,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+OFF-08,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+OFF-08,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+OFF-08,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+OFF-08,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+OFF-08,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+OFF-08,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+OFF-09,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+OFF-09,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+OFF-09,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+OFF-09,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+OFF-09,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+OFF-09,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+OFF-09,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+OFF-09,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+OFF-09,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+OFF-09,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+OFF-10,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+OFF-10,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+OFF-10,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+OFF-10,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+OFF-10,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+OFF-10,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+OFF-10,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+OFF-10,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+OFF-10,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+OFF-10,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+OFF-11,DG-01,modelo,DG-01 / modelo,CONDITIONAL,Depende del marco declarado,marco
+OFF-11,DG-02,modelo,DG-02 / modelo,CONDITIONAL,Admite concentración en modelo,dos regiones y misma versión del modelo
+OFF-11,DG-03,modelo,DG-03 / modelo,CONDITIONAL,Admite dispersión en modelo,n≥2 y misma versión del modelo
+OFF-11,DG-04,modelo,DG-04 / modelo,CONDITIONAL,Admite forma en modelo,media y mediana y misma versión del modelo
+OFF-11,DG-05,modelo,DG-05 / modelo,CONDITIONAL,Admite ceros en modelo,ceros válidos y misma versión del modelo
+OFF-11,DG-06,modelo,DG-06 / modelo,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos positivos
+OFF-11,DG-07,modelo,DG-07 / modelo,CONDITIONAL,Admite estabilidad en modelo,ventanas y misma versión del modelo
+OFF-11,DG-08,modelo,DG-08 / modelo,CONDITIONAL,Admite dependencia en modelo,retardo y misma versión del modelo
+OFF-11,DG-09,modelo,DG-09 / modelo,CONDITIONAL,Admite sensibilidad en modelo,alternativas y misma versión del modelo
+OFF-11,DG-10,modelo,DG-10 / modelo,CONDITIONAL,Admite heterogeneidad en modelo,dos grupos identificados y misma versión del modelo
+OFF-12,DG-01,modelo,DG-01 / modelo,CONDITIONAL,Depende del marco declarado,marco
+OFF-12,DG-02,modelo,DG-02 / modelo,CONDITIONAL,Admite concentración en modelo,dos regiones y misma versión del modelo
+OFF-12,DG-03,modelo,DG-03 / modelo,CONDITIONAL,Admite dispersión en modelo,n≥2 y misma versión del modelo
+OFF-12,DG-04,modelo,DG-04 / modelo,CONDITIONAL,Admite forma en modelo,media y mediana y misma versión del modelo
+OFF-12,DG-05,modelo,DG-05 / modelo,CONDITIONAL,Admite ceros en modelo,ceros válidos y misma versión del modelo
+OFF-12,DG-06,modelo,DG-06 / modelo,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos positivos
+OFF-12,DG-07,modelo,DG-07 / modelo,CONDITIONAL,Admite estabilidad en modelo,ventanas y misma versión del modelo
+OFF-12,DG-08,modelo,DG-08 / modelo,CONDITIONAL,Admite dependencia en modelo,retardo y misma versión del modelo
+OFF-12,DG-09,modelo,DG-09 / modelo,CONDITIONAL,Admite sensibilidad en modelo,alternativas y misma versión del modelo
+OFF-12,DG-10,modelo,DG-10 / modelo,CONDITIONAL,Admite heterogeneidad en modelo,dos grupos identificados y misma versión del modelo
+DIS-01,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+DIS-01,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+DIS-01,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+DIS-01,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+DIS-01,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+DIS-01,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+DIS-01,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+DIS-01,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+DIS-01,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+DIS-01,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+DIS-02,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+DIS-02,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+DIS-02,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+DIS-02,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+DIS-02,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+DIS-02,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+DIS-02,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+DIS-02,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+DIS-02,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+DIS-02,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+DIS-03,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+DIS-03,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+DIS-03,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+DIS-03,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+DIS-03,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+DIS-03,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+DIS-03,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+DIS-03,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+DIS-03,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+DIS-03,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+DIS-04,DG-01,proporción,DG-01 / proporción,CONDITIONAL,Depende del marco declarado,marco
+DIS-04,DG-02,proporción,DG-02 / proporción,CONDITIONAL,Admite concentración en proporción,dos regiones
+DIS-04,DG-03,proporción,DG-03 / proporción,CONDITIONAL,Admite dispersión en proporción,n≥2
+DIS-04,DG-04,proporción,DG-04 / proporción,CONDITIONAL,Admite forma en proporción,media y mediana
+DIS-04,DG-05,proporción,DG-05 / proporción,CONDITIONAL,Admite ceros en proporción,ceros válidos
+DIS-04,DG-06,proporción,DG-06 / proporción,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos positivos
+DIS-04,DG-07,proporción,DG-07 / proporción,CONDITIONAL,Admite estabilidad en proporción,ventanas
+DIS-04,DG-08,proporción,DG-08 / proporción,CONDITIONAL,Admite dependencia en proporción,retardo
+DIS-04,DG-09,proporción,DG-09 / proporción,CONDITIONAL,Admite sensibilidad en proporción,alternativas
+DIS-04,DG-10,proporción,DG-10 / proporción,CONDITIONAL,Admite heterogeneidad en proporción,dos grupos identificados
+DIS-05,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+DIS-05,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+DIS-05,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+DIS-05,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+DIS-05,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+DIS-05,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+DIS-05,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+DIS-05,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+DIS-05,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+DIS-05,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+DIS-06,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+DIS-06,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+DIS-06,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+DIS-06,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+DIS-06,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+DIS-06,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+DIS-06,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+DIS-06,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+DIS-06,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+DIS-06,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+DIS-07,DG-01,proporción,DG-01 / proporción,CONDITIONAL,Depende del marco declarado,marco
+DIS-07,DG-02,proporción,DG-02 / proporción,CONDITIONAL,Admite concentración en proporción,dos regiones
+DIS-07,DG-03,proporción,DG-03 / proporción,CONDITIONAL,Admite dispersión en proporción,n≥2
+DIS-07,DG-04,proporción,DG-04 / proporción,CONDITIONAL,Admite forma en proporción,media y mediana
+DIS-07,DG-05,proporción,DG-05 / proporción,CONDITIONAL,Admite ceros en proporción,ceros válidos
+DIS-07,DG-06,proporción,DG-06 / proporción,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos positivos
+DIS-07,DG-07,proporción,DG-07 / proporción,CONDITIONAL,Admite estabilidad en proporción,ventanas
+DIS-07,DG-08,proporción,DG-08 / proporción,CONDITIONAL,Admite dependencia en proporción,retardo
+DIS-07,DG-09,proporción,DG-09 / proporción,CONDITIONAL,Admite sensibilidad en proporción,alternativas
+DIS-07,DG-10,proporción,DG-10 / proporción,CONDITIONAL,Admite heterogeneidad en proporción,dos grupos identificados
+DIS-08,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+DIS-08,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+DIS-08,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+DIS-08,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+DIS-08,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+DIS-08,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+DIS-08,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+DIS-08,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+DIS-08,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+DIS-08,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+DIS-09,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+DIS-09,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+DIS-09,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+DIS-09,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+DIS-09,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+DIS-09,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+DIS-09,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+DIS-09,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+DIS-09,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+DIS-09,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+DIS-10,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+DIS-10,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+DIS-10,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+DIS-10,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+DIS-10,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+DIS-10,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+DIS-10,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+DIS-10,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+DIS-10,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+DIS-10,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+DEF-01,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+DEF-01,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+DEF-01,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+DEF-01,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+DEF-01,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+DEF-01,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+DEF-01,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+DEF-01,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+DEF-01,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+DEF-01,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+DEF-02,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+DEF-02,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+DEF-02,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+DEF-02,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+DEF-02,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+DEF-02,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+DEF-02,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+DEF-02,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+DEF-02,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+DEF-02,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+DEF-03,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+DEF-03,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+DEF-03,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+DEF-03,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+DEF-03,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+DEF-03,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+DEF-03,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+DEF-03,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+DEF-03,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+DEF-03,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+DEF-04,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+DEF-04,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+DEF-04,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+DEF-04,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+DEF-04,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+DEF-04,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+DEF-04,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+DEF-04,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+DEF-04,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+DEF-04,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+DEF-05,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+DEF-05,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+DEF-05,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+DEF-05,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+DEF-05,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+DEF-05,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+DEF-05,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+DEF-05,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+DEF-05,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+DEF-05,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+DEF-06,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+DEF-06,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+DEF-06,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+DEF-06,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+DEF-06,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+DEF-06,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+DEF-06,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+DEF-06,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+DEF-06,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+DEF-06,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+DEF-07,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+DEF-07,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+DEF-07,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+DEF-07,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+DEF-07,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+DEF-07,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+DEF-07,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+DEF-07,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+DEF-07,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+DEF-07,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+DEF-08,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+DEF-08,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+DEF-08,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+DEF-08,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+DEF-08,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+DEF-08,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+DEF-08,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+DEF-08,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+DEF-08,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+DEF-08,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+DEF-09,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+DEF-09,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+DEF-09,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+DEF-09,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+DEF-09,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+DEF-09,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+DEF-09,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+DEF-09,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+DEF-09,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+DEF-09,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+DEF-10,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+DEF-10,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+DEF-10,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+DEF-10,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+DEF-10,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+DEF-10,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+DEF-10,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+DEF-10,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+DEF-10,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+DEF-10,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+DCP-01,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+DCP-01,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+DCP-01,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+DCP-01,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+DCP-01,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+DCP-01,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+DCP-01,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+DCP-01,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+DCP-01,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+DCP-01,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+DCP-02,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+DCP-02,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+DCP-02,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+DCP-02,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+DCP-02,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+DCP-02,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+DCP-02,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+DCP-02,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+DCP-02,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+DCP-02,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+DCP-03,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+DCP-03,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+DCP-03,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+DCP-03,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+DCP-03,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+DCP-03,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+DCP-03,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+DCP-03,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+DCP-03,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+DCP-03,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+DCP-04,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+DCP-04,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+DCP-04,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+DCP-04,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+DCP-04,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+DCP-04,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+DCP-04,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+DCP-04,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+DCP-04,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+DCP-04,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+DCP-05,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+DCP-05,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+DCP-05,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+DCP-05,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+DCP-05,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+DCP-05,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+DCP-05,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+DCP-05,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+DCP-05,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+DCP-05,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+DCP-06,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+DCP-06,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+DCP-06,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+DCP-06,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+DCP-06,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+DCP-06,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+DCP-06,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+DCP-06,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+DCP-06,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+DCP-06,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+DCP-07,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+DCP-07,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+DCP-07,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+DCP-07,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+DCP-07,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+DCP-07,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+DCP-07,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+DCP-07,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+DCP-07,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+DCP-07,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+DCP-08,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+DCP-08,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+DCP-08,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+DCP-08,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+DCP-08,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+DCP-08,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+DCP-08,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+DCP-08,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+DCP-08,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+DCP-08,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+GK-01,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+GK-01,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+GK-01,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+GK-01,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+GK-01,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+GK-01,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+GK-01,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+GK-01,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+GK-01,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+GK-01,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+GK-02,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+GK-02,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+GK-02,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+GK-02,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+GK-02,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+GK-02,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+GK-02,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+GK-02,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+GK-02,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+GK-02,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+GK-03,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+GK-03,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+GK-03,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+GK-03,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+GK-03,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+GK-03,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+GK-03,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+GK-03,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+GK-03,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+GK-03,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+GK-04,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+GK-04,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+GK-04,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+GK-04,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+GK-04,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+GK-04,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+GK-04,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+GK-04,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+GK-04,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+GK-04,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+GK-05,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+GK-05,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+GK-05,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+GK-05,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+GK-05,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+GK-05,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+GK-05,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+GK-05,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+GK-05,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+GK-05,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+GK-06,DG-01,proporción,DG-01 / proporción,CONDITIONAL,Depende del marco declarado,marco
+GK-06,DG-02,proporción,DG-02 / proporción,CONDITIONAL,Admite concentración en proporción,dos regiones
+GK-06,DG-03,proporción,DG-03 / proporción,CONDITIONAL,Admite dispersión en proporción,n≥2
+GK-06,DG-04,proporción,DG-04 / proporción,CONDITIONAL,Admite forma en proporción,media y mediana
+GK-06,DG-05,proporción,DG-05 / proporción,CONDITIONAL,Admite ceros en proporción,ceros válidos
+GK-06,DG-06,proporción,DG-06 / proporción,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos positivos
+GK-06,DG-07,proporción,DG-07 / proporción,CONDITIONAL,Admite estabilidad en proporción,ventanas
+GK-06,DG-08,proporción,DG-08 / proporción,CONDITIONAL,Admite dependencia en proporción,retardo
+GK-06,DG-09,proporción,DG-09 / proporción,CONDITIONAL,Admite sensibilidad en proporción,alternativas
+GK-06,DG-10,proporción,DG-10 / proporción,CONDITIONAL,Admite heterogeneidad en proporción,dos grupos identificados
+TER-01,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+TER-01,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+TER-01,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+TER-01,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+TER-01,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+TER-01,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+TER-01,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+TER-01,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+TER-01,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+TER-01,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+TER-02,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+TER-02,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+TER-02,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+TER-02,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+TER-02,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+TER-02,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+TER-02,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+TER-02,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+TER-02,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+TER-02,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+TER-03,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+TER-03,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+TER-03,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+TER-03,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+TER-03,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+TER-03,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+TER-03,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+TER-03,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+TER-03,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+TER-03,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+TER-04,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+TER-04,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+TER-04,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+TER-04,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+TER-04,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+TER-04,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+TER-04,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+TER-04,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+TER-04,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+TER-04,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+TER-05,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+TER-05,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+TER-05,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+TER-05,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+TER-05,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+TER-05,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+TER-05,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+TER-05,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+TER-05,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+TER-05,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+TER-06,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+TER-06,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+TER-06,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+TER-06,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+TER-06,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+TER-06,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+TER-06,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+TER-06,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+TER-06,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+TER-06,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+TER-07,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+TER-07,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+TER-07,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+TER-07,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+TER-07,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+TER-07,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+TER-07,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+TER-07,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+TER-07,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+TER-07,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+TER-08,DG-01,conteo,DG-01 / conteo,CONDITIONAL,Depende del marco declarado,marco
+TER-08,DG-02,conteo,DG-02 / conteo,CONDITIONAL,Admite concentración en conteo,dos regiones
+TER-08,DG-03,conteo,DG-03 / conteo,CONDITIONAL,Admite dispersión en conteo,n≥2
+TER-08,DG-04,conteo,DG-04 / conteo,CONDITIONAL,Admite forma en conteo,media y mediana
+TER-08,DG-05,conteo,DG-05 / conteo,CONDITIONAL,Admite ceros en conteo,ceros válidos
+TER-08,DG-06,conteo,DG-06 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos positivos
+TER-08,DG-07,conteo,DG-07 / conteo,CONDITIONAL,Admite estabilidad en conteo,ventanas
+TER-08,DG-08,conteo,DG-08 / conteo,CONDITIONAL,Admite dependencia en conteo,retardo
+TER-08,DG-09,conteo,DG-09 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alternativas
+TER-08,DG-10,conteo,DG-10 / conteo,CONDITIONAL,Admite heterogeneidad en conteo,dos grupos identificados
+EXP-01,DG-01,duración,DG-01 / duración,CONDITIONAL,Depende del marco declarado,marco
+EXP-01,DG-02,duración,DG-02 / duración,CONDITIONAL,Admite concentración en duración,dos regiones
+EXP-01,DG-03,duración,DG-03 / duración,CONDITIONAL,Admite dispersión en duración,n≥2
+EXP-01,DG-04,duración,DG-04 / duración,CONDITIONAL,Admite forma en duración,media y mediana
+EXP-01,DG-05,duración,DG-05 / duración,CONDITIONAL,Admite ceros en duración,ceros válidos
+EXP-01,DG-06,duración,DG-06 / duración,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos positivos
+EXP-01,DG-07,duración,DG-07 / duración,CONDITIONAL,Admite estabilidad en duración,ventanas
+EXP-01,DG-08,duración,DG-08 / duración,CONDITIONAL,Admite dependencia en duración,retardo
+EXP-01,DG-09,duración,DG-09 / duración,CONDITIONAL,Admite sensibilidad en duración,alternativas
+EXP-01,DG-10,duración,DG-10 / duración,CONDITIONAL,Admite heterogeneidad en duración,dos grupos identificados
+EXP-02,DG-01,binaria,DG-01 / binaria,CONDITIONAL,Depende del marco declarado,marco
+EXP-02,DG-02,binaria,DG-02 / binaria,CONDITIONAL,Admite concentración en binaria,dos regiones
+EXP-02,DG-03,binaria,DG-03 / binaria,CONDITIONAL,Admite dispersión en binaria,n≥2
+EXP-02,DG-04,binaria,DG-04 / binaria,CONDITIONAL,Admite forma en binaria,media y mediana
+EXP-02,DG-05,binaria,DG-05 / binaria,CONDITIONAL,Admite ceros en binaria,ceros válidos
+EXP-02,DG-06,binaria,DG-06 / binaria,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos positivos
+EXP-02,DG-07,binaria,DG-07 / binaria,CONDITIONAL,Admite estabilidad en binaria,ventanas
+EXP-02,DG-08,binaria,DG-08 / binaria,CONDITIONAL,Admite dependencia en binaria,retardo
+EXP-02,DG-09,binaria,DG-09 / binaria,CONDITIONAL,Admite sensibilidad en binaria,alternativas
+EXP-02,DG-10,binaria,DG-10 / binaria,CONDITIONAL,Admite heterogeneidad en binaria,dos grupos identificados
+EXP-03,DG-01,binaria,DG-01 / binaria,CONDITIONAL,Depende del marco declarado,marco
+EXP-03,DG-02,binaria,DG-02 / binaria,CONDITIONAL,Admite concentración en binaria,dos regiones
+EXP-03,DG-03,binaria,DG-03 / binaria,CONDITIONAL,Admite dispersión en binaria,n≥2
+EXP-03,DG-04,binaria,DG-04 / binaria,CONDITIONAL,Admite forma en binaria,media y mediana
+EXP-03,DG-05,binaria,DG-05 / binaria,CONDITIONAL,Admite ceros en binaria,ceros válidos
+EXP-03,DG-06,binaria,DG-06 / binaria,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos positivos
+EXP-03,DG-07,binaria,DG-07 / binaria,CONDITIONAL,Admite estabilidad en binaria,ventanas
+EXP-03,DG-08,binaria,DG-08 / binaria,CONDITIONAL,Admite dependencia en binaria,retardo
+EXP-03,DG-09,binaria,DG-09 / binaria,CONDITIONAL,Admite sensibilidad en binaria,alternativas
+EXP-03,DG-10,binaria,DG-10 / binaria,CONDITIONAL,Admite heterogeneidad en binaria,dos grupos identificados
+EXP-04,DG-01,categoría,DG-01 / categoría,CONDITIONAL,Depende del marco declarado,marco
+EXP-04,DG-02,categoría,DG-02 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,dos regiones
+EXP-04,DG-03,categoría,DG-03 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,n≥2
+EXP-04,DG-04,categoría,DG-04 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,media y mediana
+EXP-04,DG-05,categoría,DG-05 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,ceros válidos
+EXP-04,DG-06,categoría,DG-06 / categoría,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos positivos
+EXP-04,DG-07,categoría,DG-07 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,ventanas
+EXP-04,DG-08,categoría,DG-08 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,retardo
+EXP-04,DG-09,categoría,DG-09 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,alternativas
+EXP-04,DG-10,categoría,DG-10 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,dos grupos identificados
+EXP-05,DG-01,categoría,DG-01 / categoría,CONDITIONAL,Depende del marco declarado,marco
+EXP-05,DG-02,categoría,DG-02 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,dos regiones
+EXP-05,DG-03,categoría,DG-03 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,n≥2
+EXP-05,DG-04,categoría,DG-04 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,media y mediana
+EXP-05,DG-05,categoría,DG-05 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,ceros válidos
+EXP-05,DG-06,categoría,DG-06 / categoría,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos positivos
+EXP-05,DG-07,categoría,DG-07 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,ventanas
+EXP-05,DG-08,categoría,DG-08 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,retardo
+EXP-05,DG-09,categoría,DG-09 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,alternativas
+EXP-05,DG-10,categoría,DG-10 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,dos grupos identificados
+EXP-06,DG-01,instante,DG-01 / instante,CONDITIONAL,Depende del marco declarado,marco
+EXP-06,DG-02,instante,DG-02 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,dos regiones
+EXP-06,DG-03,instante,DG-03 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,n≥2
+EXP-06,DG-04,instante,DG-04 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,media y mediana
+EXP-06,DG-05,instante,DG-05 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,ceros válidos
+EXP-06,DG-06,instante,DG-06 / instante,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos positivos
+EXP-06,DG-07,instante,DG-07 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,ventanas
+EXP-06,DG-08,instante,DG-08 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,retardo
+EXP-06,DG-09,instante,DG-09 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,alternativas
+EXP-06,DG-10,instante,DG-10 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,dos grupos identificados
+EXP-07,DG-01,instante,DG-01 / instante,CONDITIONAL,Depende del marco declarado,marco
+EXP-07,DG-02,instante,DG-02 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,dos regiones
+EXP-07,DG-03,instante,DG-03 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,n≥2
+EXP-07,DG-04,instante,DG-04 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,media y mediana
+EXP-07,DG-05,instante,DG-05 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,ceros válidos
+EXP-07,DG-06,instante,DG-06 / instante,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos positivos
+EXP-07,DG-07,instante,DG-07 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,ventanas
+EXP-07,DG-08,instante,DG-08 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,retardo
+EXP-07,DG-09,instante,DG-09 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,alternativas
+EXP-07,DG-10,instante,DG-10 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,dos grupos identificados
+EXP-08,DG-01,binaria,DG-01 / binaria,CONDITIONAL,Depende del marco declarado,marco
+EXP-08,DG-02,binaria,DG-02 / binaria,CONDITIONAL,Admite concentración en binaria,dos regiones
+EXP-08,DG-03,binaria,DG-03 / binaria,CONDITIONAL,Admite dispersión en binaria,n≥2
+EXP-08,DG-04,binaria,DG-04 / binaria,CONDITIONAL,Admite forma en binaria,media y mediana
+EXP-08,DG-05,binaria,DG-05 / binaria,CONDITIONAL,Admite ceros en binaria,ceros válidos
+EXP-08,DG-06,binaria,DG-06 / binaria,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos positivos
+EXP-08,DG-07,binaria,DG-07 / binaria,CONDITIONAL,Admite estabilidad en binaria,ventanas
+EXP-08,DG-08,binaria,DG-08 / binaria,CONDITIONAL,Admite dependencia en binaria,retardo
+EXP-08,DG-09,binaria,DG-09 / binaria,CONDITIONAL,Admite sensibilidad en binaria,alternativas
+EXP-08,DG-10,binaria,DG-10 / binaria,CONDITIONAL,Admite heterogeneidad en binaria,dos grupos identificados
+EXP-09,DG-01,binaria,DG-01 / binaria,CONDITIONAL,Depende del marco declarado,marco
+EXP-09,DG-02,binaria,DG-02 / binaria,CONDITIONAL,Admite concentración en binaria,dos regiones
+EXP-09,DG-03,binaria,DG-03 / binaria,CONDITIONAL,Admite dispersión en binaria,n≥2
+EXP-09,DG-04,binaria,DG-04 / binaria,CONDITIONAL,Admite forma en binaria,media y mediana
+EXP-09,DG-05,binaria,DG-05 / binaria,CONDITIONAL,Admite ceros en binaria,ceros válidos
+EXP-09,DG-06,binaria,DG-06 / binaria,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos positivos
+EXP-09,DG-07,binaria,DG-07 / binaria,CONDITIONAL,Admite estabilidad en binaria,ventanas
+EXP-09,DG-08,binaria,DG-08 / binaria,CONDITIONAL,Admite dependencia en binaria,retardo
+EXP-09,DG-09,binaria,DG-09 / binaria,CONDITIONAL,Admite sensibilidad en binaria,alternativas
+EXP-09,DG-10,binaria,DG-10 / binaria,CONDITIONAL,Admite heterogeneidad en binaria,dos grupos identificados
+EXP-10,DG-01,binaria,DG-01 / binaria,CONDITIONAL,Depende del marco declarado,marco
+EXP-10,DG-02,binaria,DG-02 / binaria,CONDITIONAL,Admite concentración en binaria,dos regiones
+EXP-10,DG-03,binaria,DG-03 / binaria,CONDITIONAL,Admite dispersión en binaria,n≥2
+EXP-10,DG-04,binaria,DG-04 / binaria,CONDITIONAL,Admite forma en binaria,media y mediana
+EXP-10,DG-05,binaria,DG-05 / binaria,CONDITIONAL,Admite ceros en binaria,ceros válidos
+EXP-10,DG-06,binaria,DG-06 / binaria,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos positivos
+EXP-10,DG-07,binaria,DG-07 / binaria,CONDITIONAL,Admite estabilidad en binaria,ventanas
+EXP-10,DG-08,binaria,DG-08 / binaria,CONDITIONAL,Admite dependencia en binaria,retardo
+EXP-10,DG-09,binaria,DG-09 / binaria,CONDITIONAL,Admite sensibilidad en binaria,alternativas
+EXP-10,DG-10,binaria,DG-10 / binaria,CONDITIONAL,Admite heterogeneidad en binaria,dos grupos identificados

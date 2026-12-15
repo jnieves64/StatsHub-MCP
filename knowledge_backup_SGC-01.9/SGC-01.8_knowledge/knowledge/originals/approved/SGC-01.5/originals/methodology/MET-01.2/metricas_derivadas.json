@@ -1,0 +1,22 @@
+[
+  {
+    "id": "SOT_INTERNA",
+    "version": "1.0",
+    "numerador": "OFF-02",
+    "denominador": "OFF-01",
+    "unidad": "fracción",
+    "modalidad": "derivada",
+    "fuente": "MET-01.2-C §9",
+    "homologacion": "UNVERIFIED"
+  },
+  {
+    "id": "SOT_REF_OPTA",
+    "version": "1.0",
+    "numerador": "OFF-02",
+    "denominador": "OFF-01 menos OFF-04 y solo autogoles incluidos, disjuntos de bloqueados",
+    "unidad": "fracción",
+    "modalidad": "derivada",
+    "fuente": "MET-01.2-C §9",
+    "homologacion": "UNVERIFIED"
+  }
+]

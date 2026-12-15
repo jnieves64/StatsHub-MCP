@@ -1,0 +1,212 @@
+[
+  {
+    "ruta": "originals/research/INV-04.1/fuentes.md",
+    "origen": "SGC-01.1_fuentes_documentales.zip::research/INV-04.1/fuentes.md",
+    "sha256": "9c18d58918fea3086e4e084fc74eeef30768417088476be4525170762cb5b5e1",
+    "bytes": 1262
+  },
+  {
+    "ruta": "originals/research/INV-04.1/informe_tecnico.md",
+    "origen": "SGC-01.1_fuentes_documentales.zip::research/INV-04.1/informe_tecnico.md",
+    "sha256": "af9e999d33a527730555676035c1972388019ab7a1e267ab43a4268c8e08661e",
+    "bytes": 10941
+  },
+  {
+    "ruta": "originals/research/INV-04.1/resultados.json",
+    "origen": "SGC-01.1_fuentes_documentales.zip::research/INV-04.1/resultados.json",
+    "sha256": "9c6011a2ac35e0e0adf46c21db507375fe477410a609d45a290d5035f6bae492",
+    "bytes": 3144
+  },
+  {
+    "ruta": "originals/research/INV-04.2/comparativa.csv",
+    "origen": "SGC-01.1_fuentes_documentales.zip::research/INV-04.2/comparativa.csv",
+    "sha256": "ef3c764ac367014f489ac1c13eb70f8067e0c8866c14683fa49353b46d57dea3",
+    "bytes": 555
+  },
+  {
+    "ruta": "originals/research/INV-04.2/fuentes.md",
+    "origen": "SGC-01.1_fuentes_documentales.zip::research/INV-04.2/fuentes.md",
+    "sha256": "63cb366cc558e56c369bdcbbab22846d79b7a4fdd1f5a32cabfadaae312541f1",
+    "bytes": 995
+  },
+  {
+    "ruta": "originals/research/INV-04.2/informe_tecnico.md",
+    "origen": "SGC-01.1_fuentes_documentales.zip::research/INV-04.2/informe_tecnico.md",
+    "sha256": "7585573d67ecb4c0d665a2a48ada22960f139d06dec94494e7cdf0baed34be20",
+    "bytes": 8444
+  },
+  {
+    "ruta": "originals/research/INV-04.2/resultados.json",
+    "origen": "SGC-01.1_fuentes_documentales.zip::research/INV-04.2/resultados.json",
+    "sha256": "521e15e43a584c093885c19bfaf45bf5806ef9c944961884de9f4f4985ac1040",
+    "bytes": 63168
+  },
+  {
+    "ruta": "originals/research/INV-04.3/arquitectura.md",
+    "origen": "SGC-01.1_fuentes_documentales.zip::research/INV-04.3/arquitectura.md",
+    "sha256": "2a47fdeca29f44b0ffc283125f3036acf48e6fd2c538befe9537049032708b89",
+    "bytes": 5452
+  },
+  {
+    "ruta": "originals/research/INV-04.3/fuentes.md",
+    "origen": "SGC-01.1_fuentes_documentales.zip::research/INV-04.3/fuentes.md",
+    "sha256": "4cd7a2ee1b27f38dacc3f5f4e67e55239e3701e5a154611d095fc181668b5d34",
+    "bytes": 1004
+  },
+  {
+    "ruta": "originals/research/INV-04.3/informe_tecnico.md",
+    "origen": "SGC-01.1_fuentes_documentales.zip::research/INV-04.3/informe_tecnico.md",
+    "sha256": "0cd3d57b4d74d4c5ae1fe77d7be5a8c0cba5f65e277ea6ee671a24e1522804c2",
+    "bytes": 8155
+  },
+  {
+    "ruta": "originals/research/INV-04.3/matriz_pruebas.csv",
+    "origen": "SGC-01.1_fuentes_documentales.zip::research/INV-04.3/matriz_pruebas.csv",
+    "sha256": "58776b36b71d268793d88663deafa9bdd151e52cbe1d44fab924caed360ca08c",
+    "bytes": 3876
+  },
+  {
+    "ruta": "originals/research/INV-04.3/resultados.json",
+    "origen": "SGC-01.1_fuentes_documentales.zip::research/INV-04.3/resultados.json",
+    "sha256": "cee9565c164e90860660bcbb2001b9204678ff6f792cb0b8faf38ab05cd880b2",
+    "bytes": 7803
+  },
+  {
+    "ruta": "originals/research/INV-04.4/arquitectura.md",
+    "origen": "SGC-01.1_fuentes_documentales.zip::research/INV-04.4/arquitectura.md",
+    "sha256": "1a39f5488cccee144055ad20caaac20c6880034d69412e0b107ed492f12dbd37",
+    "bytes": 3739
+  },
+  {
+    "ruta": "originals/research/INV-04.4/capacidad_operativa.csv",
+    "origen": "SGC-01.1_fuentes_documentales.zip::research/INV-04.4/capacidad_operativa.csv",
+    "sha256": "8210e3901d327fa7aa6e357473186c13f0da32fa044a5c8616bdafde4659c8a1",
+    "bytes": 540
+  },
+  {
+    "ruta": "originals/research/INV-04.4/fuentes.md",
+    "origen": "SGC-01.1_fuentes_documentales.zip::research/INV-04.4/fuentes.md",
+    "sha256": "c608ef35cda331d5743bf87f188f8be1fa0a0fd43929f0b124438ee714059bcc",
+    "bytes": 1097
+  },
+  {
+    "ruta": "originals/research/INV-04.4/informe_tecnico.md",
+    "origen": "SGC-01.1_fuentes_documentales.zip::research/INV-04.4/informe_tecnico.md",
+    "sha256": "615ffd5c930251bdb56db607496db67ffc55b1019dd71355032c174f81a8603a",
+    "bytes": 11639
+  },
+  {
+    "ruta": "originals/research/INV-04.4/matriz_pruebas.csv",
+    "origen": "SGC-01.1_fuentes_documentales.zip::research/INV-04.4/matriz_pruebas.csv",
+    "sha256": "4172271228ad5cdeb6114506b6648687f1712443374a13db58059202065aaef7",
+    "bytes": 3905
+  },
+  {
+    "ruta": "originals/research/INV-04.4/matriz_rendimiento.csv",
+    "origen": "SGC-01.1_fuentes_documentales.zip::research/INV-04.4/matriz_rendimiento.csv",
+    "sha256": "a0cb14aade52ebb864ea32af51fc0682da054922e1e4ea8af705a4193c3fe2b0",
+    "bytes": 6517
+  },
+  {
+    "ruta": "originals/research/INV-04.4/politica_temporal.md",
+    "origen": "SGC-01.1_fuentes_documentales.zip::research/INV-04.4/politica_temporal.md",
+    "sha256": "25a87ee7f41f10291871d3e599ad8c06e6716257342c94b7e503f91ff61b975c",
+    "bytes": 3949
+  },
+  {
+    "ruta": "originals/research/INV-04.4/resultados.json",
+    "origen": "SGC-01.1_fuentes_documentales.zip::research/INV-04.4/resultados.json",
+    "sha256": "a275f26099911b2424d8dfaac8ed46b95b03588a0b3939ba48aa36a1ae1b8c18",
+    "bytes": 41376
+  },
+  {
+    "ruta": "originals/research/INV-05/arquitectura_propuesta.md",
+    "origen": "SGC-01.1_fuentes_documentales.zip::research/INV-05/arquitectura_propuesta.md",
+    "sha256": "4eb4bb903edd6b9b3567f19b9a753a4b0c6a24656c1891e83a4b0237d3c5bc1c",
+    "bytes": 5610
+  },
+  {
+    "ruta": "originals/research/INV-05/contratos_procesamiento.md",
+    "origen": "SGC-01.1_fuentes_documentales.zip::research/INV-05/contratos_procesamiento.md",
+    "sha256": "d37283d8a663a98228e715e5af437d1cc81636a23f7deabf1736511372eaf7e8",
+    "bytes": 5253
+  },
+  {
+    "ruta": "originals/research/INV-05/decisiones_arquitectonicas.md",
+    "origen": "SGC-01.1_fuentes_documentales.zip::research/INV-05/decisiones_arquitectonicas.md",
+    "sha256": "efd1277c01de71802f3c8c46b59faea1c23403e79d1cacb506f1f362a58f2846",
+    "bytes": 7840
+  },
+  {
+    "ruta": "originals/research/INV-05/estrategia_persistencia.md",
+    "origen": "SGC-01.1_fuentes_documentales.zip::research/INV-05/estrategia_persistencia.md",
+    "sha256": "68bee61fe4c96eaa066a5c9c3a63627b1b141b14eb107ee75647ce5341c04191",
+    "bytes": 4753
+  },
+  {
+    "ruta": "originals/research/INV-05/fuentes.md",
+    "origen": "SGC-01.1_fuentes_documentales.zip::research/INV-05/fuentes.md",
+    "sha256": "da50c747dac033451f09132b49ff703f21cb32bed45edc82f6fd029c61bf1ec3",
+    "bytes": 2053
+  },
+  {
+    "ruta": "originals/research/INV-05/informe_arquitectonico.md",
+    "origen": "SGC-01.1_fuentes_documentales.zip::research/INV-05/informe_arquitectonico.md",
+    "sha256": "4503518298306362ec844ed9a2f20793231ebc572aa69361c2e783378ba94f2e",
+    "bytes": 5193
+  },
+  {
+    "ruta": "originals/research/INV-05/inventario_componentes.csv",
+    "origen": "SGC-01.1_fuentes_documentales.zip::research/INV-05/inventario_componentes.csv",
+    "sha256": "78a9bdd01f7a1c77bbce99bc941be6ca0718903ce965787df5e14f8d8a58ddf0",
+    "bytes": 7186
+  },
+  {
+    "ruta": "originals/research/INV-05/matriz_alternativas.csv",
+    "origen": "SGC-01.1_fuentes_documentales.zip::research/INV-05/matriz_alternativas.csv",
+    "sha256": "2730480e268daf9be018da2060d3875152bd096946f50ec689d9329d5114c25d",
+    "bytes": 1590
+  },
+  {
+    "ruta": "originals/research/INV-05/matriz_riesgos.csv",
+    "origen": "SGC-01.1_fuentes_documentales.zip::research/INV-05/matriz_riesgos.csv",
+    "sha256": "d2fce6b65a26d8c353cdcc78cdf789b2ca0eba4192897690999566db29722074",
+    "bytes": 3101
+  },
+  {
+    "ruta": "originals/research/INV-05/modelo_conceptual_deportivo.md",
+    "origen": "SGC-01.1_fuentes_documentales.zip::research/INV-05/modelo_conceptual_deportivo.md",
+    "sha256": "8725b9e178707e1574d1565fc31c201e41d530d1582abb28a0bdde0908eaa074",
+    "bytes": 3787
+  },
+  {
+    "ruta": "originals/research/INV-05/plan_INV-06.md",
+    "origen": "SGC-01.1_fuentes_documentales.zip::research/INV-05/plan_INV-06.md",
+    "sha256": "59fed9122178d04661f9c0b6ecd126db19b2e7f1df9ba55d11d03dc26f04ddf2",
+    "bytes": 5977
+  },
+  {
+    "ruta": "originals/research/INV-05/politica_consumo_global.md",
+    "origen": "SGC-01.1_fuentes_documentales.zip::research/INV-05/politica_consumo_global.md",
+    "sha256": "708a86fbd441b44d509f5a3bbb1a81d97cf32132ef73315dbb3a9db9c94445d0",
+    "bytes": 5449
+  },
+  {
+    "ruta": "originals/research/INV-05/politica_operativa_60min.md",
+    "origen": "SGC-01.1_fuentes_documentales.zip::research/INV-05/politica_operativa_60min.md",
+    "sha256": "f63940398a8bfa16d63891e488a43d43c9fbff593bc78430ea8798f667fa5e7c",
+    "bytes": 4825
+  },
+  {
+    "ruta": "originals/research/INV-05/resultados.json",
+    "origen": "SGC-01.1_fuentes_documentales.zip::research/INV-05/resultados.json",
+    "sha256": "ad73de3a7ce1e9ecf264b81289e2f6116404518ecebe1811f5c487be8fd05eba",
+    "bytes": 4082
+  },
+  {
+    "ruta": "originals/research/INV-05/seguridad_y_configuracion.md",
+    "origen": "SGC-01.1_fuentes_documentales.zip::research/INV-05/seguridad_y_configuracion.md",
+    "sha256": "a31a513ae25739f1139f3c8daaa5527318c6b8823dc27c2b22665c12e75108ad",
+    "bytes": 3987
+  }
+]

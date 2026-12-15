@@ -1,0 +1,16 @@
+﻿id,ruta,linea,antecedente,tratamiento,estado_reportado
+HA-07,methodology/MET-01.3-EXP-02/hallazgos.csv,2,Identidad desconocida,Validación previa contra el registro,Abierto en MET-01.2 con mitigación local
+HA-08,methodology/MET-01.3-EXP-02/hallazgos.csv,3,Estados limitados a conteo,Validación por siete dominios,Abierto en MET-01.2 con mitigación local
+HA-09,methodology/MET-01.3-EXP-02/hallazgos.csv,4,Repetición de observaciones,Clave de encuentro y contexto homogéneo,Abierto en MET-01.2 con mitigación local
+HA-10,methodology/MET-01.3-EXP-02/hallazgos.csv,5,Exposición nula,Intensidad conjunta UNVERIFIED sin descartar registros,Abierto para MET-01.5
+HA-11,methodology/MET-01.3-EXP-02/hallazgos.csv,6,Inventario parcial,82 salidas reconciliadas,Revisión D2 pendiente
+HA-12,methodology/MET-01.3-EXP-02/hallazgos.csv,7,Retardo cero rechazado,Validación de k desde cero,Revisión D2 pendiente
+HA-13,methodology/MET-01.3-EXP-02/hallazgos.csv,8,Eje único restrictivo,Reglas propias de pendiente ventanas y autocorrelación,Revisión D2 pendiente
+HA-14,methodology/MET-01.3-EXP-02/hallazgos.csv,9,Funciones ausentes del perfil,Selección CORE FULL CUSTOM y diez diagnósticos,Revisión D2 pendiente
+HA-15,methodology/MET-01.3-EXP-02/hallazgos.csv,10,Medición parcial,Constructor real y recuento de estados,Revisión D2 pendiente
+HA-16,methodology/MET-01.3-EXP-02/hallazgos.csv,11,Marco derivado de recibidas,Marco explícito y denominadores separados,Revisión D2 pendiente
+HA-17,methodology/MET-01.3-EXP-02/hallazgos.csv,12,Aplicabilidad agregada,Matrices descriptiva diagnóstica y técnica,Revisión D2 pendiente
+HA-07,methodology/MET-01.3/hallazgos.csv,2,sumar acepta desconocidos como conteo,Consulta canónica y causa IDENTIFICADOR_DESCONOCIDO,Mitigación local pendiente de resolución definitiva
+HA-08,methodology/MET-01.3/hallazgos.csv,3,estado aplica dominio de conteo a otros tipos,Validación por los siete dominios y seis estados incluida proporción 0.5,Mitigación local pendiente de resolución definitiva
+HA-09,methodology/MET-01.3/hallazgos.csv,4,sumar carece de identidad suficiente para distinguir repeticiones,Clave explícita con bloqueo de duplicación versiones y solapamiento sin descartar originales,Mitigación local pendiente de resolución definitiva
+HA-10,methodology/MET-01.3/hallazgos.csv,5,Un denominador cero puede anular la agregación,UNVERIFIED ante pares 0/0 y 3/60 con causa y pares conservados,Abierto para MET-01.5

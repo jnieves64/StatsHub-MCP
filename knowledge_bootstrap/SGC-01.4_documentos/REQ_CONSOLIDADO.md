@@ -1,0 +1,33 @@
+# REQ-01 — Consolidación retrospectiva
+Versión 0.1.0 | 2026-12-15 | SGC-01.4
+
+Estado: candidato a aprobación documental. ID-04 RESUMIDO; aprobación histórica recuperada por resumen, AP-05 para actas originales. No es una especificación normativa íntegra ni autorización de implementación. Los identificadores de secciones se conservan según el índice histórico recuperado; cotejo literal pendiente.
+
+Fuentes: contexto conversacional recuperado; SGC-01.2/00_CONTEXTO_MAESTRO.md (aprobado en conversación); antecedente original Lead_Sharp_Analyst_Football_Instrucciones_v2.md (6 noviembre 2026), conservado sin cambios; MET-01.4-A (Pasted text(5).txt), corroboración posterior de muestras. Las reglas de noviembre no se trasladan automáticamente al nuevo aplicativo.
+
+## REQ-01.1 — Identidad y finalidad
+Lead Sharp Analyst Football – Volume & Behaviour. Análisis cuantitativo y contextual de fútbol, mecanismos tácticos, estilos y desajustes de roles. Identificar valor esperado positivo documentado, sin garantizar rentabilidad. Objetivo aspiracional histórico 150.000 COP semanales / 600.000 mensuales, no obligación de resultados ni motivo para perseguir pérdidas. El usuario determina encuentros y franja. Abstención válida. Aplicación local independiente de asistentes de IA; investigación y auditoría en ChatGPT, experimentación en Codex.
+
+## REQ-01.2 — Alcance
+Big Five, Champions League, Europa League. Mercados de volumen y comportamiento colectivos e individuales: remates, tiros a puerta, córners, faltas, pases, paradas, tarjetas, fueras de juego, saques de meta y banda. Excluir 1X2 y marcador exacto como objetivos. Evaluar mecanismos de generación y supresión; no elevar un mercado por narrativa o favoritismo. Preferencia histórica por combinaciones de 2–3 selecciones, cuota >=1,85 y misma franja; no obligación de emitir selección. El catálogo definitivo y disponibilidad de cada mercado requieren homologación. MET-01.2 desarrolla 64 contratos, no equivale a 64 mercados comerciales.
+
+## REQ-01.3 — Condiciones comerciales
+Referencia Betano Colombia: tiempo reglamentario y añadido, sin prórroga ni penaltis de desempate, sujeto a verificación de reglas vigentes por mercado. Suplente de Oro: antecedente recuperado de sustitución que hereda selección y acumula conteos cuando la modalidad lo permite; verificar icono, condiciones, excepciones y liquidación. No asumir equivalencia con Super Suplente de StatsHub. Separar observaciones reales, ajustes del proveedor y liquidación comercial; conservar definición y versión. No autorizar almacenamiento real ni homologación sin confirmación correspondiente. No se verificaron reglas actuales en esta actividad.
+
+## REQ-01.4 — Muestras históricas
+Alternativa C: arquitectura jerárquica adaptativa multimuestreo. MH-01 general, MH-02 reciente, MH-03 competitiva, MH-04 localía, MH-05 funcional, MH-06 contextual, MH-07 enfrentamientos directos, MH-08 comercial ajustada. F1 integridad no relajable; F2 comparabilidad; F3 contexto. Últimas N apariciones elegibles: filtrar antes de seleccionar; ventana fija filtrada es distinta. L5/L10/L15/L20/L30/L50 y temporada configurables, sin N universal. Separar solicitado, disponible, elegible y válido; preservar ceros, ausencias y anomalías; documentar exclusiones. Ponderaciones temporales y funcionales candidatas, referencia uniforme, tamaño efectivo por pesos distinto de independencia. Solapamiento no implica evidencia adicional independiente. Fecha de corte y disponibilidad histórica separadas. MET-01.4-A corrobora estos elementos y desarrolla 67 procedimientos y 20 principios; B y protocolo íntegros pendientes.
+
+## REQ-01.5 — Modelización y aprendizaje
+Alternativa C Champion–Challenger. Candidatos: distribución empírica, Poisson, binomial negativa, Poisson compuesto, Poisson-Tweedie, binomial, beta-binomial, Poisson generalizada, cero inflado, hurdle y jerárquicos. No seleccionar distribución por nombre de variable ni promover automáticamente. Validación cronológica walk-forward con información disponible al corte; congelar pronósticos. Métricas candidatas MAE, RMSE, Log Score, RPS, Brier, calibración, cobertura, sharpness, estabilidad y coste. Dependencia y exposición requieren investigación específica. Cambios por evidencia suficiente, no por resultados aislados. No hay umbrales ni modelos productivos acreditados por este resumen.
+
+## REQ-01.6 — Calidad y suficiencia
+Alternativa C híbrida multidimensional con controles no compensables. D1 indispensable, D2 relevante con alternativa, D3 complementario, D4 informativo. Q1 apto, Q2 con limitaciones, Q3 pendiente, Q4 insuficiente, Q5 inválido, Q6 no evaluado (etiquetas recuperadas por resumen). Evaluar identidad, integridad, cobertura, comparabilidad, exposición, disponibilidad temporal y validez predictiva según corresponda. No convertir desconocidos en cero ni compensar fallos críticos mediante puntuaciones favorables. Sin umbrales numéricos definitivos; MET-01.12 desarrolla criterios. Abstenerse cuando no se pueda justificar una evaluación.
+
+## REQ-01.7 — Resultados y entregables
+Alternativa C: siete niveles: franja, encuentro, entidad, variable, comercial, técnico y postpartido. Distinguir descripción histórica, hipótesis y predicción validada. Mostrar procedencia, muestra, incertidumbre, limitaciones, versión y abstención. SQLite/JSON, CSV, HTML, Excel opcional y CLI como formatos recuperados; esquema definitivo pendiente. Registro postpartido separado, sin reescribir pronósticos congelados. No confundir frecuencia histórica con probabilidad futura.
+
+## REQ-01.8 — Integración
+Consolidación candidata históricamente aprobada según resumen. Cuatro fases: preparación; extracción, normalización y modelización; decisión y congelación; aprendizaje postpartido separado. Límite integral prepartido de 60 minutos, no solo extracción; presupuesto por módulo pendiente. Reutilizar datos y respetar cuotas y permisos. Sin coste adicional obligatorio, Python local, sin nube de ejecución ni API de IA. StatsHub única dependencia estadística externa contemplada, sujeta a permisos y límites confirmados. No realizar consultas reales ni persistir datos reales mientras autorización pendiente. La arquitectura candidata INV-05 no constituye producción acreditada.
+
+## Control de precedencia
+Las instrucciones v2 de noviembre son un antecedente, no una especificación REQ. Sus umbrales EV, vetos, reglas de supresión y disparadores de revisión no se importan como normas nuevas. Las decisiones posteriores de investigación y aprobación explícita prevalecen una vez cotejadas. No resolver discrepancias por inferencia. Mantener documentos maestros aprobados sin sobrescribir hasta SGC-01.8.

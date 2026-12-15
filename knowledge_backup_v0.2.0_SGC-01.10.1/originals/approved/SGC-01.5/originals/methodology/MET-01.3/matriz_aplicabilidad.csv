@@ -1,0 +1,65 @@
+﻿id,version,dominio,unidad,ED-01,ED-02,ED-03,ED-04,ED-05,ED-06,ED-07,ED-08,ED-09,ED-10,limites
+OFF-01,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+OFF-02,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+OFF-03,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+OFF-04,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+OFF-05,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+OFF-06,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+OFF-07,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+OFF-08,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+OFF-09,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+OFF-10,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+OFF-11,1.0,modelo,eventos esperados,condicional,condicional,condicional,condicional,condicional,condicional,no aplica,condicional,condicional,condicional,estimación separada
+OFF-12,1.0,modelo,eventos esperados,condicional,condicional,condicional,condicional,condicional,condicional,no aplica,condicional,condicional,condicional,estimación separada
+DIS-01,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+DIS-02,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+DIS-03,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+DIS-04,1.0,proporción,fracción,condicional,condicional,condicional,condicional,condicional,condicional,no aplica,condicional,condicional,condicional,sin sumar proporciones
+DIS-05,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+DIS-06,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+DIS-07,1.0,proporción,fracción,condicional,condicional,condicional,condicional,condicional,condicional,no aplica,condicional,condicional,condicional,sin sumar proporciones
+DIS-08,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+DIS-09,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+DIS-10,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+DEF-01,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+DEF-02,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+DEF-03,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+DEF-04,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+DEF-05,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+DEF-06,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+DEF-07,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+DEF-08,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+DEF-09,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+DEF-10,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+DCP-01,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+DCP-02,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+DCP-03,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+DCP-04,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+DCP-05,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+DCP-06,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+DCP-07,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+DCP-08,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+GK-01,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+GK-02,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+GK-03,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+GK-04,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+GK-05,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+GK-06,1.0,proporción,fracción,condicional,condicional,condicional,condicional,condicional,condicional,no aplica,condicional,condicional,condicional,sin sumar proporciones
+TER-01,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+TER-02,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+TER-03,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+TER-04,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+TER-05,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+TER-06,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+TER-07,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+TER-08,1.0,conteo,eventos,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,condicional,R90 solo individual con minutos positivos
+EXP-01,1.0,duración,minutos,condicional,condicional,condicional,condicional,condicional,condicional,no aplica,condicional,condicional,condicional,"minutos, sin índice de conteo"
+EXP-02,1.0,binaria,indicador,condicional,condicional,condicional,condicional,condicional,condicional,no aplica,condicional,condicional,condicional,sin índice de conteo
+EXP-03,1.0,binaria,indicador,condicional,condicional,condicional,condicional,condicional,condicional,no aplica,condicional,condicional,condicional,sin índice de conteo
+EXP-04,1.0,categoría,etiqueta,condicional,condicional,no aplica,condicional,no aplica,no aplica,no aplica,no aplica,no aplica,condicional,modas y masas nominales
+EXP-05,1.0,categoría,etiqueta,condicional,condicional,no aplica,condicional,no aplica,no aplica,no aplica,no aplica,no aplica,condicional,modas y masas nominales
+EXP-06,1.0,instante,minuto de reloj declarado,condicional,no aplica,no aplica,condicional,no aplica,no aplica,no aplica,no aplica,no aplica,condicional,"periodo y reloj, sin promediar minutos"
+EXP-07,1.0,instante,minuto de reloj declarado,condicional,no aplica,no aplica,condicional,no aplica,no aplica,no aplica,no aplica,no aplica,condicional,"periodo y reloj, sin promediar minutos"
+EXP-08,1.0,binaria,indicador,condicional,condicional,condicional,condicional,condicional,condicional,no aplica,condicional,condicional,condicional,sin índice de conteo
+EXP-09,1.0,binaria,indicador,condicional,condicional,condicional,condicional,condicional,condicional,no aplica,condicional,condicional,condicional,sin índice de conteo
+EXP-10,1.0,binaria,indicador,condicional,condicional,condicional,condicional,condicional,condicional,no aplica,condicional,condicional,condicional,sin índice de conteo

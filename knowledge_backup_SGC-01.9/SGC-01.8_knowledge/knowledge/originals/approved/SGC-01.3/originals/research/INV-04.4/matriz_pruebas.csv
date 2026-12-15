@@ -1,0 +1,21 @@
+﻿prueba,criterio,estado,escenarios,enviadas,completadas,pendientes,inciertas,evidencia
+PT-29,"30 secuenciales, una inicialización, un catálogo, cierre y 30 éxitos",APROBADA,29-1-44 29-1-45,60,60,0,0,evidencias\run-1797298216066114700\29-1-44\audit.json evidencias\run-1797298216066114700\29-1-45\audit.json
+PT-30,"Dos pares equivalentes de 30, una o 30 inicializaciones respectivamente",APROBADA,30-1-44 30-1-45 29-1-44 29-1-45,120,120,0,0,evidencias\run-1797298216066114700\30-1-44\audit.json evidencias\run-1797298216066114700\30-1-45\audit.json evidencias\run-1797298216066114700\29-1-44\audit.json evidencias\run-1797298216066114700\29-1-45\audit.json
+PT-31,"Pérdida de sesión explícita, nueva sesión, mismo trabajo y UUID distinto, completa",APROBADA,31-1-44,5,4,0,0,evidencias\run-1797298216066114700\31-1-44\audit.json
+PT-32,"Separar HTTP, catálogo, llamadas, reintento 503 y acierto local",APROBADA,32-1-44,2,2,0,0,evidencias\run-1797298216066114700\32-1-44\audit.json
+PT-33,El plazo registrado equivale al inicio UTC más presupuesto y no cambia,APROBADA,33-1-44,3,3,0,0,evidencias\run-1797298216066114700\33-1-44\audit.json
+PT-34,Otro PID reabre el mismo plazo sin sumar segundos ni repetir confirmados,APROBADA,34-1-44,4,4,0,0,evidencias\run-1797298216066114700\34-1-44\audit.json
+PT-35,Rechazar antes del envío al faltar margen para persistencia y cierre,APROBADA,35-1-44,0,0,1,0,evidencias\run-1797298216066114700\35-1-44\audit.json
+PT-36,"Llamada lenta interrumpida localmente, un cargo incierto sin reenvío",APROBADA,36-1-44,1,0,0,1,evidencias\run-1797298216066114700\36-1-44\audit.json
+PT-37,"Dos cargos disponibles, ambos para obligatorios pese a prioridad opcional alta",APROBADA,37-1-44,2,2,2,0,evidencias\run-1797298216066114700\37-1-44\audit.json
+PT-38,Respetar orden inverso de dependencias y bloquear dependencia sin resolver,APROBADA,38-1-44,3,3,1,0,evidencias\run-1797298216066114700\38-1-44\audit.json
+PT-39,Estimación por grupo decrece al consumir cuota y registra incertidumbre,APROBADA,39-1-44,24,24,0,0,evidencias\run-1797298216066114700\39-1-44\audit.json
+PT-40,"120 llamadas variables con extremos y tamaños distintos, p99 calculable",APROBADA,40-2-44,120,120,0,0,evidencias\run-1797298216066114700\40-2-44\audit.json
+PT-41,"Aplicar simultáneamente ventana, presupuesto y plazo con trabajos pendientes",APROBADA,41-2-44,2,2,3,0,evidencias\run-1797298216066114700\41-2-44\audit.json
+PT-42,"429 con fecha HTTP, esperar hasta la fecha y respetar cuota reducida",APROBADA,42-1-44,3,2,2,0,evidencias\run-1797298216066114700\42-1-44\audit.json
+PT-43,"Dos series de 60 en cada nivel, alcanzar picos 1,2,4 sin pérdida",APROBADA,43-1-44 43-2-44 43-4-44 43-1-45 43-2-45 43-4-45,360,360,0,0,evidencias\run-1797298216066114700\43-1-44\audit.json evidencias\run-1797298216066114700\43-2-44\audit.json evidencias\run-1797298216066114700\43-4-44\audit.json evidencias\run-1797298216066114700\43-1-45\audit.json evidencias\run-1797298216066114700\43-2-45\audit.json evidencias\run-1797298216066114700\43-4-45\audit.json
+PT-44,"Finalización desordenada en cuatro sesiones, cuerpos y claves correctos",APROBADA,44-4-44,8,8,0,0,evidencias\run-1797298216066114700\44-4-44\audit.json
+PT-45,"Aislar preparado corrupto, hash incorrecto y cuerpo incompleto sin reemitir",APROBADA,45-3-44,3,0,0,3,evidencias\run-1797298216066114700\45-3-44\audit.json
+PT-46,"ENOSPC simulado, rollback, recuperación local desde archivo sin nueva llamada",APROBADA,46-1-44,1,1,0,0,evidencias\run-1797298216066114700\46-1-44\audit.json
+PT-47,"Corte de proceso junto al límite, recuperar pendientes y no ampliar plazo",APROBADA,47-2-44,2,2,4,0,evidencias\run-1797298216066114700\47-2-44\audit.json
+PT-48,"300 trabajos en Python independiente, persistencia verificada y cuatro ventanas virtuales",APROBADA,48-4-44,300,300,0,0,evidencias\run-1797298216066114700\48-4-44\audit.json

@@ -1,0 +1,1153 @@
+﻿variable,elemento,dominio,regla,estado,justificacion,condiciones,variante,criterio
+OFF-01,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+OFF-01,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+OFF-01,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+OFF-01,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+OFF-01,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+OFF-01,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+OFF-01,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+OFF-01,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+OFF-01,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+OFF-01,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+OFF-01,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+OFF-01,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+OFF-01,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+OFF-01,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+OFF-01,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+OFF-01,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+OFF-01,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+OFF-01,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+OFF-02,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+OFF-02,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+OFF-02,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+OFF-02,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+OFF-02,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+OFF-02,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+OFF-02,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+OFF-02,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+OFF-02,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+OFF-02,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+OFF-02,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+OFF-02,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+OFF-02,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+OFF-02,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+OFF-02,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+OFF-02,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+OFF-02,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+OFF-02,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+OFF-03,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+OFF-03,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+OFF-03,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+OFF-03,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+OFF-03,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+OFF-03,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+OFF-03,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+OFF-03,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+OFF-03,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+OFF-03,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+OFF-03,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+OFF-03,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+OFF-03,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+OFF-03,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+OFF-03,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+OFF-03,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+OFF-03,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+OFF-03,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+OFF-04,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+OFF-04,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+OFF-04,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+OFF-04,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+OFF-04,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+OFF-04,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+OFF-04,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+OFF-04,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+OFF-04,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+OFF-04,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+OFF-04,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+OFF-04,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+OFF-04,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+OFF-04,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+OFF-04,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+OFF-04,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+OFF-04,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+OFF-04,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+OFF-05,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+OFF-05,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+OFF-05,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+OFF-05,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+OFF-05,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+OFF-05,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+OFF-05,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+OFF-05,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+OFF-05,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+OFF-05,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+OFF-05,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+OFF-05,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+OFF-05,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+OFF-05,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+OFF-05,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+OFF-05,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+OFF-05,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+OFF-05,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+OFF-06,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+OFF-06,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+OFF-06,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+OFF-06,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+OFF-06,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+OFF-06,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+OFF-06,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+OFF-06,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+OFF-06,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+OFF-06,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+OFF-06,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+OFF-06,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+OFF-06,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+OFF-06,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+OFF-06,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+OFF-06,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+OFF-06,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+OFF-06,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+OFF-07,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+OFF-07,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+OFF-07,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+OFF-07,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+OFF-07,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+OFF-07,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+OFF-07,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+OFF-07,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+OFF-07,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+OFF-07,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+OFF-07,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+OFF-07,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+OFF-07,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+OFF-07,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+OFF-07,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+OFF-07,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+OFF-07,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+OFF-07,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+OFF-08,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+OFF-08,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+OFF-08,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+OFF-08,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+OFF-08,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+OFF-08,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+OFF-08,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+OFF-08,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+OFF-08,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+OFF-08,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+OFF-08,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+OFF-08,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+OFF-08,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+OFF-08,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+OFF-08,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+OFF-08,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+OFF-08,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+OFF-08,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+OFF-09,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+OFF-09,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+OFF-09,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+OFF-09,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+OFF-09,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+OFF-09,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+OFF-09,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+OFF-09,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+OFF-09,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+OFF-09,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+OFF-09,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+OFF-09,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+OFF-09,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+OFF-09,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+OFF-09,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+OFF-09,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+OFF-09,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+OFF-09,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+OFF-10,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+OFF-10,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+OFF-10,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+OFF-10,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+OFF-10,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+OFF-10,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+OFF-10,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+OFF-10,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+OFF-10,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+OFF-10,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+OFF-10,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+OFF-10,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+OFF-10,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+OFF-10,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+OFF-10,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+OFF-10,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+OFF-10,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+OFF-10,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+OFF-11,ED-04.05,modelo,ED-04.05 / modelo,CONDITIONAL,Admite cuantiles en modelo,"p entre 0 y 1, método identificado y misma versión del modelo",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+OFF-11,ED-04.05,modelo,ED-04.05 / modelo,CONDITIONAL,Admite cuantiles en modelo,"p entre 0 y 1, método identificado y misma versión del modelo",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+OFF-11,ED-04.05,modelo,ED-04.05 / modelo,CONDITIONAL,Admite cuantiles en modelo,"p entre 0 y 1, método identificado y misma versión del modelo",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+OFF-11,ED-05.01,modelo,ED-05.01 / modelo,CONDITIONAL,Admite asimetría en modelo,"m2 positivo, ajuste n≥3 y misma versión del modelo",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+OFF-11,ED-05.01,modelo,ED-05.01 / modelo,CONDITIONAL,Admite asimetría en modelo,"m2 positivo, ajuste n≥3 y misma versión del modelo",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+OFF-11,ED-05.02,modelo,ED-05.02 / modelo,CONDITIONAL,Admite curtosis y exceso en modelo,"m2 positivo, ajuste n≥4 y misma versión del modelo",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+OFF-11,ED-05.02,modelo,ED-05.02 / modelo,CONDITIONAL,Admite curtosis y exceso en modelo,"m2 positivo, ajuste n≥4 y misma versión del modelo",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+OFF-11,ED-05.02,modelo,ED-05.02 / modelo,CONDITIONAL,Admite curtosis y exceso en modelo,"m2 positivo, ajuste n≥4 y misma versión del modelo",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+OFF-11,ED-07.04,modelo,ED-07.04 / modelo,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+OFF-11,ED-07.04,modelo,ED-07.04 / modelo,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+OFF-11,ED-07.04,modelo,ED-07.04 / modelo,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+OFF-11,ED-08.07,modelo,ED-08.07 / modelo,CONDITIONAL,Admite pendiente en modelo,tiempos finitos crecientes y misma versión del modelo,calendario irregular,Σ(t−t̄)x/SS(t)
+OFF-11,ED-08.07,modelo,ED-08.07 / modelo,CONDITIONAL,Admite pendiente en modelo,tiempos finitos crecientes y misma versión del modelo,aparición identificada,Σ(t−t̄)x/SS(t)
+OFF-11,ED-08.08,modelo,ED-08.08 / modelo,CONDITIONAL,Admite autocorrelación en modelo,eje uniforme y 0≤k<n y misma versión del modelo,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+OFF-11,ED-08.08,modelo,ED-08.08 / modelo,CONDITIONAL,Admite autocorrelación en modelo,eje uniforme y 0≤k<n y misma versión del modelo,lag cero,Σz_i z_(i+k)/SS(x)
+OFF-11,ED-09.04,modelo,ED-09.04 / modelo,CONDITIONAL,Admite sensibilidad en modelo,alfa y exclusión identificada y misma versión del modelo,recorte,"medias original, recortada, winsorizada y excluida"
+OFF-11,ED-09.04,modelo,ED-09.04 / modelo,CONDITIONAL,Admite sensibilidad en modelo,alfa y exclusión identificada y misma versión del modelo,winsor,"medias original, recortada, winsorizada y excluida"
+OFF-11,ED-09.04,modelo,ED-09.04 / modelo,CONDITIONAL,Admite sensibilidad en modelo,alfa y exclusión identificada y misma versión del modelo,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+OFF-12,ED-04.05,modelo,ED-04.05 / modelo,CONDITIONAL,Admite cuantiles en modelo,"p entre 0 y 1, método identificado y misma versión del modelo",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+OFF-12,ED-04.05,modelo,ED-04.05 / modelo,CONDITIONAL,Admite cuantiles en modelo,"p entre 0 y 1, método identificado y misma versión del modelo",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+OFF-12,ED-04.05,modelo,ED-04.05 / modelo,CONDITIONAL,Admite cuantiles en modelo,"p entre 0 y 1, método identificado y misma versión del modelo",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+OFF-12,ED-05.01,modelo,ED-05.01 / modelo,CONDITIONAL,Admite asimetría en modelo,"m2 positivo, ajuste n≥3 y misma versión del modelo",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+OFF-12,ED-05.01,modelo,ED-05.01 / modelo,CONDITIONAL,Admite asimetría en modelo,"m2 positivo, ajuste n≥3 y misma versión del modelo",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+OFF-12,ED-05.02,modelo,ED-05.02 / modelo,CONDITIONAL,Admite curtosis y exceso en modelo,"m2 positivo, ajuste n≥4 y misma versión del modelo",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+OFF-12,ED-05.02,modelo,ED-05.02 / modelo,CONDITIONAL,Admite curtosis y exceso en modelo,"m2 positivo, ajuste n≥4 y misma versión del modelo",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+OFF-12,ED-05.02,modelo,ED-05.02 / modelo,CONDITIONAL,Admite curtosis y exceso en modelo,"m2 positivo, ajuste n≥4 y misma versión del modelo",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+OFF-12,ED-07.04,modelo,ED-07.04 / modelo,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+OFF-12,ED-07.04,modelo,ED-07.04 / modelo,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+OFF-12,ED-07.04,modelo,ED-07.04 / modelo,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+OFF-12,ED-08.07,modelo,ED-08.07 / modelo,CONDITIONAL,Admite pendiente en modelo,tiempos finitos crecientes y misma versión del modelo,calendario irregular,Σ(t−t̄)x/SS(t)
+OFF-12,ED-08.07,modelo,ED-08.07 / modelo,CONDITIONAL,Admite pendiente en modelo,tiempos finitos crecientes y misma versión del modelo,aparición identificada,Σ(t−t̄)x/SS(t)
+OFF-12,ED-08.08,modelo,ED-08.08 / modelo,CONDITIONAL,Admite autocorrelación en modelo,eje uniforme y 0≤k<n y misma versión del modelo,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+OFF-12,ED-08.08,modelo,ED-08.08 / modelo,CONDITIONAL,Admite autocorrelación en modelo,eje uniforme y 0≤k<n y misma versión del modelo,lag cero,Σz_i z_(i+k)/SS(x)
+OFF-12,ED-09.04,modelo,ED-09.04 / modelo,CONDITIONAL,Admite sensibilidad en modelo,alfa y exclusión identificada y misma versión del modelo,recorte,"medias original, recortada, winsorizada y excluida"
+OFF-12,ED-09.04,modelo,ED-09.04 / modelo,CONDITIONAL,Admite sensibilidad en modelo,alfa y exclusión identificada y misma versión del modelo,winsor,"medias original, recortada, winsorizada y excluida"
+OFF-12,ED-09.04,modelo,ED-09.04 / modelo,CONDITIONAL,Admite sensibilidad en modelo,alfa y exclusión identificada y misma versión del modelo,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+DIS-01,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DIS-01,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DIS-01,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DIS-01,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DIS-01,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DIS-01,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DIS-01,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DIS-01,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DIS-01,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+DIS-01,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+DIS-01,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+DIS-01,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+DIS-01,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+DIS-01,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+DIS-01,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+DIS-01,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+DIS-01,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+DIS-01,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+DIS-02,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DIS-02,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DIS-02,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DIS-02,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DIS-02,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DIS-02,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DIS-02,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DIS-02,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DIS-02,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+DIS-02,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+DIS-02,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+DIS-02,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+DIS-02,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+DIS-02,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+DIS-02,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+DIS-02,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+DIS-02,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+DIS-02,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+DIS-03,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DIS-03,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DIS-03,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DIS-03,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DIS-03,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DIS-03,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DIS-03,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DIS-03,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DIS-03,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+DIS-03,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+DIS-03,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+DIS-03,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+DIS-03,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+DIS-03,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+DIS-03,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+DIS-03,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+DIS-03,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+DIS-03,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+DIS-04,ED-04.05,proporción,ED-04.05 / proporción,CONDITIONAL,Admite cuantiles en proporción,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DIS-04,ED-04.05,proporción,ED-04.05 / proporción,CONDITIONAL,Admite cuantiles en proporción,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DIS-04,ED-04.05,proporción,ED-04.05 / proporción,CONDITIONAL,Admite cuantiles en proporción,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DIS-04,ED-05.01,proporción,ED-05.01 / proporción,CONDITIONAL,Admite asimetría en proporción,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DIS-04,ED-05.01,proporción,ED-05.01 / proporción,CONDITIONAL,Admite asimetría en proporción,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DIS-04,ED-05.02,proporción,ED-05.02 / proporción,CONDITIONAL,Admite curtosis y exceso en proporción,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DIS-04,ED-05.02,proporción,ED-05.02 / proporción,CONDITIONAL,Admite curtosis y exceso en proporción,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DIS-04,ED-05.02,proporción,ED-05.02 / proporción,CONDITIONAL,Admite curtosis y exceso en proporción,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DIS-04,ED-07.04,proporción,ED-07.04 / proporción,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+DIS-04,ED-07.04,proporción,ED-07.04 / proporción,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+DIS-04,ED-07.04,proporción,ED-07.04 / proporción,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+DIS-04,ED-08.07,proporción,ED-08.07 / proporción,CONDITIONAL,Admite pendiente en proporción,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+DIS-04,ED-08.07,proporción,ED-08.07 / proporción,CONDITIONAL,Admite pendiente en proporción,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+DIS-04,ED-08.08,proporción,ED-08.08 / proporción,CONDITIONAL,Admite autocorrelación en proporción,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+DIS-04,ED-08.08,proporción,ED-08.08 / proporción,CONDITIONAL,Admite autocorrelación en proporción,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+DIS-04,ED-09.04,proporción,ED-09.04 / proporción,CONDITIONAL,Admite sensibilidad en proporción,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+DIS-04,ED-09.04,proporción,ED-09.04 / proporción,CONDITIONAL,Admite sensibilidad en proporción,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+DIS-04,ED-09.04,proporción,ED-09.04 / proporción,CONDITIONAL,Admite sensibilidad en proporción,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+DIS-05,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DIS-05,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DIS-05,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DIS-05,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DIS-05,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DIS-05,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DIS-05,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DIS-05,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DIS-05,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+DIS-05,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+DIS-05,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+DIS-05,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+DIS-05,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+DIS-05,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+DIS-05,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+DIS-05,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+DIS-05,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+DIS-05,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+DIS-06,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DIS-06,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DIS-06,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DIS-06,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DIS-06,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DIS-06,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DIS-06,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DIS-06,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DIS-06,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+DIS-06,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+DIS-06,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+DIS-06,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+DIS-06,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+DIS-06,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+DIS-06,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+DIS-06,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+DIS-06,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+DIS-06,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+DIS-07,ED-04.05,proporción,ED-04.05 / proporción,CONDITIONAL,Admite cuantiles en proporción,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DIS-07,ED-04.05,proporción,ED-04.05 / proporción,CONDITIONAL,Admite cuantiles en proporción,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DIS-07,ED-04.05,proporción,ED-04.05 / proporción,CONDITIONAL,Admite cuantiles en proporción,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DIS-07,ED-05.01,proporción,ED-05.01 / proporción,CONDITIONAL,Admite asimetría en proporción,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DIS-07,ED-05.01,proporción,ED-05.01 / proporción,CONDITIONAL,Admite asimetría en proporción,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DIS-07,ED-05.02,proporción,ED-05.02 / proporción,CONDITIONAL,Admite curtosis y exceso en proporción,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DIS-07,ED-05.02,proporción,ED-05.02 / proporción,CONDITIONAL,Admite curtosis y exceso en proporción,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DIS-07,ED-05.02,proporción,ED-05.02 / proporción,CONDITIONAL,Admite curtosis y exceso en proporción,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DIS-07,ED-07.04,proporción,ED-07.04 / proporción,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+DIS-07,ED-07.04,proporción,ED-07.04 / proporción,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+DIS-07,ED-07.04,proporción,ED-07.04 / proporción,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+DIS-07,ED-08.07,proporción,ED-08.07 / proporción,CONDITIONAL,Admite pendiente en proporción,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+DIS-07,ED-08.07,proporción,ED-08.07 / proporción,CONDITIONAL,Admite pendiente en proporción,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+DIS-07,ED-08.08,proporción,ED-08.08 / proporción,CONDITIONAL,Admite autocorrelación en proporción,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+DIS-07,ED-08.08,proporción,ED-08.08 / proporción,CONDITIONAL,Admite autocorrelación en proporción,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+DIS-07,ED-09.04,proporción,ED-09.04 / proporción,CONDITIONAL,Admite sensibilidad en proporción,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+DIS-07,ED-09.04,proporción,ED-09.04 / proporción,CONDITIONAL,Admite sensibilidad en proporción,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+DIS-07,ED-09.04,proporción,ED-09.04 / proporción,CONDITIONAL,Admite sensibilidad en proporción,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+DIS-08,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DIS-08,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DIS-08,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DIS-08,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DIS-08,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DIS-08,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DIS-08,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DIS-08,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DIS-08,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+DIS-08,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+DIS-08,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+DIS-08,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+DIS-08,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+DIS-08,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+DIS-08,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+DIS-08,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+DIS-08,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+DIS-08,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+DIS-09,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DIS-09,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DIS-09,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DIS-09,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DIS-09,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DIS-09,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DIS-09,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DIS-09,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DIS-09,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+DIS-09,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+DIS-09,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+DIS-09,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+DIS-09,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+DIS-09,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+DIS-09,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+DIS-09,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+DIS-09,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+DIS-09,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+DIS-10,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DIS-10,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DIS-10,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DIS-10,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DIS-10,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DIS-10,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DIS-10,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DIS-10,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DIS-10,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+DIS-10,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+DIS-10,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+DIS-10,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+DIS-10,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+DIS-10,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+DIS-10,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+DIS-10,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+DIS-10,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+DIS-10,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+DEF-01,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DEF-01,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DEF-01,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DEF-01,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DEF-01,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DEF-01,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DEF-01,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DEF-01,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DEF-01,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+DEF-01,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+DEF-01,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+DEF-01,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+DEF-01,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+DEF-01,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+DEF-01,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+DEF-01,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+DEF-01,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+DEF-01,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+DEF-02,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DEF-02,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DEF-02,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DEF-02,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DEF-02,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DEF-02,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DEF-02,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DEF-02,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DEF-02,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+DEF-02,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+DEF-02,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+DEF-02,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+DEF-02,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+DEF-02,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+DEF-02,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+DEF-02,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+DEF-02,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+DEF-02,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+DEF-03,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DEF-03,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DEF-03,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DEF-03,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DEF-03,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DEF-03,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DEF-03,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DEF-03,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DEF-03,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+DEF-03,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+DEF-03,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+DEF-03,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+DEF-03,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+DEF-03,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+DEF-03,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+DEF-03,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+DEF-03,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+DEF-03,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+DEF-04,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DEF-04,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DEF-04,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DEF-04,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DEF-04,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DEF-04,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DEF-04,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DEF-04,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DEF-04,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+DEF-04,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+DEF-04,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+DEF-04,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+DEF-04,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+DEF-04,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+DEF-04,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+DEF-04,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+DEF-04,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+DEF-04,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+DEF-05,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DEF-05,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DEF-05,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DEF-05,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DEF-05,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DEF-05,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DEF-05,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DEF-05,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DEF-05,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+DEF-05,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+DEF-05,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+DEF-05,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+DEF-05,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+DEF-05,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+DEF-05,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+DEF-05,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+DEF-05,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+DEF-05,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+DEF-06,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DEF-06,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DEF-06,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DEF-06,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DEF-06,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DEF-06,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DEF-06,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DEF-06,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DEF-06,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+DEF-06,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+DEF-06,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+DEF-06,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+DEF-06,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+DEF-06,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+DEF-06,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+DEF-06,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+DEF-06,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+DEF-06,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+DEF-07,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DEF-07,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DEF-07,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DEF-07,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DEF-07,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DEF-07,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DEF-07,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DEF-07,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DEF-07,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+DEF-07,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+DEF-07,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+DEF-07,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+DEF-07,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+DEF-07,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+DEF-07,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+DEF-07,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+DEF-07,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+DEF-07,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+DEF-08,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DEF-08,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DEF-08,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DEF-08,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DEF-08,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DEF-08,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DEF-08,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DEF-08,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DEF-08,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+DEF-08,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+DEF-08,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+DEF-08,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+DEF-08,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+DEF-08,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+DEF-08,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+DEF-08,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+DEF-08,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+DEF-08,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+DEF-09,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DEF-09,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DEF-09,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DEF-09,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DEF-09,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DEF-09,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DEF-09,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DEF-09,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DEF-09,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+DEF-09,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+DEF-09,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+DEF-09,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+DEF-09,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+DEF-09,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+DEF-09,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+DEF-09,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+DEF-09,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+DEF-09,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+DEF-10,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DEF-10,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DEF-10,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DEF-10,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DEF-10,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DEF-10,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DEF-10,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DEF-10,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DEF-10,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+DEF-10,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+DEF-10,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+DEF-10,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+DEF-10,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+DEF-10,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+DEF-10,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+DEF-10,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+DEF-10,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+DEF-10,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+DCP-01,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DCP-01,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DCP-01,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DCP-01,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DCP-01,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DCP-01,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DCP-01,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DCP-01,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DCP-01,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+DCP-01,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+DCP-01,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+DCP-01,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+DCP-01,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+DCP-01,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+DCP-01,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+DCP-01,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+DCP-01,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+DCP-01,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+DCP-02,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DCP-02,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DCP-02,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DCP-02,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DCP-02,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DCP-02,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DCP-02,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DCP-02,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DCP-02,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+DCP-02,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+DCP-02,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+DCP-02,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+DCP-02,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+DCP-02,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+DCP-02,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+DCP-02,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+DCP-02,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+DCP-02,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+DCP-03,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DCP-03,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DCP-03,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DCP-03,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DCP-03,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DCP-03,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DCP-03,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DCP-03,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DCP-03,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+DCP-03,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+DCP-03,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+DCP-03,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+DCP-03,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+DCP-03,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+DCP-03,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+DCP-03,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+DCP-03,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+DCP-03,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+DCP-04,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DCP-04,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DCP-04,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DCP-04,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DCP-04,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DCP-04,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DCP-04,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DCP-04,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DCP-04,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+DCP-04,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+DCP-04,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+DCP-04,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+DCP-04,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+DCP-04,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+DCP-04,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+DCP-04,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+DCP-04,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+DCP-04,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+DCP-05,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DCP-05,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DCP-05,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DCP-05,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DCP-05,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DCP-05,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DCP-05,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DCP-05,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DCP-05,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+DCP-05,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+DCP-05,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+DCP-05,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+DCP-05,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+DCP-05,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+DCP-05,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+DCP-05,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+DCP-05,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+DCP-05,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+DCP-06,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DCP-06,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DCP-06,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DCP-06,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DCP-06,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DCP-06,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DCP-06,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DCP-06,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DCP-06,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+DCP-06,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+DCP-06,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+DCP-06,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+DCP-06,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+DCP-06,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+DCP-06,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+DCP-06,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+DCP-06,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+DCP-06,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+DCP-07,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DCP-07,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DCP-07,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DCP-07,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DCP-07,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DCP-07,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DCP-07,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DCP-07,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DCP-07,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+DCP-07,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+DCP-07,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+DCP-07,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+DCP-07,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+DCP-07,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+DCP-07,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+DCP-07,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+DCP-07,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+DCP-07,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+DCP-08,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DCP-08,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DCP-08,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+DCP-08,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DCP-08,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+DCP-08,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DCP-08,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DCP-08,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+DCP-08,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+DCP-08,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+DCP-08,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+DCP-08,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+DCP-08,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+DCP-08,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+DCP-08,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+DCP-08,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+DCP-08,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+DCP-08,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+GK-01,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+GK-01,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+GK-01,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+GK-01,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+GK-01,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+GK-01,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+GK-01,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+GK-01,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+GK-01,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+GK-01,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+GK-01,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+GK-01,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+GK-01,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+GK-01,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+GK-01,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+GK-01,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+GK-01,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+GK-01,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+GK-02,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+GK-02,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+GK-02,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+GK-02,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+GK-02,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+GK-02,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+GK-02,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+GK-02,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+GK-02,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+GK-02,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+GK-02,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+GK-02,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+GK-02,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+GK-02,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+GK-02,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+GK-02,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+GK-02,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+GK-02,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+GK-03,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+GK-03,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+GK-03,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+GK-03,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+GK-03,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+GK-03,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+GK-03,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+GK-03,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+GK-03,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+GK-03,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+GK-03,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+GK-03,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+GK-03,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+GK-03,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+GK-03,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+GK-03,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+GK-03,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+GK-03,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+GK-04,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+GK-04,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+GK-04,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+GK-04,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+GK-04,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+GK-04,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+GK-04,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+GK-04,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+GK-04,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+GK-04,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+GK-04,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+GK-04,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+GK-04,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+GK-04,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+GK-04,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+GK-04,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+GK-04,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+GK-04,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+GK-05,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+GK-05,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+GK-05,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+GK-05,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+GK-05,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+GK-05,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+GK-05,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+GK-05,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+GK-05,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+GK-05,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+GK-05,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+GK-05,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+GK-05,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+GK-05,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+GK-05,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+GK-05,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+GK-05,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+GK-05,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+GK-06,ED-04.05,proporción,ED-04.05 / proporción,CONDITIONAL,Admite cuantiles en proporción,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+GK-06,ED-04.05,proporción,ED-04.05 / proporción,CONDITIONAL,Admite cuantiles en proporción,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+GK-06,ED-04.05,proporción,ED-04.05 / proporción,CONDITIONAL,Admite cuantiles en proporción,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+GK-06,ED-05.01,proporción,ED-05.01 / proporción,CONDITIONAL,Admite asimetría en proporción,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+GK-06,ED-05.01,proporción,ED-05.01 / proporción,CONDITIONAL,Admite asimetría en proporción,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+GK-06,ED-05.02,proporción,ED-05.02 / proporción,CONDITIONAL,Admite curtosis y exceso en proporción,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+GK-06,ED-05.02,proporción,ED-05.02 / proporción,CONDITIONAL,Admite curtosis y exceso en proporción,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+GK-06,ED-05.02,proporción,ED-05.02 / proporción,CONDITIONAL,Admite curtosis y exceso en proporción,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+GK-06,ED-07.04,proporción,ED-07.04 / proporción,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+GK-06,ED-07.04,proporción,ED-07.04 / proporción,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+GK-06,ED-07.04,proporción,ED-07.04 / proporción,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+GK-06,ED-08.07,proporción,ED-08.07 / proporción,CONDITIONAL,Admite pendiente en proporción,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+GK-06,ED-08.07,proporción,ED-08.07 / proporción,CONDITIONAL,Admite pendiente en proporción,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+GK-06,ED-08.08,proporción,ED-08.08 / proporción,CONDITIONAL,Admite autocorrelación en proporción,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+GK-06,ED-08.08,proporción,ED-08.08 / proporción,CONDITIONAL,Admite autocorrelación en proporción,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+GK-06,ED-09.04,proporción,ED-09.04 / proporción,CONDITIONAL,Admite sensibilidad en proporción,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+GK-06,ED-09.04,proporción,ED-09.04 / proporción,CONDITIONAL,Admite sensibilidad en proporción,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+GK-06,ED-09.04,proporción,ED-09.04 / proporción,CONDITIONAL,Admite sensibilidad en proporción,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+TER-01,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+TER-01,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+TER-01,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+TER-01,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+TER-01,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+TER-01,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+TER-01,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+TER-01,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+TER-01,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+TER-01,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+TER-01,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+TER-01,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+TER-01,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+TER-01,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+TER-01,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+TER-01,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+TER-01,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+TER-01,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+TER-02,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+TER-02,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+TER-02,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+TER-02,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+TER-02,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+TER-02,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+TER-02,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+TER-02,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+TER-02,ED-07.04,conteo,ED-07.04 / conteo,NOT_APPLICABLE,Contrato sin exposición individual,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+TER-02,ED-07.04,conteo,ED-07.04 / conteo,NOT_APPLICABLE,Contrato sin exposición individual,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+TER-02,ED-07.04,conteo,ED-07.04 / conteo,NOT_APPLICABLE,Contrato sin exposición individual,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+TER-02,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+TER-02,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+TER-02,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+TER-02,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+TER-02,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+TER-02,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+TER-02,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+TER-03,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+TER-03,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+TER-03,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+TER-03,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+TER-03,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+TER-03,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+TER-03,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+TER-03,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+TER-03,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+TER-03,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+TER-03,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+TER-03,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+TER-03,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+TER-03,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+TER-03,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+TER-03,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+TER-03,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+TER-03,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+TER-04,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+TER-04,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+TER-04,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+TER-04,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+TER-04,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+TER-04,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+TER-04,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+TER-04,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+TER-04,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+TER-04,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+TER-04,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+TER-04,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+TER-04,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+TER-04,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+TER-04,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+TER-04,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+TER-04,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+TER-04,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+TER-05,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+TER-05,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+TER-05,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+TER-05,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+TER-05,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+TER-05,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+TER-05,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+TER-05,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+TER-05,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+TER-05,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+TER-05,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+TER-05,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+TER-05,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+TER-05,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+TER-05,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+TER-05,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+TER-05,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+TER-05,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+TER-06,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+TER-06,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+TER-06,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+TER-06,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+TER-06,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+TER-06,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+TER-06,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+TER-06,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+TER-06,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+TER-06,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+TER-06,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+TER-06,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+TER-06,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+TER-06,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+TER-06,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+TER-06,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+TER-06,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+TER-06,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+TER-07,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+TER-07,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+TER-07,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+TER-07,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+TER-07,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+TER-07,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+TER-07,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+TER-07,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+TER-07,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+TER-07,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+TER-07,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+TER-07,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+TER-07,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+TER-07,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+TER-07,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+TER-07,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+TER-07,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+TER-07,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+TER-08,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+TER-08,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+TER-08,ED-04.05,conteo,ED-04.05 / conteo,CONDITIONAL,Admite cuantiles en conteo,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+TER-08,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+TER-08,ED-05.01,conteo,ED-05.01 / conteo,CONDITIONAL,Admite asimetría en conteo,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+TER-08,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+TER-08,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+TER-08,ED-05.02,conteo,ED-05.02 / conteo,CONDITIONAL,Admite curtosis y exceso en conteo,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+TER-08,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+TER-08,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+TER-08,ED-07.04,conteo,ED-07.04 / conteo,CONDITIONAL,Producción homogénea o participación individual en minutos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+TER-08,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+TER-08,ED-08.07,conteo,ED-08.07 / conteo,CONDITIONAL,Admite pendiente en conteo,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+TER-08,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+TER-08,ED-08.08,conteo,ED-08.08 / conteo,CONDITIONAL,Admite autocorrelación en conteo,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+TER-08,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+TER-08,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+TER-08,ED-09.04,conteo,ED-09.04 / conteo,CONDITIONAL,Admite sensibilidad en conteo,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+EXP-01,ED-04.05,duración,ED-04.05 / duración,CONDITIONAL,Admite cuantiles en duración,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+EXP-01,ED-04.05,duración,ED-04.05 / duración,CONDITIONAL,Admite cuantiles en duración,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+EXP-01,ED-04.05,duración,ED-04.05 / duración,CONDITIONAL,Admite cuantiles en duración,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+EXP-01,ED-05.01,duración,ED-05.01 / duración,CONDITIONAL,Admite asimetría en duración,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+EXP-01,ED-05.01,duración,ED-05.01 / duración,CONDITIONAL,Admite asimetría en duración,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+EXP-01,ED-05.02,duración,ED-05.02 / duración,CONDITIONAL,Admite curtosis y exceso en duración,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+EXP-01,ED-05.02,duración,ED-05.02 / duración,CONDITIONAL,Admite curtosis y exceso en duración,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+EXP-01,ED-05.02,duración,ED-05.02 / duración,CONDITIONAL,Admite curtosis y exceso en duración,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+EXP-01,ED-07.04,duración,ED-07.04 / duración,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+EXP-01,ED-07.04,duración,ED-07.04 / duración,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+EXP-01,ED-07.04,duración,ED-07.04 / duración,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+EXP-01,ED-08.07,duración,ED-08.07 / duración,CONDITIONAL,Admite pendiente en duración,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+EXP-01,ED-08.07,duración,ED-08.07 / duración,CONDITIONAL,Admite pendiente en duración,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+EXP-01,ED-08.08,duración,ED-08.08 / duración,CONDITIONAL,Admite autocorrelación en duración,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+EXP-01,ED-08.08,duración,ED-08.08 / duración,CONDITIONAL,Admite autocorrelación en duración,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+EXP-01,ED-09.04,duración,ED-09.04 / duración,CONDITIONAL,Admite sensibilidad en duración,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+EXP-01,ED-09.04,duración,ED-09.04 / duración,CONDITIONAL,Admite sensibilidad en duración,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+EXP-01,ED-09.04,duración,ED-09.04 / duración,CONDITIONAL,Admite sensibilidad en duración,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+EXP-02,ED-04.05,binaria,ED-04.05 / binaria,CONDITIONAL,Admite cuantiles en binaria,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+EXP-02,ED-04.05,binaria,ED-04.05 / binaria,CONDITIONAL,Admite cuantiles en binaria,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+EXP-02,ED-04.05,binaria,ED-04.05 / binaria,CONDITIONAL,Admite cuantiles en binaria,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+EXP-02,ED-05.01,binaria,ED-05.01 / binaria,CONDITIONAL,Admite asimetría en binaria,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+EXP-02,ED-05.01,binaria,ED-05.01 / binaria,CONDITIONAL,Admite asimetría en binaria,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+EXP-02,ED-05.02,binaria,ED-05.02 / binaria,CONDITIONAL,Admite curtosis y exceso en binaria,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+EXP-02,ED-05.02,binaria,ED-05.02 / binaria,CONDITIONAL,Admite curtosis y exceso en binaria,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+EXP-02,ED-05.02,binaria,ED-05.02 / binaria,CONDITIONAL,Admite curtosis y exceso en binaria,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+EXP-02,ED-07.04,binaria,ED-07.04 / binaria,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+EXP-02,ED-07.04,binaria,ED-07.04 / binaria,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+EXP-02,ED-07.04,binaria,ED-07.04 / binaria,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+EXP-02,ED-08.07,binaria,ED-08.07 / binaria,CONDITIONAL,Admite pendiente en binaria,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+EXP-02,ED-08.07,binaria,ED-08.07 / binaria,CONDITIONAL,Admite pendiente en binaria,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+EXP-02,ED-08.08,binaria,ED-08.08 / binaria,CONDITIONAL,Admite autocorrelación en binaria,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+EXP-02,ED-08.08,binaria,ED-08.08 / binaria,CONDITIONAL,Admite autocorrelación en binaria,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+EXP-02,ED-09.04,binaria,ED-09.04 / binaria,CONDITIONAL,Admite sensibilidad en binaria,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+EXP-02,ED-09.04,binaria,ED-09.04 / binaria,CONDITIONAL,Admite sensibilidad en binaria,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+EXP-02,ED-09.04,binaria,ED-09.04 / binaria,CONDITIONAL,Admite sensibilidad en binaria,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+EXP-03,ED-04.05,binaria,ED-04.05 / binaria,CONDITIONAL,Admite cuantiles en binaria,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+EXP-03,ED-04.05,binaria,ED-04.05 / binaria,CONDITIONAL,Admite cuantiles en binaria,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+EXP-03,ED-04.05,binaria,ED-04.05 / binaria,CONDITIONAL,Admite cuantiles en binaria,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+EXP-03,ED-05.01,binaria,ED-05.01 / binaria,CONDITIONAL,Admite asimetría en binaria,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+EXP-03,ED-05.01,binaria,ED-05.01 / binaria,CONDITIONAL,Admite asimetría en binaria,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+EXP-03,ED-05.02,binaria,ED-05.02 / binaria,CONDITIONAL,Admite curtosis y exceso en binaria,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+EXP-03,ED-05.02,binaria,ED-05.02 / binaria,CONDITIONAL,Admite curtosis y exceso en binaria,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+EXP-03,ED-05.02,binaria,ED-05.02 / binaria,CONDITIONAL,Admite curtosis y exceso en binaria,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+EXP-03,ED-07.04,binaria,ED-07.04 / binaria,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+EXP-03,ED-07.04,binaria,ED-07.04 / binaria,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+EXP-03,ED-07.04,binaria,ED-07.04 / binaria,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+EXP-03,ED-08.07,binaria,ED-08.07 / binaria,CONDITIONAL,Admite pendiente en binaria,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+EXP-03,ED-08.07,binaria,ED-08.07 / binaria,CONDITIONAL,Admite pendiente en binaria,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+EXP-03,ED-08.08,binaria,ED-08.08 / binaria,CONDITIONAL,Admite autocorrelación en binaria,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+EXP-03,ED-08.08,binaria,ED-08.08 / binaria,CONDITIONAL,Admite autocorrelación en binaria,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+EXP-03,ED-09.04,binaria,ED-09.04 / binaria,CONDITIONAL,Admite sensibilidad en binaria,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+EXP-03,ED-09.04,binaria,ED-09.04 / binaria,CONDITIONAL,Admite sensibilidad en binaria,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+EXP-03,ED-09.04,binaria,ED-09.04 / binaria,CONDITIONAL,Admite sensibilidad en binaria,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+EXP-04,ED-04.05,categoría,ED-04.05 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+EXP-04,ED-04.05,categoría,ED-04.05 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+EXP-04,ED-04.05,categoría,ED-04.05 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+EXP-04,ED-05.01,categoría,ED-05.01 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+EXP-04,ED-05.01,categoría,ED-05.01 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+EXP-04,ED-05.02,categoría,ED-05.02 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+EXP-04,ED-05.02,categoría,ED-05.02 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+EXP-04,ED-05.02,categoría,ED-05.02 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+EXP-04,ED-07.04,categoría,ED-07.04 / categoría,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+EXP-04,ED-07.04,categoría,ED-07.04 / categoría,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+EXP-04,ED-07.04,categoría,ED-07.04 / categoría,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+EXP-04,ED-08.07,categoría,ED-08.07 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+EXP-04,ED-08.07,categoría,ED-08.07 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+EXP-04,ED-08.08,categoría,ED-08.08 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+EXP-04,ED-08.08,categoría,ED-08.08 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+EXP-04,ED-09.04,categoría,ED-09.04 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+EXP-04,ED-09.04,categoría,ED-09.04 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+EXP-04,ED-09.04,categoría,ED-09.04 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+EXP-05,ED-04.05,categoría,ED-04.05 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+EXP-05,ED-04.05,categoría,ED-04.05 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+EXP-05,ED-04.05,categoría,ED-04.05 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+EXP-05,ED-05.01,categoría,ED-05.01 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+EXP-05,ED-05.01,categoría,ED-05.01 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+EXP-05,ED-05.02,categoría,ED-05.02 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+EXP-05,ED-05.02,categoría,ED-05.02 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+EXP-05,ED-05.02,categoría,ED-05.02 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+EXP-05,ED-07.04,categoría,ED-07.04 / categoría,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+EXP-05,ED-07.04,categoría,ED-07.04 / categoría,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+EXP-05,ED-07.04,categoría,ED-07.04 / categoría,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+EXP-05,ED-08.07,categoría,ED-08.07 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+EXP-05,ED-08.07,categoría,ED-08.07 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+EXP-05,ED-08.08,categoría,ED-08.08 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+EXP-05,ED-08.08,categoría,ED-08.08 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+EXP-05,ED-09.04,categoría,ED-09.04 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+EXP-05,ED-09.04,categoría,ED-09.04 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+EXP-05,ED-09.04,categoría,ED-09.04 / categoría,NOT_APPLICABLE,Etiqueta nominal sin orden ni distancia aritmética,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+EXP-06,ED-04.05,instante,ED-04.05 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+EXP-06,ED-04.05,instante,ED-04.05 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+EXP-06,ED-04.05,instante,ED-04.05 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+EXP-06,ED-05.01,instante,ED-05.01 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+EXP-06,ED-05.01,instante,ED-05.01 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+EXP-06,ED-05.02,instante,ED-05.02 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+EXP-06,ED-05.02,instante,ED-05.02 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+EXP-06,ED-05.02,instante,ED-05.02 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+EXP-06,ED-07.04,instante,ED-07.04 / instante,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+EXP-06,ED-07.04,instante,ED-07.04 / instante,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+EXP-06,ED-07.04,instante,ED-07.04 / instante,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+EXP-06,ED-08.07,instante,ED-08.07 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+EXP-06,ED-08.07,instante,ED-08.07 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+EXP-06,ED-08.08,instante,ED-08.08 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+EXP-06,ED-08.08,instante,ED-08.08 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+EXP-06,ED-09.04,instante,ED-09.04 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+EXP-06,ED-09.04,instante,ED-09.04 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+EXP-06,ED-09.04,instante,ED-09.04 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+EXP-07,ED-04.05,instante,ED-04.05 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+EXP-07,ED-04.05,instante,ED-04.05 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+EXP-07,ED-04.05,instante,ED-04.05 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+EXP-07,ED-05.01,instante,ED-05.01 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+EXP-07,ED-05.01,instante,ED-05.01 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+EXP-07,ED-05.02,instante,ED-05.02 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+EXP-07,ED-05.02,instante,ED-05.02 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+EXP-07,ED-05.02,instante,ED-05.02 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+EXP-07,ED-07.04,instante,ED-07.04 / instante,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+EXP-07,ED-07.04,instante,ED-07.04 / instante,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+EXP-07,ED-07.04,instante,ED-07.04 / instante,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+EXP-07,ED-08.07,instante,ED-08.07 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+EXP-07,ED-08.07,instante,ED-08.07 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+EXP-07,ED-08.08,instante,ED-08.08 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+EXP-07,ED-08.08,instante,ED-08.08 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+EXP-07,ED-09.04,instante,ED-09.04 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+EXP-07,ED-09.04,instante,ED-09.04 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+EXP-07,ED-09.04,instante,ED-09.04 / instante,UNVERIFIED,Requiere normalizar periodo y reloj antes de comparar instantes,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+EXP-08,ED-04.05,binaria,ED-04.05 / binaria,CONDITIONAL,Admite cuantiles en binaria,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+EXP-08,ED-04.05,binaria,ED-04.05 / binaria,CONDITIONAL,Admite cuantiles en binaria,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+EXP-08,ED-04.05,binaria,ED-04.05 / binaria,CONDITIONAL,Admite cuantiles en binaria,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+EXP-08,ED-05.01,binaria,ED-05.01 / binaria,CONDITIONAL,Admite asimetría en binaria,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+EXP-08,ED-05.01,binaria,ED-05.01 / binaria,CONDITIONAL,Admite asimetría en binaria,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+EXP-08,ED-05.02,binaria,ED-05.02 / binaria,CONDITIONAL,Admite curtosis y exceso en binaria,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+EXP-08,ED-05.02,binaria,ED-05.02 / binaria,CONDITIONAL,Admite curtosis y exceso en binaria,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+EXP-08,ED-05.02,binaria,ED-05.02 / binaria,CONDITIONAL,Admite curtosis y exceso en binaria,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+EXP-08,ED-07.04,binaria,ED-07.04 / binaria,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+EXP-08,ED-07.04,binaria,ED-07.04 / binaria,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+EXP-08,ED-07.04,binaria,ED-07.04 / binaria,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+EXP-08,ED-08.07,binaria,ED-08.07 / binaria,CONDITIONAL,Admite pendiente en binaria,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+EXP-08,ED-08.07,binaria,ED-08.07 / binaria,CONDITIONAL,Admite pendiente en binaria,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+EXP-08,ED-08.08,binaria,ED-08.08 / binaria,CONDITIONAL,Admite autocorrelación en binaria,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+EXP-08,ED-08.08,binaria,ED-08.08 / binaria,CONDITIONAL,Admite autocorrelación en binaria,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+EXP-08,ED-09.04,binaria,ED-09.04 / binaria,CONDITIONAL,Admite sensibilidad en binaria,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+EXP-08,ED-09.04,binaria,ED-09.04 / binaria,CONDITIONAL,Admite sensibilidad en binaria,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+EXP-08,ED-09.04,binaria,ED-09.04 / binaria,CONDITIONAL,Admite sensibilidad en binaria,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+EXP-09,ED-04.05,binaria,ED-04.05 / binaria,CONDITIONAL,Admite cuantiles en binaria,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+EXP-09,ED-04.05,binaria,ED-04.05 / binaria,CONDITIONAL,Admite cuantiles en binaria,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+EXP-09,ED-04.05,binaria,ED-04.05 / binaria,CONDITIONAL,Admite cuantiles en binaria,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+EXP-09,ED-05.01,binaria,ED-05.01 / binaria,CONDITIONAL,Admite asimetría en binaria,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+EXP-09,ED-05.01,binaria,ED-05.01 / binaria,CONDITIONAL,Admite asimetría en binaria,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+EXP-09,ED-05.02,binaria,ED-05.02 / binaria,CONDITIONAL,Admite curtosis y exceso en binaria,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+EXP-09,ED-05.02,binaria,ED-05.02 / binaria,CONDITIONAL,Admite curtosis y exceso en binaria,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+EXP-09,ED-05.02,binaria,ED-05.02 / binaria,CONDITIONAL,Admite curtosis y exceso en binaria,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+EXP-09,ED-07.04,binaria,ED-07.04 / binaria,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+EXP-09,ED-07.04,binaria,ED-07.04 / binaria,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+EXP-09,ED-07.04,binaria,ED-07.04 / binaria,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+EXP-09,ED-08.07,binaria,ED-08.07 / binaria,CONDITIONAL,Admite pendiente en binaria,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+EXP-09,ED-08.07,binaria,ED-08.07 / binaria,CONDITIONAL,Admite pendiente en binaria,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+EXP-09,ED-08.08,binaria,ED-08.08 / binaria,CONDITIONAL,Admite autocorrelación en binaria,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+EXP-09,ED-08.08,binaria,ED-08.08 / binaria,CONDITIONAL,Admite autocorrelación en binaria,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+EXP-09,ED-09.04,binaria,ED-09.04 / binaria,CONDITIONAL,Admite sensibilidad en binaria,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+EXP-09,ED-09.04,binaria,ED-09.04 / binaria,CONDITIONAL,Admite sensibilidad en binaria,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+EXP-09,ED-09.04,binaria,ED-09.04 / binaria,CONDITIONAL,Admite sensibilidad en binaria,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
+EXP-10,ED-04.05,binaria,ED-04.05 / binaria,CONDITIONAL,Admite cuantiles en binaria,"p entre 0 y 1, método identificado",Q-EMP,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+EXP-10,ED-04.05,binaria,ED-04.05 / binaria,CONDITIONAL,Admite cuantiles en binaria,"p entre 0 y 1, método identificado",Q-LIN7,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+EXP-10,ED-04.05,binaria,ED-04.05 / binaria,CONDITIONAL,Admite cuantiles en binaria,"p entre 0 y 1, método identificado",Q-HF8,"tipo 1 ceil(np), tipo 7 h=1+(n−1)p, tipo 8 h=(n+1/3)p+1/3"
+EXP-10,ED-05.01,binaria,ED-05.01 / binaria,CONDITIONAL,Admite asimetría en binaria,"m2 positivo, ajuste n≥3",g1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+EXP-10,ED-05.01,binaria,ED-05.01 / binaria,CONDITIONAL,Admite asimetría en binaria,"m2 positivo, ajuste n≥3",G1,"g1=m3/m2^1.5, G1=g1√(n(n−1))/(n−2)"
+EXP-10,ED-05.02,binaria,ED-05.02 / binaria,CONDITIONAL,Admite curtosis y exceso en binaria,"m2 positivo, ajuste n≥4",curtosis,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+EXP-10,ED-05.02,binaria,ED-05.02 / binaria,CONDITIONAL,Admite curtosis y exceso en binaria,"m2 positivo, ajuste n≥4",g2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+EXP-10,ED-05.02,binaria,ED-05.02 / binaria,CONDITIONAL,Admite curtosis y exceso en binaria,"m2 positivo, ajuste n≥4",G2,"m4/m2², g2=anterior−3, G2=(n−1)((n+1)g2+6)/((n−2)(n−3))"
+EXP-10,ED-07.04,binaria,ED-07.04 / binaria,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,rango,"rango, SS/n, SS/(n−1)"
+EXP-10,ED-07.04,binaria,ED-07.04 / binaria,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,varianza descriptiva,"rango, SS/n, SS/(n−1)"
+EXP-10,ED-07.04,binaria,ED-07.04 / binaria,NOT_APPLICABLE,La producción de este bloque exige eventos aditivos,minutos n≥2 para s²,varianza muestral,"rango, SS/n, SS/(n−1)"
+EXP-10,ED-08.07,binaria,ED-08.07 / binaria,CONDITIONAL,Admite pendiente en binaria,tiempos finitos crecientes,calendario irregular,Σ(t−t̄)x/SS(t)
+EXP-10,ED-08.07,binaria,ED-08.07 / binaria,CONDITIONAL,Admite pendiente en binaria,tiempos finitos crecientes,aparición identificada,Σ(t−t̄)x/SS(t)
+EXP-10,ED-08.08,binaria,ED-08.08 / binaria,CONDITIONAL,Admite autocorrelación en binaria,eje uniforme y 0≤k<n,paso registrado uniforme,Σz_i z_(i+k)/SS(x)
+EXP-10,ED-08.08,binaria,ED-08.08 / binaria,CONDITIONAL,Admite autocorrelación en binaria,eje uniforme y 0≤k<n,lag cero,Σz_i z_(i+k)/SS(x)
+EXP-10,ED-09.04,binaria,ED-09.04 / binaria,CONDITIONAL,Admite sensibilidad en binaria,alfa y exclusión identificada,recorte,"medias original, recortada, winsorizada y excluida"
+EXP-10,ED-09.04,binaria,ED-09.04 / binaria,CONDITIONAL,Admite sensibilidad en binaria,alfa y exclusión identificada,winsor,"medias original, recortada, winsorizada y excluida"
+EXP-10,ED-09.04,binaria,ED-09.04 / binaria,CONDITIONAL,Admite sensibilidad en binaria,alfa y exclusión identificada,exclusión identificada,"medias original, recortada, winsorizada y excluida"
