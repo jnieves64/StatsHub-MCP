@@ -1,0 +1,13 @@
+{
+  "areas": [
+    "fixed_sum MD-01 feasibility",
+    "contextual scope of relation/sample/policy",
+    "external law estimand when required"
+  ],
+  "mutations": [
+    "ignore fixed sum",
+    "disable relation context barrier",
+    "ignore external estimand"
+  ],
+  "regression": "65 original/recent cases; 14 integrations; four historical detectors affected by policy and joint validation; no 722 or benchmark"
+}

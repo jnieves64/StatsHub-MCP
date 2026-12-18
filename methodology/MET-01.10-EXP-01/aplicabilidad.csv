@@ -1,0 +1,65 @@
+variable,contract,nature,unit,TEAM_MATCH,PLAYER_MATCH,reason
+OFF-01,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+OFF-02,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+OFF-03,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+OFF-04,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+OFF-05,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+OFF-06,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+OFF-07,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+OFF-08,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+OFF-09,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+OFF-10,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+OFF-11,1.0,modelo,eventos esperados,NOT_APPLICABLE,NOT_APPLICABLE,Outside count scope
+OFF-12,1.0,modelo,eventos esperados,NOT_APPLICABLE,NOT_APPLICABLE,Outside count scope
+DIS-01,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+DIS-02,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+DIS-03,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+DIS-04,1.0,proporción,fracción,NOT_APPLICABLE,NOT_APPLICABLE,Outside count scope
+DIS-05,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+DIS-06,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+DIS-07,1.0,proporción,fracción,NOT_APPLICABLE,NOT_APPLICABLE,Outside count scope
+DIS-08,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+DIS-09,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+DIS-10,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+DEF-01,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+DEF-02,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+DEF-03,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+DEF-04,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+DEF-05,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+DEF-06,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+DEF-07,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+DEF-08,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+DEF-09,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+DEF-10,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+DCP-01,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+DCP-02,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+DCP-03,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+DCP-04,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+DCP-05,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+DCP-06,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+DCP-07,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+DCP-08,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+GK-01,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+GK-02,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+GK-03,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+GK-04,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+GK-05,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+GK-06,1.0,proporción,fracción,NOT_APPLICABLE,NOT_APPLICABLE,Outside count scope
+TER-01,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+TER-02,1.0,conteo,eventos,CONDITIONAL,NOT_APPLICABLE,"Accredited bivariate relation, identity, estimand, support and source"
+TER-03,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+TER-04,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+TER-05,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+TER-06,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+TER-07,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+TER-08,1.0,conteo,eventos,CONDITIONAL,CONDITIONAL,"Accredited bivariate relation, identity, estimand, support and source"
+EXP-01,1.0,duración,minutos,NOT_APPLICABLE,NOT_APPLICABLE,Outside count scope
+EXP-02,1.0,binaria,indicador,NOT_APPLICABLE,NOT_APPLICABLE,Outside count scope
+EXP-03,1.0,binaria,indicador,NOT_APPLICABLE,NOT_APPLICABLE,Outside count scope
+EXP-04,1.0,categoría,etiqueta,NOT_APPLICABLE,NOT_APPLICABLE,Outside count scope
+EXP-05,1.0,categoría,etiqueta,NOT_APPLICABLE,NOT_APPLICABLE,Outside count scope
+EXP-06,1.0,instante,minuto de reloj declarado,NOT_APPLICABLE,NOT_APPLICABLE,Outside count scope
+EXP-07,1.0,instante,minuto de reloj declarado,NOT_APPLICABLE,NOT_APPLICABLE,Outside count scope
+EXP-08,1.0,binaria,indicador,NOT_APPLICABLE,NOT_APPLICABLE,Outside count scope
+EXP-09,1.0,binaria,indicador,NOT_APPLICABLE,NOT_APPLICABLE,Outside count scope
+EXP-10,1.0,binaria,indicador,NOT_APPLICABLE,NOT_APPLICABLE,Outside count scope

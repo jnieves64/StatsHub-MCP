@@ -1,0 +1,21 @@
+{
+  "cases": 76,
+  "contracts": 64,
+  "controls": 15,
+  "groups": {
+    "FT-01": 4,
+    "FT-02": 5,
+    "FT-03": 6,
+    "FT-04": 11,
+    "FT-05": 4,
+    "FT-06": 8,
+    "FT-07": 12,
+    "FT-08": 12,
+    "FT-09": 5,
+    "FT-10": 5,
+    "FT-11": 4
+  },
+  "hash": "a298735a77b3c9499018471e378c8d4dd2c3669fa4dc3d9da9311c7b28394f86",
+  "mutations": 4,
+  "protected": 2381
+}

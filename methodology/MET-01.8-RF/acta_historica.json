@@ -1,0 +1,27 @@
+{
+  "archivo": "MET-01.8-EXP-01_evidencias_auditoria.zip",
+  "bytes": 461002,
+  "crc": "PASS",
+  "criterios": {
+    "CA-MP01": "PASS",
+    "CA-MP02": "PASS",
+    "CA-MP03": "PASS",
+    "CA-MP04": "PASS",
+    "CA-MP05": "PASS",
+    "CA-MP06": "PASS"
+  },
+  "dictamen": "PASS",
+  "limitaciones": "Synthetic evidence only; methodology inventory scope and exclusions recorded; audit pending.",
+  "manifest": "2ed0ca43eb9653f52355ae703c81bdf49d28d9aa244187144d2e2286bcb3b974",
+  "miembros": 69,
+  "sha256": "174e693fb296f29c316fd9151acb5908e4f2164d982107c90513f3e10f39f2ba",
+  "verificacion": {
+    "cases": 62,
+    "integrations": 15,
+    "intervals": 42,
+    "matrix": 320,
+    "mutations": 4,
+    "protected": 2218,
+    "reproducibility": "b8494331e6537268c0aa8955c8bbc8958d3887ac37b168fb881361b88efc3faa"
+  }
+}

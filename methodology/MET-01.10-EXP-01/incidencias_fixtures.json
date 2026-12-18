@@ -1,0 +1,62 @@
+{
+  "FD-11.bypass_subset": {
+    "errors": [
+      [
+        "state",
+        "NOT_APPLICABLE",
+        "INVALID"
+      ]
+    ],
+    "successor": "successor.FD-11.bypass_subset",
+    "successor_pass": true
+  },
+  "FD-11.future": {
+    "errors": [
+      [
+        "state",
+        "NOT_APPLICABLE",
+        "INCOMPLETE"
+      ]
+    ],
+    "successor": "successor.FD-11.future",
+    "successor_pass": true
+  },
+  "FD-11.period": {
+    "errors": [
+      [
+        "state",
+        "NOT_APPLICABLE",
+        "INVALID"
+      ]
+    ],
+    "successor": "successor.FD-11.period",
+    "successor_pass": true
+  },
+  "FD-11.unaccredited": {
+    "errors": [
+      [
+        "state",
+        "NOT_APPLICABLE",
+        "INCOMPLETE"
+      ]
+    ],
+    "successor": "successor.FD-11.unaccredited",
+    "successor_pass": true
+  },
+  "FD-12.bad_queries": {
+    "errors": [
+      [
+        "queries/0/state",
+        "NOT_APPLICABLE",
+        "INVALID"
+      ],
+      [
+        "queries/1/state",
+        "NOT_APPLICABLE",
+        "INVALID"
+      ]
+    ],
+    "successor": "successor.FD-12.bad_queries",
+    "successor_pass": true
+  }
+}

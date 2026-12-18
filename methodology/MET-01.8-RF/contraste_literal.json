@@ -1,0 +1,237 @@
+{
+  "FP-04.base": {
+    "errors": [
+      [
+        "state",
+        "INCOMPLETE",
+        "OBSERVED"
+      ],
+      [
+        "mean",
+        null,
+        "1/2"
+      ],
+      [
+        "variance",
+        null,
+        "1/16"
+      ],
+      [
+        "query 0",
+        null,
+        "11/16"
+      ],
+      [
+        "query 1",
+        null,
+        0
+      ]
+    ],
+    "historical": "PASS",
+    "literal_current": "INCOMPLETE",
+    "reason": "Explicit synthetic basis availability, same mathematics",
+    "successor": "FP-04.base",
+    "successor_pass": true
+  },
+  "FP-06.conditional": {
+    "errors": [
+      [
+        "state",
+        "INVALID",
+        "OBSERVED"
+      ],
+      [
+        "mean",
+        null,
+        "21/10"
+      ],
+      [
+        "variance",
+        null,
+        "93/25"
+      ]
+    ],
+    "historical": "PASS",
+    "literal_current": "INVALID",
+    "reason": "PLAYER_MATCH and explicit synthetic component contract; mathematical expectation unchanged",
+    "successor": "FP-06.conditional",
+    "successor_pass": true
+  },
+  "FP-06.mix": {
+    "errors": [
+      [
+        "state",
+        "INVALID",
+        "OBSERVED"
+      ],
+      [
+        "mean",
+        null,
+        "189/100"
+      ],
+      [
+        "variance",
+        null,
+        "37449/10000"
+      ],
+      [
+        "query 0",
+        null,
+        "0.3521177072252337256076675831853821276336951249127558338291696566060658747013261613967"
+      ]
+    ],
+    "historical": "PASS",
+    "literal_current": "INVALID",
+    "reason": "PLAYER_MATCH and explicit synthetic component contract; mathematical expectation unchanged",
+    "successor": "FP-06.mix",
+    "successor_pass": true
+  },
+  "FP-07.inactive": {
+    "errors": [
+      [
+        "state",
+        "INVALID",
+        "OBSERVED"
+      ],
+      [
+        "mean",
+        null,
+        "189/100"
+      ],
+      [
+        "variance",
+        null,
+        "37449/10000"
+      ]
+    ],
+    "historical": "PASS",
+    "literal_current": "INVALID",
+    "reason": "PLAYER_MATCH and explicit synthetic component contract; mathematical expectation unchanged",
+    "successor": "FP-07.inactive",
+    "successor_pass": true
+  },
+  "FP-07.missing": {
+    "errors": [
+      [
+        "state",
+        "INVALID",
+        "INCOMPLETE"
+      ]
+    ],
+    "historical": "PASS",
+    "literal_current": "INVALID",
+    "reason": "PLAYER_MATCH and explicit synthetic component contract; mathematical expectation unchanged",
+    "successor": "FP-07.missing",
+    "successor_pass": true
+  },
+  "FP-07.none": {
+    "errors": [
+      [
+        "state",
+        "INVALID",
+        "ZERO"
+      ],
+      [
+        "mean",
+        null,
+        0
+      ],
+      [
+        "variance",
+        null,
+        0
+      ]
+    ],
+    "historical": "PASS",
+    "literal_current": "INVALID",
+    "reason": "PLAYER_MATCH and explicit synthetic component contract; mathematical expectation unchanged",
+    "successor": "FP-07.none",
+    "successor_pass": true
+  },
+  "FP-07.none_cond": {
+    "errors": [
+      [
+        "state",
+        "INVALID",
+        "NOT_APPLICABLE"
+      ]
+    ],
+    "historical": "PASS",
+    "literal_current": "INVALID",
+    "reason": "PLAYER_MATCH and explicit synthetic component contract; mathematical expectation unchanged",
+    "successor": "FP-07.none_cond",
+    "successor_pass": true
+  },
+  "FP-07.proportion_conditional": {
+    "errors": [
+      [
+        "state",
+        "INVALID",
+        "OBSERVED"
+      ],
+      [
+        "mean",
+        null,
+        "1/2"
+      ],
+      [
+        "variance",
+        null,
+        "1/16"
+      ],
+      [
+        "query 0",
+        null,
+        "11/16"
+      ]
+    ],
+    "historical": "PASS",
+    "literal_current": "INVALID",
+    "reason": "PLAYER_MATCH and explicit synthetic component contract; mathematical expectation unchanged",
+    "successor": "FP-07.proportion_conditional",
+    "successor_pass": true
+  },
+  "FP-07.proportion_unconditional": {
+    "errors": [
+      [
+        "state",
+        "INVALID",
+        "NOT_APPLICABLE"
+      ]
+    ],
+    "historical": "PASS",
+    "literal_current": "INVALID",
+    "reason": "PLAYER_MATCH and explicit synthetic component contract; mathematical expectation unchanged",
+    "successor": "FP-07.proportion_unconditional",
+    "successor_pass": true
+  },
+  "FP-10.proportion_table": {
+    "errors": [
+      [
+        "state",
+        "INCOMPLETE",
+        "OBSERVED"
+      ],
+      [
+        "mean",
+        null,
+        "1/2"
+      ],
+      [
+        "variance",
+        null,
+        "1/16"
+      ],
+      [
+        "query 0",
+        null,
+        "7/8"
+      ]
+    ],
+    "historical": "PASS",
+    "literal_current": "INCOMPLETE",
+    "reason": "Explicit synthetic basis availability, same mathematics",
+    "successor": "FP-10.proportion_table",
+    "successor_pass": true
+  }
+}

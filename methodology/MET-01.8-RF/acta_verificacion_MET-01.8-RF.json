@@ -1,0 +1,44 @@
+{
+  "archivo": "MET-01.8-RF_evidencias_auditoria.zip",
+  "bytes": 974429,
+  "crc": "PASS",
+  "criterios": {
+    "CF-MP01": "PASS",
+    "CF-MP02": "PASS",
+    "CF-MP03": "PASS",
+    "CF-MP04": "PASS",
+    "CF-MP05": "PASS",
+    "CF-MP06": "PASS"
+  },
+  "dictamen": "PASS",
+  "limitaciones": "Synthetic scope; ten intentional literal divergences with passing successors; methodology protection scope and exclusions; independent closure pending.",
+  "manifest": "f62d34fca66d807f999c959787dae3a83ce333e494c049e8774277eb10914096",
+  "miembros": 90,
+  "sha256": "6de7e204b856b31e8ef722aa2bae9f0c285d71ecbdd2285f1fde86e4812b6cdb",
+  "verificacion": {
+    "groups": {
+      "boundary": {
+        "pass_count": 8,
+        "total": 8
+      },
+      "literal": {
+        "pass_count": 52,
+        "total": 62
+      },
+      "rf": {
+        "pass_count": 19,
+        "total": 19
+      },
+      "successors": {
+        "pass_count": 14,
+        "total": 14
+      }
+    },
+    "hash": "1e91d4c8f80ecff43efdadc3a76b5f4b678e30f0b958f05f2b9ad7041879cead",
+    "integrations": 15,
+    "intervals": 66,
+    "mutations": 6,
+    "protected": 2289,
+    "relationships": 320
+  }
+}

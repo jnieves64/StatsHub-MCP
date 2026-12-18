@@ -1,0 +1,321 @@
+variable,contract,nature,model,TEAM_MATCH,PLAYER_MATCH,conditions,unit,constraint
+OFF-01,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+OFF-01,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+OFF-01,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+OFF-01,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+OFF-01,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+OFF-02,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+OFF-02,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+OFF-02,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+OFF-02,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+OFF-02,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+OFF-03,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+OFF-03,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+OFF-03,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+OFF-03,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+OFF-03,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+OFF-04,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+OFF-04,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+OFF-04,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+OFF-04,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+OFF-04,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+OFF-05,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+OFF-05,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+OFF-05,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+OFF-05,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+OFF-05,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+OFF-06,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+OFF-06,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+OFF-06,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+OFF-06,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+OFF-06,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+OFF-07,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+OFF-07,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+OFF-07,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+OFF-07,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+OFF-07,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+OFF-08,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+OFF-08,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+OFF-08,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+OFF-08,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+OFF-08,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+OFF-09,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+OFF-09,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+OFF-09,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+OFF-09,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+OFF-09,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+OFF-10,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+OFF-10,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+OFF-10,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+OFF-10,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+OFF-10,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+OFF-11,1.0,modelo,MP-01,NOT_APPLICABLE,NOT_APPLICABLE,"Continuous model result, not count actions",eventos esperados,Only marginal support; joint relationships not established
+OFF-11,1.0,modelo,MP-02,NOT_APPLICABLE,NOT_APPLICABLE,"Continuous model result, not count actions",eventos esperados,Only marginal support; joint relationships not established
+OFF-11,1.0,modelo,MP-03,NOT_APPLICABLE,NOT_APPLICABLE,"Continuous model result, not count actions",eventos esperados,Only marginal support; joint relationships not established
+OFF-11,1.0,modelo,MP-04,NOT_APPLICABLE,NOT_APPLICABLE,"Continuous model result, not count actions",eventos esperados,Only marginal support; joint relationships not established
+OFF-11,1.0,modelo,MP-05,NOT_APPLICABLE,NOT_APPLICABLE,"Continuous model result, not count actions",eventos esperados,Only marginal support; joint relationships not established
+OFF-12,1.0,modelo,MP-01,NOT_APPLICABLE,NOT_APPLICABLE,"Continuous model result, not count actions",eventos esperados,Only marginal support; joint relationships not established
+OFF-12,1.0,modelo,MP-02,NOT_APPLICABLE,NOT_APPLICABLE,"Continuous model result, not count actions",eventos esperados,Only marginal support; joint relationships not established
+OFF-12,1.0,modelo,MP-03,NOT_APPLICABLE,NOT_APPLICABLE,"Continuous model result, not count actions",eventos esperados,Only marginal support; joint relationships not established
+OFF-12,1.0,modelo,MP-04,NOT_APPLICABLE,NOT_APPLICABLE,"Continuous model result, not count actions",eventos esperados,Only marginal support; joint relationships not established
+OFF-12,1.0,modelo,MP-05,NOT_APPLICABLE,NOT_APPLICABLE,"Continuous model result, not count actions",eventos esperados,Only marginal support; joint relationships not established
+DIS-01,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DIS-01,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DIS-01,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+DIS-01,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+DIS-01,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+DIS-02,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DIS-02,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DIS-02,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+DIS-02,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+DIS-02,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+DIS-03,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DIS-03,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DIS-03,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+DIS-03,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+DIS-03,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+DIS-04,1.0,proporción,MP-01,NOT_APPLICABLE,NOT_APPLICABLE,Outside approved count or accredited binomial proportion support,fracción,Only marginal support; joint relationships not established
+DIS-04,1.0,proporción,MP-02,NOT_APPLICABLE,NOT_APPLICABLE,Outside approved count or accredited binomial proportion support,fracción,Only marginal support; joint relationships not established
+DIS-04,1.0,proporción,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible; positive fixed denominator and accredited eligibility and components,fracción,Only marginal support; joint relationships not established
+DIS-04,1.0,proporción,MP-04,NOT_APPLICABLE,NOT_APPLICABLE,Outside approved count or accredited binomial proportion support,fracción,Only marginal support; joint relationships not established
+DIS-04,1.0,proporción,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component; positive fixed denominator and accredited eligibility and components,fracción,Only marginal support; joint relationships not established
+DIS-05,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DIS-05,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DIS-05,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+DIS-05,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+DIS-05,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+DIS-06,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DIS-06,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DIS-06,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+DIS-06,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+DIS-06,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+DIS-07,1.0,proporción,MP-01,NOT_APPLICABLE,NOT_APPLICABLE,Possession has no accredited fixed trial contract,fracción,Only marginal support; joint relationships not established
+DIS-07,1.0,proporción,MP-02,NOT_APPLICABLE,NOT_APPLICABLE,Possession has no accredited fixed trial contract,fracción,Only marginal support; joint relationships not established
+DIS-07,1.0,proporción,MP-03,NOT_APPLICABLE,NOT_APPLICABLE,Possession has no accredited fixed trial contract,fracción,Only marginal support; joint relationships not established
+DIS-07,1.0,proporción,MP-04,NOT_APPLICABLE,NOT_APPLICABLE,Possession has no accredited fixed trial contract,fracción,Only marginal support; joint relationships not established
+DIS-07,1.0,proporción,MP-05,NOT_APPLICABLE,NOT_APPLICABLE,Possession has no accredited fixed trial contract,fracción,Only marginal support; joint relationships not established
+DIS-08,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DIS-08,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DIS-08,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+DIS-08,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+DIS-08,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+DIS-09,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DIS-09,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DIS-09,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+DIS-09,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+DIS-09,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+DIS-10,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DIS-10,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DIS-10,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+DIS-10,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+DIS-10,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+DEF-01,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DEF-01,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DEF-01,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+DEF-01,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+DEF-01,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+DEF-02,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DEF-02,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DEF-02,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+DEF-02,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+DEF-02,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+DEF-03,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DEF-03,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DEF-03,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+DEF-03,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+DEF-03,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+DEF-04,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DEF-04,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DEF-04,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+DEF-04,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+DEF-04,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+DEF-05,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DEF-05,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DEF-05,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+DEF-05,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+DEF-05,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+DEF-06,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DEF-06,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DEF-06,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+DEF-06,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+DEF-06,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+DEF-07,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DEF-07,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DEF-07,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+DEF-07,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+DEF-07,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+DEF-08,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DEF-08,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DEF-08,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+DEF-08,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+DEF-08,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+DEF-09,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DEF-09,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DEF-09,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+DEF-09,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+DEF-09,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+DEF-10,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DEF-10,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DEF-10,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+DEF-10,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+DEF-10,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+DCP-01,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DCP-01,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DCP-01,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+DCP-01,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+DCP-01,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+DCP-02,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DCP-02,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DCP-02,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+DCP-02,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+DCP-02,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+DCP-03,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DCP-03,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DCP-03,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+DCP-03,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+DCP-03,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+DCP-04,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DCP-04,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DCP-04,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+DCP-04,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+DCP-04,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+DCP-05,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DCP-05,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DCP-05,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+DCP-05,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+DCP-05,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+DCP-06,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DCP-06,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DCP-06,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+DCP-06,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+DCP-06,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+DCP-07,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DCP-07,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DCP-07,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+DCP-07,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+DCP-07,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+DCP-08,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DCP-08,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+DCP-08,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+DCP-08,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+DCP-08,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+GK-01,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+GK-01,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+GK-01,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+GK-01,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+GK-01,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+GK-02,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+GK-02,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+GK-02,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+GK-02,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+GK-02,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+GK-03,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+GK-03,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+GK-03,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+GK-03,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+GK-03,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+GK-04,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+GK-04,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+GK-04,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+GK-04,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+GK-04,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+GK-05,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+GK-05,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+GK-05,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+GK-05,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+GK-05,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+GK-06,1.0,proporción,MP-01,NOT_APPLICABLE,NOT_APPLICABLE,Outside approved count or accredited binomial proportion support,fracción,Only marginal support; joint relationships not established
+GK-06,1.0,proporción,MP-02,NOT_APPLICABLE,NOT_APPLICABLE,Outside approved count or accredited binomial proportion support,fracción,Only marginal support; joint relationships not established
+GK-06,1.0,proporción,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible; positive fixed denominator and accredited eligibility and components,fracción,Only marginal support; joint relationships not established
+GK-06,1.0,proporción,MP-04,NOT_APPLICABLE,NOT_APPLICABLE,Outside approved count or accredited binomial proportion support,fracción,Only marginal support; joint relationships not established
+GK-06,1.0,proporción,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component; positive fixed denominator and accredited eligibility and components,fracción,Only marginal support; joint relationships not established
+TER-01,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+TER-01,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+TER-01,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+TER-01,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+TER-01,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+TER-02,1.0,conteo,MP-01,CONDITIONAL,NOT_APPLICABLE,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+TER-02,1.0,conteo,MP-02,CONDITIONAL,NOT_APPLICABLE,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+TER-02,1.0,conteo,MP-03,CONDITIONAL,NOT_APPLICABLE,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+TER-02,1.0,conteo,MP-04,CONDITIONAL,NOT_APPLICABLE,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+TER-02,1.0,conteo,MP-05,CONDITIONAL,NOT_APPLICABLE,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+TER-03,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+TER-03,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+TER-03,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+TER-03,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+TER-03,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+TER-04,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+TER-04,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+TER-04,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+TER-04,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+TER-04,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+TER-05,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+TER-05,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+TER-05,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+TER-05,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+TER-05,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+TER-06,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+TER-06,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+TER-06,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+TER-06,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+TER-06,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+TER-07,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+TER-07,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+TER-07,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+TER-07,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+TER-07,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+TER-08,1.0,conteo,MP-01,CONDITIONAL,CONDITIONAL,Poisson hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+TER-08,1.0,conteo,MP-02,CONDITIONAL,CONDITIONAL,Explicit r>0 except zero mean; NB2 hypothesis; no incompatible fixed upper support,eventos,Only marginal support; joint relationships not established
+TER-08,1.0,conteo,MP-03,CONDITIONAL,CONDITIONAL,Fixed n and common independent trial probability; source mean compatible,eventos,Only marginal support; joint relationships not established
+TER-08,1.0,conteo,MP-04,CONDITIONAL,CONDITIONAL,Same-estimand integer sample; positive total weight; revisions and time,eventos,Only marginal support; joint relationships not established
+TER-08,1.0,conteo,MP-05,CONDITIONAL,CONDITIONAL,Compatible finite components; weights sum 1; no active missing component,eventos,Only marginal support; joint relationships not established
+EXP-01,1.0,duración,MP-01,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,minutos,Only marginal support; joint relationships not established
+EXP-01,1.0,duración,MP-02,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,minutos,Only marginal support; joint relationships not established
+EXP-01,1.0,duración,MP-03,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,minutos,Only marginal support; joint relationships not established
+EXP-01,1.0,duración,MP-04,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,minutos,Only marginal support; joint relationships not established
+EXP-01,1.0,duración,MP-05,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,minutos,Only marginal support; joint relationships not established
+EXP-02,1.0,binaria,MP-01,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,indicador,Only marginal support; joint relationships not established
+EXP-02,1.0,binaria,MP-02,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,indicador,Only marginal support; joint relationships not established
+EXP-02,1.0,binaria,MP-03,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,indicador,Only marginal support; joint relationships not established
+EXP-02,1.0,binaria,MP-04,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,indicador,Only marginal support; joint relationships not established
+EXP-02,1.0,binaria,MP-05,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,indicador,Only marginal support; joint relationships not established
+EXP-03,1.0,binaria,MP-01,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,indicador,Only marginal support; joint relationships not established
+EXP-03,1.0,binaria,MP-02,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,indicador,Only marginal support; joint relationships not established
+EXP-03,1.0,binaria,MP-03,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,indicador,Only marginal support; joint relationships not established
+EXP-03,1.0,binaria,MP-04,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,indicador,Only marginal support; joint relationships not established
+EXP-03,1.0,binaria,MP-05,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,indicador,Only marginal support; joint relationships not established
+EXP-04,1.0,categoría,MP-01,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,etiqueta,Only marginal support; joint relationships not established
+EXP-04,1.0,categoría,MP-02,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,etiqueta,Only marginal support; joint relationships not established
+EXP-04,1.0,categoría,MP-03,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,etiqueta,Only marginal support; joint relationships not established
+EXP-04,1.0,categoría,MP-04,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,etiqueta,Only marginal support; joint relationships not established
+EXP-04,1.0,categoría,MP-05,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,etiqueta,Only marginal support; joint relationships not established
+EXP-05,1.0,categoría,MP-01,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,etiqueta,Only marginal support; joint relationships not established
+EXP-05,1.0,categoría,MP-02,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,etiqueta,Only marginal support; joint relationships not established
+EXP-05,1.0,categoría,MP-03,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,etiqueta,Only marginal support; joint relationships not established
+EXP-05,1.0,categoría,MP-04,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,etiqueta,Only marginal support; joint relationships not established
+EXP-05,1.0,categoría,MP-05,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,etiqueta,Only marginal support; joint relationships not established
+EXP-06,1.0,instante,MP-01,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,minuto de reloj declarado,Only marginal support; joint relationships not established
+EXP-06,1.0,instante,MP-02,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,minuto de reloj declarado,Only marginal support; joint relationships not established
+EXP-06,1.0,instante,MP-03,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,minuto de reloj declarado,Only marginal support; joint relationships not established
+EXP-06,1.0,instante,MP-04,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,minuto de reloj declarado,Only marginal support; joint relationships not established
+EXP-06,1.0,instante,MP-05,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,minuto de reloj declarado,Only marginal support; joint relationships not established
+EXP-07,1.0,instante,MP-01,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,minuto de reloj declarado,Only marginal support; joint relationships not established
+EXP-07,1.0,instante,MP-02,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,minuto de reloj declarado,Only marginal support; joint relationships not established
+EXP-07,1.0,instante,MP-03,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,minuto de reloj declarado,Only marginal support; joint relationships not established
+EXP-07,1.0,instante,MP-04,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,minuto de reloj declarado,Only marginal support; joint relationships not established
+EXP-07,1.0,instante,MP-05,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,minuto de reloj declarado,Only marginal support; joint relationships not established
+EXP-08,1.0,binaria,MP-01,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,indicador,Only marginal support; joint relationships not established
+EXP-08,1.0,binaria,MP-02,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,indicador,Only marginal support; joint relationships not established
+EXP-08,1.0,binaria,MP-03,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,indicador,Only marginal support; joint relationships not established
+EXP-08,1.0,binaria,MP-04,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,indicador,Only marginal support; joint relationships not established
+EXP-08,1.0,binaria,MP-05,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,indicador,Only marginal support; joint relationships not established
+EXP-09,1.0,binaria,MP-01,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,indicador,Only marginal support; joint relationships not established
+EXP-09,1.0,binaria,MP-02,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,indicador,Only marginal support; joint relationships not established
+EXP-09,1.0,binaria,MP-03,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,indicador,Only marginal support; joint relationships not established
+EXP-09,1.0,binaria,MP-04,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,indicador,Only marginal support; joint relationships not established
+EXP-09,1.0,binaria,MP-05,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,indicador,Only marginal support; joint relationships not established
+EXP-10,1.0,binaria,MP-01,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,indicador,Only marginal support; joint relationships not established
+EXP-10,1.0,binaria,MP-02,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,indicador,Only marginal support; joint relationships not established
+EXP-10,1.0,binaria,MP-03,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,indicador,Only marginal support; joint relationships not established
+EXP-10,1.0,binaria,MP-04,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,indicador,Only marginal support; joint relationships not established
+EXP-10,1.0,binaria,MP-05,NOT_APPLICABLE,NOT_APPLICABLE,Exposure or participation context,indicador,Only marginal support; joint relationships not established

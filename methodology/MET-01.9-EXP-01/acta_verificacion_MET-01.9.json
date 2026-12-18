@@ -1,0 +1,39 @@
+{
+  "archivo": "MET-01.9-EXP-01_evidencias_auditoria.zip",
+  "bytes": 5030799,
+  "crc": "PASS",
+  "criterios": {
+    "CA-CT01": "PASS",
+    "CA-CT02": "PASS",
+    "CA-CT03": "PASS",
+    "CA-CT04": "PASS",
+    "CA-CT05": "PASS",
+    "CA-CT06": "PASS"
+  },
+  "dictamen": "PASS",
+  "limitaciones": "Synthetic scope; lineage declarations and numerical MP limits; methodology inventory scope and exclusions; independent closure pending.",
+  "manifest": "93a0d62e8bffb798733a7bb00e80c081c2ad349fe4faa835ce3a051023b4d245",
+  "miembros": 75,
+  "sha256": "f0866a281f0214cf3e9ae9045832f1801efe05a0ebd3b5130bea2230998a1294",
+  "verificacion": {
+    "cases": 76,
+    "contracts": 64,
+    "controls": 15,
+    "groups": {
+      "FT-01": 4,
+      "FT-02": 5,
+      "FT-03": 6,
+      "FT-04": 11,
+      "FT-05": 4,
+      "FT-06": 8,
+      "FT-07": 12,
+      "FT-08": 12,
+      "FT-09": 5,
+      "FT-10": 5,
+      "FT-11": 4
+    },
+    "hash": "a298735a77b3c9499018471e378c8d4dd2c3669fa4dc3d9da9311c7b28394f86",
+    "mutations": 4,
+    "protected": 2381
+  }
+}

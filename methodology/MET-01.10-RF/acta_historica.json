@@ -1,0 +1,28 @@
+{
+  "archivo": "MET-01.10-EXP-01_evidencias_auditoria.zip",
+  "bytes": 1134421,
+  "crc": "PASS",
+  "criterios": {
+    "CA-MD01": "PASS",
+    "CA-MD02": "PASS",
+    "CA-MD03": "PASS",
+    "CA-MD04": "PASS",
+    "CA-MD05": "PASS",
+    "CA-MD06": "PASS"
+  },
+  "dictamen": "PASS",
+  "limitaciones": "Synthetic scope; 5 literal fixture construction discrepancies preserved with passing successors; methodology inventory scope and exclusions; audit pending.",
+  "manifest": "933262da20bdc2d3be7a631a722465b4534dec41db6fc7afc67f0fd8575ef7a4",
+  "miembros": 82,
+  "sha256": "c40ca73dfe601ef64ba3dc352701d4a16625077f94464f848e473b28c55421f5",
+  "verificacion": {
+    "cases": 65,
+    "contracts": 64,
+    "fixture_discrepancies": 5,
+    "hash": "a113ee94d53e96cd805891a0211d60fe4689d31394085fa0ba0cdbd56aa68bb8",
+    "integrations": 14,
+    "mutations": 4,
+    "passed": 60,
+    "protected": 2643
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "casos_RF.json": "10e7802b77901ec538eadb3098e83c22211d555aef2f5c7d5e9fce818c8cac5e",
+  "comparar_RF.py": "fba3ceb40b38d106425789eef024f677dd6b10967b18007f3aba1b6fd937eaab",
+  "congelar_RF.py": "f64641ba43c47eb2778e2f86303e0dbe573c495f6f0f7f18e3b84b18bc631033",
+  "ejecutar_RF.py": "ffb94b635c269f7baf36844a8e56e47272a85269bdba323c3b860d084f7e8ccb",
+  "mapa_impacto.json": "ec7b1ad5ff2b1b2fce099402dc643babdcb004d99a9a18c2401a554c69884c9c",
+  "oraculo_NB2.json": "0b0a9a7631232e8cb40dca4b6eaf87461bf5d45af2a232b3ccdc491281fba5d3",
+  "sucesores.json": "d883402b7a4932c11895412bac7941a98f1e8af40aef07b4a8ff5449314a7a38"
+}

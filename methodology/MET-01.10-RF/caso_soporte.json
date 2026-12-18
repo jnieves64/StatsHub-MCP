@@ -1,0 +1,253 @@
+{
+  "boundary.proven_large_support": {
+    "expected": {
+      "decision": "ABSTAIN",
+      "queries/0/decision": "ABSTAIN",
+      "queries/0/state": "INVALID",
+      "queries/0/value": null,
+      "queries/1/decision": "ABSTAIN",
+      "queries/1/state": "INVALID",
+      "queries/1/value": null,
+      "queries/2/decision": "ABSTAIN",
+      "queries/2/state": "INVALID",
+      "queries/2/value": null,
+      "state": "INVALID",
+      "value": null
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "model": "MD-01",
+        "revision": 1,
+        "source": "synthetic"
+      },
+      "pair": {
+        "x": {
+          "asof": "AS_KNOWN",
+          "available": "2026-01-01T00:00:00Z",
+          "contract": "1.0",
+          "cut": "2026-01-10T12:00:00Z",
+          "game": "M0",
+          "home": true,
+          "league": "L",
+          "mode": "original",
+          "period": "REG",
+          "rival": "B",
+          "scale": "equipo-encuentro",
+          "season": "S",
+          "start": "2026-01-10T18:00:00Z",
+          "team": "A",
+          "unit": "TEAM_MATCH",
+          "var": "OFF-01"
+        },
+        "y": {
+          "asof": "AS_KNOWN",
+          "available": "2026-01-01T00:00:00Z",
+          "contract": "1.0",
+          "cut": "2026-01-10T12:00:00Z",
+          "game": "M0",
+          "home": true,
+          "league": "L",
+          "mode": "original",
+          "period": "REG",
+          "rival": "B",
+          "scale": "equipo-encuentro",
+          "season": "S",
+          "start": "2026-01-10T18:00:00Z",
+          "team": "A",
+          "unit": "TEAM_MATCH",
+          "var": "DEF-01"
+        }
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "op": "and",
+          "x": {
+            "k": 1,
+            "op": "ge"
+          },
+          "y": {
+            "k": 1,
+            "op": "ge"
+          }
+        },
+        {
+          "op": "or",
+          "x": {
+            "k": 1,
+            "op": "ge"
+          },
+          "y": {
+            "k": 1,
+            "op": "ge"
+          }
+        },
+        {
+          "op": "conditional",
+          "x": {
+            "k": 1,
+            "op": "ge"
+          },
+          "y": {
+            "k": 1,
+            "op": "ge"
+          }
+        }
+      ],
+      "relation": {
+        "authorized": true,
+        "available": "2026-01-01T00:00:00Z",
+        "comparable": true,
+        "estimands": [
+          "collective",
+          "collective"
+        ],
+        "fixed_sum": 2,
+        "kind": "ASSOCIATION",
+        "revision": 1,
+        "source": "synthetic",
+        "x": {
+          "asof": "AS_KNOWN",
+          "available": "2026-01-01T00:00:00Z",
+          "contract": "1.0",
+          "cut": "2026-01-10T12:00:00Z",
+          "game": "M0",
+          "home": true,
+          "league": "L",
+          "mode": "original",
+          "period": "REG",
+          "rival": "B",
+          "scale": "equipo-encuentro",
+          "season": "S",
+          "start": "2026-01-10T18:00:00Z",
+          "team": "A",
+          "unit": "TEAM_MATCH",
+          "var": "OFF-01"
+        },
+        "y": {
+          "asof": "AS_KNOWN",
+          "available": "2026-01-01T00:00:00Z",
+          "contract": "1.0",
+          "cut": "2026-01-10T12:00:00Z",
+          "game": "M0",
+          "home": true,
+          "league": "L",
+          "mode": "original",
+          "period": "REG",
+          "rival": "B",
+          "scale": "equipo-encuentro",
+          "season": "S",
+          "start": "2026-01-10T18:00:00Z",
+          "team": "A",
+          "unit": "TEAM_MATCH",
+          "var": "DEF-01"
+        }
+      },
+      "sources": {
+        "x": {
+          "input": {
+            "candidate": {
+              "available": "2026-01-01T00:00:00Z",
+              "fixed": true,
+              "hypothesis": true,
+              "model": "MP-03",
+              "n": 30000,
+              "p": "1/30000",
+              "revision": 1,
+              "source": "synthetic"
+            },
+            "objective": {
+              "asof": "AS_KNOWN",
+              "available": "2026-01-01T00:00:00Z",
+              "contract": "1.0",
+              "cut": "2026-01-10T12:00:00Z",
+              "game": "M0",
+              "home": true,
+              "league": "L",
+              "mode": "original",
+              "period": "REG",
+              "rival": "B",
+              "scale": "equipo-encuentro",
+              "season": "S",
+              "start": "2026-01-10T18:00:00Z",
+              "team": "A",
+              "unit": "TEAM_MATCH",
+              "var": "OFF-01"
+            },
+            "policy": {
+              "synthetic": true
+            },
+            "source": {
+              "available": "2026-01-01T00:00:00Z",
+              "decision": "EMIT",
+              "estimand": "collective",
+              "fixture_id": "FD",
+              "kind": "fixture",
+              "model_id": "FIXTURE",
+              "revision": 1,
+              "scale": "eventos",
+              "source": "synthetic",
+              "state": "OBSERVED",
+              "value": 1,
+              "version": "1.0"
+            }
+          },
+          "kind": "MP"
+        },
+        "y": {
+          "input": {
+            "candidate": {
+              "available": "2026-01-01T00:00:00Z",
+              "fixed": true,
+              "hypothesis": true,
+              "model": "MP-03",
+              "n": 1,
+              "p": "1",
+              "revision": 1,
+              "source": "synthetic"
+            },
+            "objective": {
+              "asof": "AS_KNOWN",
+              "available": "2026-01-01T00:00:00Z",
+              "contract": "1.0",
+              "cut": "2026-01-10T12:00:00Z",
+              "game": "M0",
+              "home": true,
+              "league": "L",
+              "mode": "original",
+              "period": "REG",
+              "rival": "B",
+              "scale": "equipo-encuentro",
+              "season": "S",
+              "start": "2026-01-10T18:00:00Z",
+              "team": "A",
+              "unit": "TEAM_MATCH",
+              "var": "DEF-01"
+            },
+            "policy": {
+              "synthetic": true
+            },
+            "source": {
+              "available": "2026-01-01T00:00:00Z",
+              "decision": "EMIT",
+              "estimand": "collective",
+              "fixture_id": "FD",
+              "kind": "fixture",
+              "model_id": "FIXTURE",
+              "revision": 1,
+              "scale": "eventos",
+              "source": "synthetic",
+              "state": "OBSERVED",
+              "value": "1",
+              "version": "1.0"
+            }
+          },
+          "kind": "MP"
+        }
+      }
+    }
+  }
+}

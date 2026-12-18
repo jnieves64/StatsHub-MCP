@@ -1,0 +1,5 @@
+{
+  "historical": "722 documentary only",
+  "precision": "Fraction exact, Decimal intervals or float with bound <=1e-10",
+  "routes": "MD01-04, real CM/CT/MI/MP calls, synthetic paired m.universe/sample, all 13 groups incl CLI, four mutants"
+}

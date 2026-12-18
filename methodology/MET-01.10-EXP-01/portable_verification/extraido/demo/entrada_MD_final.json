@@ -1,0 +1,2296 @@
+[
+  {
+    "candidate": {
+      "available": "2026-01-01T00:00:00Z",
+      "binomial": {
+        "authorized": true,
+        "available": "2026-01-01T00:00:00Z",
+        "estimands": [
+          "collective",
+          "collective"
+        ],
+        "p": "1/3",
+        "revision": 1,
+        "source": "synthetic"
+      },
+      "model": "MD-04",
+      "revision": 1,
+      "source": "synthetic"
+    },
+    "pair": {
+      "x": {
+        "asof": "AS_KNOWN",
+        "available": "2026-01-01T00:00:00Z",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "scale": "equipo-encuentro",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "y": {
+        "asof": "AS_KNOWN",
+        "available": "2026-01-01T00:00:00Z",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "scale": "equipo-encuentro",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-02"
+      }
+    },
+    "policy": {
+      "synthetic": true
+    },
+    "queries": [
+      {
+        "op": "pmf",
+        "x": 2,
+        "y": 1
+      },
+      {
+        "op": "pmf",
+        "x": 1,
+        "y": 2
+      }
+    ],
+    "relation": {
+      "authorized": true,
+      "available": "2026-01-01T00:00:00Z",
+      "comparable": true,
+      "estimands": [
+        "collective",
+        "collective"
+      ],
+      "kind": "SUBSET",
+      "revision": 1,
+      "source": "synthetic",
+      "subset": true,
+      "x": {
+        "asof": "AS_KNOWN",
+        "available": "2026-01-01T00:00:00Z",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "scale": "equipo-encuentro",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "y": {
+        "asof": "AS_KNOWN",
+        "available": "2026-01-01T00:00:00Z",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "scale": "equipo-encuentro",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-02"
+      }
+    },
+    "sources": {
+      "x": {
+        "branch": "context",
+        "input": {
+          "action": "evaluate",
+          "base": {
+            "available": "2026-01-01T00:00:00Z",
+            "input": {
+              "alpha": 0.5,
+              "branches": {
+                "C": {
+                  "frame": [
+                    "T2"
+                  ],
+                  "mirror": true,
+                  "rows": [
+                    {
+                      "against": "B",
+                      "available": "2026-01-02T18:00:00Z",
+                      "contract": "1.0",
+                      "end": "2026-01-02T18:00:00Z",
+                      "f1": "MATCH",
+                      "id": "T2",
+                      "league": "L",
+                      "meta_time": "2026-01-02T18:00:00Z",
+                      "mode": "original",
+                      "period": "REG",
+                      "producer": "D",
+                      "revision": 1,
+                      "season": "S",
+                      "source": "sint\u00e9tico",
+                      "stat": "eventos",
+                      "state": "OBSERVED",
+                      "unit": "TEAM_MATCH",
+                      "value": 14,
+                      "var": "OFF-01",
+                      "weight": 1
+                    }
+                  ]
+                },
+                "P": {
+                  "frame": [
+                    "T1"
+                  ],
+                  "mirror": false,
+                  "rows": [
+                    {
+                      "available": "2026-01-01T18:00:00Z",
+                      "contract": "1.0",
+                      "end": "2026-01-01T18:00:00Z",
+                      "f1": "MATCH",
+                      "id": "T1",
+                      "league": "L",
+                      "meta_time": "2026-01-01T18:00:00Z",
+                      "mode": "original",
+                      "period": "REG",
+                      "producer": "A",
+                      "revision": 1,
+                      "season": "S",
+                      "source": "sint\u00e9tico",
+                      "stat": "eventos",
+                      "state": "OBSERVED",
+                      "unit": "TEAM_MATCH",
+                      "value": 16,
+                      "var": "OFF-01",
+                      "weight": 1
+                    }
+                  ]
+                },
+                "b": {
+                  "frame": [
+                    "T3"
+                  ],
+                  "mirror": false,
+                  "rows": [
+                    {
+                      "available": "2026-01-03T18:00:00Z",
+                      "contract": "1.0",
+                      "end": "2026-01-03T18:00:00Z",
+                      "f1": "MATCH",
+                      "id": "T3",
+                      "league": "L",
+                      "meta_time": "2026-01-03T18:00:00Z",
+                      "mode": "original",
+                      "period": "REG",
+                      "producer": "C",
+                      "revision": 1,
+                      "season": "S",
+                      "source": "sint\u00e9tico",
+                      "stat": "eventos",
+                      "state": "OBSERVED",
+                      "unit": "TEAM_MATCH",
+                      "value": 12,
+                      "var": "OFF-01",
+                      "weight": 1
+                    }
+                  ]
+                }
+              },
+              "minimum": 1,
+              "o": {
+                "asof": "AS_KNOWN",
+                "available": "2026-01-01T00:00:00Z",
+                "contract": "1.0",
+                "cut": "2026-01-10T12:00:00Z",
+                "game": "M0",
+                "home": true,
+                "league": "L",
+                "mode": "original",
+                "period": "REG",
+                "rival": "B",
+                "scale": "equipo-encuentro",
+                "season": "S",
+                "start": "2026-01-10T18:00:00Z",
+                "team": "A",
+                "unit": "TEAM_MATCH",
+                "var": "OFF-01"
+              }
+            },
+            "kind": "CM",
+            "model_id": "CM-02",
+            "revision": 1,
+            "source": "synthetic"
+          },
+          "candidate": {
+            "effect": {
+              "authorized": true,
+              "available": "2026-01-01T00:00:00Z",
+              "beta": 2,
+              "beta_unit": "inverse_fraction",
+              "contract": "1.0",
+              "estimand": "collective",
+              "family": "possession-hypothesis",
+              "feature": "T01",
+              "feature_scope": "contrast",
+              "game": "M0",
+              "id": "tactical-possession",
+              "interval": [
+                "-1",
+                "1"
+              ],
+              "kind": "linear",
+              "lineage_review": {
+                "available": "2026-01-01T00:00:00Z",
+                "complete": true,
+                "independent": true,
+                "nonenumerable": "reviewed synthetic role and opposition inputs",
+                "revision": 1,
+                "source": "synthetic"
+              },
+              "reference": 0,
+              "reference_proof": {
+                "available": "2026-01-01T00:00:00Z",
+                "revision": 1,
+                "scope": "contrast",
+                "source": "synthetic",
+                "value": 0
+              },
+              "revision": 1,
+              "scale": "eventos",
+              "source": "synthetic",
+              "stage": "context",
+              "team": "A",
+              "unit": "TEAM_MATCH",
+              "var": "OFF-01"
+            },
+            "probability": {
+              "base": {
+                "available": "2026-01-01T00:00:00Z",
+                "hypothesis": true,
+                "model": "MP-02",
+                "r": 2,
+                "revision": 1,
+                "source": "synthetic"
+              },
+              "context": {
+                "available": "2026-01-01T00:00:00Z",
+                "effect_id": "tactical-possession",
+                "estimand": "collective",
+                "hypothesis": true,
+                "model": "MP-01",
+                "revision": 1,
+                "source": "synthetic"
+              }
+            }
+          },
+          "context": {
+            "rival_samples": {
+              "DIS-07": {
+                "available": "2026-01-01T00:00:00Z",
+                "convention": "REG-inclusive",
+                "frame": [
+                  "H1",
+                  "H2"
+                ],
+                "rows": [
+                  {
+                    "available": "2026-01-01T00:00:00Z",
+                    "basis": {
+                      "available": "2026-01-01T00:00:00Z",
+                      "convention": "REG-inclusive",
+                      "revision": 1,
+                      "source": "synthetic"
+                    },
+                    "contract": "1.0",
+                    "conv": "REG-inclusive",
+                    "end": "2025-12-27T18:00:00Z",
+                    "f1": "MATCH",
+                    "id": "H1",
+                    "league": "L",
+                    "meta_time": "2026-01-01T00:00:00Z",
+                    "mode": "original",
+                    "period": "REG",
+                    "producer": "B",
+                    "revision": 1,
+                    "season": "S",
+                    "source": "synthetic",
+                    "stat": "fracci\u00f3n",
+                    "state": "OBSERVED",
+                    "unit": "TEAM_MATCH",
+                    "value": 0.4,
+                    "var": "DIS-07",
+                    "weight": 1
+                  },
+                  {
+                    "available": "2026-01-01T00:00:00Z",
+                    "basis": {
+                      "available": "2026-01-01T00:00:00Z",
+                      "convention": "REG-inclusive",
+                      "revision": 1,
+                      "source": "synthetic"
+                    },
+                    "contract": "1.0",
+                    "conv": "REG-inclusive",
+                    "end": "2025-12-28T18:00:00Z",
+                    "f1": "MATCH",
+                    "id": "H2",
+                    "league": "L",
+                    "meta_time": "2026-01-01T00:00:00Z",
+                    "mode": "original",
+                    "period": "REG",
+                    "producer": "B",
+                    "revision": 1,
+                    "season": "S",
+                    "source": "synthetic",
+                    "stat": "fracci\u00f3n",
+                    "state": "OBSERVED",
+                    "unit": "TEAM_MATCH",
+                    "value": 0.5,
+                    "var": "DIS-07",
+                    "weight": 1
+                  }
+                ]
+              }
+            },
+            "team_samples": {
+              "DIS-07": {
+                "available": "2026-01-01T00:00:00Z",
+                "convention": "REG-inclusive",
+                "frame": [
+                  "H1",
+                  "H2"
+                ],
+                "rows": [
+                  {
+                    "available": "2026-01-01T00:00:00Z",
+                    "basis": {
+                      "available": "2026-01-01T00:00:00Z",
+                      "convention": "REG-inclusive",
+                      "revision": 1,
+                      "source": "synthetic"
+                    },
+                    "contract": "1.0",
+                    "conv": "REG-inclusive",
+                    "end": "2025-12-27T18:00:00Z",
+                    "f1": "MATCH",
+                    "id": "H1",
+                    "league": "L",
+                    "meta_time": "2026-01-01T00:00:00Z",
+                    "mode": "original",
+                    "period": "REG",
+                    "producer": "A",
+                    "revision": 1,
+                    "season": "S",
+                    "source": "synthetic",
+                    "stat": "fracci\u00f3n",
+                    "state": "OBSERVED",
+                    "unit": "TEAM_MATCH",
+                    "value": 0.6,
+                    "var": "DIS-07",
+                    "weight": 1
+                  },
+                  {
+                    "available": "2026-01-01T00:00:00Z",
+                    "basis": {
+                      "available": "2026-01-01T00:00:00Z",
+                      "convention": "REG-inclusive",
+                      "revision": 1,
+                      "source": "synthetic"
+                    },
+                    "contract": "1.0",
+                    "conv": "REG-inclusive",
+                    "end": "2025-12-28T18:00:00Z",
+                    "f1": "MATCH",
+                    "id": "H2",
+                    "league": "L",
+                    "meta_time": "2026-01-01T00:00:00Z",
+                    "mode": "original",
+                    "period": "REG",
+                    "producer": "A",
+                    "revision": 1,
+                    "season": "S",
+                    "source": "synthetic",
+                    "stat": "fracci\u00f3n",
+                    "state": "OBSERVED",
+                    "unit": "TEAM_MATCH",
+                    "value": 0.5,
+                    "var": "DIS-07",
+                    "weight": 1
+                  }
+                ]
+              }
+            }
+          },
+          "objective": {
+            "asof": "AS_KNOWN",
+            "available": "2026-01-01T00:00:00Z",
+            "contract": "1.0",
+            "cut": "2026-01-10T12:00:00Z",
+            "game": "M0",
+            "home": true,
+            "league": "L",
+            "mode": "original",
+            "period": "REG",
+            "rival": "B",
+            "scale": "equipo-encuentro",
+            "season": "S",
+            "start": "2026-01-10T18:00:00Z",
+            "team": "A",
+            "unit": "TEAM_MATCH",
+            "var": "OFF-01"
+          },
+          "policy": {
+            "synthetic": true
+          },
+          "queries": [
+            {
+              "k": 0,
+              "op": "pmf"
+            },
+            {
+              "k": 2,
+              "op": "ge"
+            },
+            {
+              "k": 1,
+              "op": "pmf"
+            }
+          ]
+        },
+        "kind": "CT"
+      }
+    }
+  },
+  {
+    "candidate": {
+      "available": "2026-01-01T00:00:00Z",
+      "model": "MD-02",
+      "require_equal": true,
+      "revision": 1,
+      "sample": {
+        "available": "2026-01-01T00:00:00Z",
+        "convention": "REG-inclusive",
+        "frame": [
+          "H0",
+          "H1",
+          "H2"
+        ],
+        "revision": 1,
+        "rows": {
+          "x": [
+            {
+              "available": "2026-01-01T00:00:00Z",
+              "contract": "1.0",
+              "convention": "REG-inclusive",
+              "decision": "EMIT",
+              "end": "2025-12-20T18:00:00Z",
+              "game": "H0",
+              "id": "x0",
+              "league": "L",
+              "mode": "original",
+              "period": "REG",
+              "revision": 1,
+              "rival": "B",
+              "season": "S",
+              "source": "synthetic",
+              "state": "OBSERVED",
+              "team": "A",
+              "unit": "TEAM_MATCH",
+              "value": 2,
+              "var": "OFF-01",
+              "weight": 1
+            },
+            {
+              "available": "2026-01-01T00:00:00Z",
+              "contract": "1.0",
+              "convention": "REG-inclusive",
+              "decision": "EMIT",
+              "end": "2025-12-21T18:00:00Z",
+              "game": "H1",
+              "id": "x1",
+              "league": "L",
+              "mode": "original",
+              "period": "REG",
+              "revision": 1,
+              "rival": "B",
+              "season": "S",
+              "source": "synthetic",
+              "state": "OBSERVED",
+              "team": "A",
+              "unit": "TEAM_MATCH",
+              "value": 4,
+              "var": "OFF-01",
+              "weight": 1
+            },
+            {
+              "available": "2026-01-01T00:00:00Z",
+              "contract": "1.0",
+              "convention": "REG-inclusive",
+              "decision": "EMIT",
+              "end": "2025-12-22T18:00:00Z",
+              "game": "H2",
+              "id": "x2",
+              "league": "L",
+              "mode": "original",
+              "period": "REG",
+              "revision": 1,
+              "rival": "B",
+              "season": "S",
+              "source": "synthetic",
+              "state": "OBSERVED",
+              "team": "A",
+              "unit": "TEAM_MATCH",
+              "value": 4,
+              "var": "OFF-01",
+              "weight": 2
+            }
+          ],
+          "y": [
+            {
+              "available": "2026-01-01T00:00:00Z",
+              "contract": "1.0",
+              "convention": "REG-inclusive",
+              "decision": "EMIT",
+              "end": "2025-12-20T18:00:00Z",
+              "game": "H0",
+              "id": "y0",
+              "league": "L",
+              "mode": "original",
+              "period": "REG",
+              "revision": 1,
+              "rival": "B",
+              "season": "S",
+              "source": "synthetic",
+              "state": "OBSERVED",
+              "team": "A",
+              "unit": "TEAM_MATCH",
+              "value": 1,
+              "var": "DEF-01",
+              "weight": 1
+            },
+            {
+              "available": "2026-01-01T00:00:00Z",
+              "contract": "1.0",
+              "convention": "REG-inclusive",
+              "decision": "EMIT",
+              "end": "2025-12-21T18:00:00Z",
+              "game": "H1",
+              "id": "y1",
+              "league": "L",
+              "mode": "original",
+              "period": "REG",
+              "revision": 1,
+              "rival": "B",
+              "season": "S",
+              "source": "synthetic",
+              "state": "OBSERVED",
+              "team": "A",
+              "unit": "TEAM_MATCH",
+              "value": 1,
+              "var": "DEF-01",
+              "weight": 1
+            },
+            {
+              "available": "2026-01-01T00:00:00Z",
+              "contract": "1.0",
+              "convention": "REG-inclusive",
+              "decision": "EMIT",
+              "end": "2025-12-22T18:00:00Z",
+              "game": "H2",
+              "id": "y2",
+              "league": "L",
+              "mode": "original",
+              "period": "REG",
+              "revision": 1,
+              "rival": "B",
+              "season": "S",
+              "source": "synthetic",
+              "state": "OBSERVED",
+              "team": "A",
+              "unit": "TEAM_MATCH",
+              "value": 3,
+              "var": "DEF-01",
+              "weight": 2
+            }
+          ]
+        },
+        "source": "synthetic"
+      },
+      "source": "synthetic"
+    },
+    "pair": {
+      "x": {
+        "asof": "AS_KNOWN",
+        "available": "2026-01-01T00:00:00Z",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "scale": "equipo-encuentro",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "y": {
+        "asof": "AS_KNOWN",
+        "available": "2026-01-01T00:00:00Z",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "scale": "equipo-encuentro",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "DEF-01"
+      }
+    },
+    "policy": {
+      "synthetic": true
+    },
+    "queries": [
+      {
+        "op": "and",
+        "x": {
+          "k": 4,
+          "op": "ge"
+        },
+        "y": {
+          "k": 3,
+          "op": "ge"
+        }
+      },
+      {
+        "op": "or",
+        "x": {
+          "k": 4,
+          "op": "ge"
+        },
+        "y": {
+          "k": 3,
+          "op": "ge"
+        }
+      },
+      {
+        "op": "conditional",
+        "x": {
+          "k": 4,
+          "op": "ge"
+        },
+        "y": {
+          "k": 3,
+          "op": "ge"
+        }
+      }
+    ],
+    "relation": {
+      "authorized": true,
+      "available": "2026-01-01T00:00:00Z",
+      "comparable": true,
+      "estimands": [
+        "collective",
+        "collective"
+      ],
+      "kind": "ASSOCIATION",
+      "revision": 1,
+      "source": "synthetic",
+      "x": {
+        "asof": "AS_KNOWN",
+        "available": "2026-01-01T00:00:00Z",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "scale": "equipo-encuentro",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "y": {
+        "asof": "AS_KNOWN",
+        "available": "2026-01-01T00:00:00Z",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "scale": "equipo-encuentro",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "DEF-01"
+      }
+    },
+    "sources": {
+      "x": {
+        "input": {
+          "candidate": {
+            "available": "2026-01-01T00:00:00Z",
+            "hypothesis": true,
+            "model": "MP-04",
+            "revision": 1,
+            "rows": [
+              {
+                "available": "2026-01-01T00:00:00Z",
+                "id": "x0",
+                "revision": 1,
+                "source": "synthetic",
+                "w": 1,
+                "x": 2
+              },
+              {
+                "available": "2026-01-01T00:00:00Z",
+                "id": "x1",
+                "revision": 1,
+                "source": "synthetic",
+                "w": 1,
+                "x": 4
+              },
+              {
+                "available": "2026-01-01T00:00:00Z",
+                "id": "x2",
+                "revision": 1,
+                "source": "synthetic",
+                "w": 2,
+                "x": 4
+              }
+            ],
+            "source": "synthetic"
+          },
+          "objective": {
+            "asof": "AS_KNOWN",
+            "available": "2026-01-01T00:00:00Z",
+            "contract": "1.0",
+            "cut": "2026-01-10T12:00:00Z",
+            "game": "M0",
+            "home": true,
+            "league": "L",
+            "mode": "original",
+            "period": "REG",
+            "rival": "B",
+            "scale": "equipo-encuentro",
+            "season": "S",
+            "start": "2026-01-10T18:00:00Z",
+            "team": "A",
+            "unit": "TEAM_MATCH",
+            "var": "OFF-01"
+          },
+          "policy": {
+            "synthetic": true
+          },
+          "source": {
+            "available": "2026-01-01T00:00:00Z",
+            "decision": "EMIT",
+            "estimand": "collective",
+            "fixture_id": "paired-x",
+            "kind": "fixture",
+            "model_id": "FIXTURE",
+            "revision": 1,
+            "scale": "eventos",
+            "source": "synthetic",
+            "state": "OBSERVED",
+            "value": "7/2",
+            "version": "1.0"
+          }
+        },
+        "kind": "MP"
+      },
+      "y": {
+        "input": {
+          "candidate": {
+            "available": "2026-01-01T00:00:00Z",
+            "hypothesis": true,
+            "model": "MP-04",
+            "revision": 1,
+            "rows": [
+              {
+                "available": "2026-01-01T00:00:00Z",
+                "id": "y0",
+                "revision": 1,
+                "source": "synthetic",
+                "w": 1,
+                "x": 1
+              },
+              {
+                "available": "2026-01-01T00:00:00Z",
+                "id": "y1",
+                "revision": 1,
+                "source": "synthetic",
+                "w": 1,
+                "x": 1
+              },
+              {
+                "available": "2026-01-01T00:00:00Z",
+                "id": "y2",
+                "revision": 1,
+                "source": "synthetic",
+                "w": 2,
+                "x": 3
+              }
+            ],
+            "source": "synthetic"
+          },
+          "objective": {
+            "asof": "AS_KNOWN",
+            "available": "2026-01-01T00:00:00Z",
+            "contract": "1.0",
+            "cut": "2026-01-10T12:00:00Z",
+            "game": "M0",
+            "home": true,
+            "league": "L",
+            "mode": "original",
+            "period": "REG",
+            "rival": "B",
+            "scale": "equipo-encuentro",
+            "season": "S",
+            "start": "2026-01-10T18:00:00Z",
+            "team": "A",
+            "unit": "TEAM_MATCH",
+            "var": "DEF-01"
+          },
+          "policy": {
+            "synthetic": true
+          },
+          "source": {
+            "available": "2026-01-01T00:00:00Z",
+            "decision": "EMIT",
+            "estimand": "collective",
+            "fixture_id": "paired-y",
+            "kind": "fixture",
+            "model_id": "FIXTURE",
+            "revision": 1,
+            "scale": "eventos",
+            "source": "synthetic",
+            "state": "OBSERVED",
+            "value": "2",
+            "version": "1.0"
+          }
+        },
+        "kind": "MP"
+      }
+    }
+  },
+  {
+    "candidate": {
+      "available": "2026-01-01T00:00:00Z",
+      "model": "MD-01",
+      "revision": 1,
+      "source": "synthetic"
+    },
+    "pair": {
+      "x": {
+        "asof": "AS_KNOWN",
+        "available": "2026-01-01T00:00:00Z",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "scale": "equipo-encuentro",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "y": {
+        "asof": "AS_KNOWN",
+        "available": "2026-01-01T00:00:00Z",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "scale": "equipo-encuentro",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "DEF-01"
+      }
+    },
+    "policy": {
+      "synthetic": true
+    },
+    "queries": [
+      {
+        "op": "and",
+        "x": {
+          "k": 4,
+          "op": "ge"
+        },
+        "y": {
+          "k": 3,
+          "op": "ge"
+        }
+      },
+      {
+        "op": "or",
+        "x": {
+          "k": 4,
+          "op": "ge"
+        },
+        "y": {
+          "k": 3,
+          "op": "ge"
+        }
+      },
+      {
+        "op": "conditional",
+        "x": {
+          "k": 4,
+          "op": "ge"
+        },
+        "y": {
+          "k": 3,
+          "op": "ge"
+        }
+      }
+    ],
+    "relation": {
+      "authorized": true,
+      "available": "2026-01-01T00:00:00Z",
+      "comparable": true,
+      "estimands": [
+        "collective",
+        "collective"
+      ],
+      "kind": "ASSOCIATION",
+      "revision": 1,
+      "source": "synthetic",
+      "x": {
+        "asof": "AS_KNOWN",
+        "available": "2026-01-01T00:00:00Z",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "scale": "equipo-encuentro",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "y": {
+        "asof": "AS_KNOWN",
+        "available": "2026-01-01T00:00:00Z",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "scale": "equipo-encuentro",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "DEF-01"
+      }
+    },
+    "sources": {
+      "x": {
+        "input": {
+          "candidate": {
+            "available": "2026-01-01T00:00:00Z",
+            "hypothesis": true,
+            "model": "MP-04",
+            "revision": 1,
+            "rows": [
+              {
+                "available": "2026-01-01T00:00:00Z",
+                "id": "x0",
+                "revision": 1,
+                "source": "synthetic",
+                "w": 1,
+                "x": 2
+              },
+              {
+                "available": "2026-01-01T00:00:00Z",
+                "id": "x1",
+                "revision": 1,
+                "source": "synthetic",
+                "w": 1,
+                "x": 4
+              },
+              {
+                "available": "2026-01-01T00:00:00Z",
+                "id": "x2",
+                "revision": 1,
+                "source": "synthetic",
+                "w": 2,
+                "x": 4
+              }
+            ],
+            "source": "synthetic"
+          },
+          "objective": {
+            "asof": "AS_KNOWN",
+            "available": "2026-01-01T00:00:00Z",
+            "contract": "1.0",
+            "cut": "2026-01-10T12:00:00Z",
+            "game": "M0",
+            "home": true,
+            "league": "L",
+            "mode": "original",
+            "period": "REG",
+            "rival": "B",
+            "scale": "equipo-encuentro",
+            "season": "S",
+            "start": "2026-01-10T18:00:00Z",
+            "team": "A",
+            "unit": "TEAM_MATCH",
+            "var": "OFF-01"
+          },
+          "policy": {
+            "synthetic": true
+          },
+          "source": {
+            "available": "2026-01-01T00:00:00Z",
+            "decision": "EMIT",
+            "estimand": "collective",
+            "fixture_id": "paired-x",
+            "kind": "fixture",
+            "model_id": "FIXTURE",
+            "revision": 1,
+            "scale": "eventos",
+            "source": "synthetic",
+            "state": "OBSERVED",
+            "value": "7/2",
+            "version": "1.0"
+          }
+        },
+        "kind": "MP"
+      },
+      "y": {
+        "input": {
+          "candidate": {
+            "available": "2026-01-01T00:00:00Z",
+            "hypothesis": true,
+            "model": "MP-04",
+            "revision": 1,
+            "rows": [
+              {
+                "available": "2026-01-01T00:00:00Z",
+                "id": "y0",
+                "revision": 1,
+                "source": "synthetic",
+                "w": 1,
+                "x": 1
+              },
+              {
+                "available": "2026-01-01T00:00:00Z",
+                "id": "y1",
+                "revision": 1,
+                "source": "synthetic",
+                "w": 1,
+                "x": 1
+              },
+              {
+                "available": "2026-01-01T00:00:00Z",
+                "id": "y2",
+                "revision": 1,
+                "source": "synthetic",
+                "w": 2,
+                "x": 3
+              }
+            ],
+            "source": "synthetic"
+          },
+          "objective": {
+            "asof": "AS_KNOWN",
+            "available": "2026-01-01T00:00:00Z",
+            "contract": "1.0",
+            "cut": "2026-01-10T12:00:00Z",
+            "game": "M0",
+            "home": true,
+            "league": "L",
+            "mode": "original",
+            "period": "REG",
+            "rival": "B",
+            "scale": "equipo-encuentro",
+            "season": "S",
+            "start": "2026-01-10T18:00:00Z",
+            "team": "A",
+            "unit": "TEAM_MATCH",
+            "var": "DEF-01"
+          },
+          "policy": {
+            "synthetic": true
+          },
+          "source": {
+            "available": "2026-01-01T00:00:00Z",
+            "decision": "EMIT",
+            "estimand": "collective",
+            "fixture_id": "paired-y",
+            "kind": "fixture",
+            "model_id": "FIXTURE",
+            "revision": 1,
+            "scale": "eventos",
+            "source": "synthetic",
+            "state": "OBSERVED",
+            "value": "2",
+            "version": "1.0"
+          }
+        },
+        "kind": "MP"
+      }
+    }
+  },
+  {
+    "candidate": {
+      "available": "2026-01-01T00:00:00Z",
+      "independence": {
+        "authorized": true,
+        "available": "2026-01-01T00:00:00Z",
+        "estimands": [
+          "collective",
+          "collective"
+        ],
+        "independent": true,
+        "revision": 1,
+        "source": "synthetic"
+      },
+      "model": "MD-03",
+      "revision": 1,
+      "source": "synthetic"
+    },
+    "pair": {
+      "x": {
+        "asof": "AS_KNOWN",
+        "available": "2026-01-01T00:00:00Z",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "scale": "equipo-encuentro",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "y": {
+        "asof": "AS_KNOWN",
+        "available": "2026-01-01T00:00:00Z",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "scale": "equipo-encuentro",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "DEF-01"
+      }
+    },
+    "policy": {
+      "synthetic": true
+    },
+    "queries": [
+      {
+        "op": "and",
+        "x": {
+          "k": 4,
+          "op": "ge"
+        },
+        "y": {
+          "k": 3,
+          "op": "ge"
+        }
+      },
+      {
+        "op": "or",
+        "x": {
+          "k": 4,
+          "op": "ge"
+        },
+        "y": {
+          "k": 3,
+          "op": "ge"
+        }
+      },
+      {
+        "op": "conditional",
+        "x": {
+          "k": 4,
+          "op": "ge"
+        },
+        "y": {
+          "k": 3,
+          "op": "ge"
+        }
+      }
+    ],
+    "relation": {
+      "authorized": true,
+      "available": "2026-01-01T00:00:00Z",
+      "comparable": true,
+      "estimands": [
+        "collective",
+        "collective"
+      ],
+      "kind": "ASSOCIATION",
+      "revision": 1,
+      "source": "synthetic",
+      "x": {
+        "asof": "AS_KNOWN",
+        "available": "2026-01-01T00:00:00Z",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "scale": "equipo-encuentro",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "y": {
+        "asof": "AS_KNOWN",
+        "available": "2026-01-01T00:00:00Z",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "scale": "equipo-encuentro",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "DEF-01"
+      }
+    },
+    "sources": {
+      "x": {
+        "input": {
+          "candidate": {
+            "available": "2026-01-01T00:00:00Z",
+            "hypothesis": true,
+            "model": "MP-04",
+            "revision": 1,
+            "rows": [
+              {
+                "available": "2026-01-01T00:00:00Z",
+                "id": "x0",
+                "revision": 1,
+                "source": "synthetic",
+                "w": 1,
+                "x": 2
+              },
+              {
+                "available": "2026-01-01T00:00:00Z",
+                "id": "x1",
+                "revision": 1,
+                "source": "synthetic",
+                "w": 1,
+                "x": 4
+              },
+              {
+                "available": "2026-01-01T00:00:00Z",
+                "id": "x2",
+                "revision": 1,
+                "source": "synthetic",
+                "w": 2,
+                "x": 4
+              }
+            ],
+            "source": "synthetic"
+          },
+          "objective": {
+            "asof": "AS_KNOWN",
+            "available": "2026-01-01T00:00:00Z",
+            "contract": "1.0",
+            "cut": "2026-01-10T12:00:00Z",
+            "game": "M0",
+            "home": true,
+            "league": "L",
+            "mode": "original",
+            "period": "REG",
+            "rival": "B",
+            "scale": "equipo-encuentro",
+            "season": "S",
+            "start": "2026-01-10T18:00:00Z",
+            "team": "A",
+            "unit": "TEAM_MATCH",
+            "var": "OFF-01"
+          },
+          "policy": {
+            "synthetic": true
+          },
+          "source": {
+            "available": "2026-01-01T00:00:00Z",
+            "decision": "EMIT",
+            "estimand": "collective",
+            "fixture_id": "paired-x",
+            "kind": "fixture",
+            "model_id": "FIXTURE",
+            "revision": 1,
+            "scale": "eventos",
+            "source": "synthetic",
+            "state": "OBSERVED",
+            "value": "7/2",
+            "version": "1.0"
+          }
+        },
+        "kind": "MP"
+      },
+      "y": {
+        "input": {
+          "candidate": {
+            "available": "2026-01-01T00:00:00Z",
+            "hypothesis": true,
+            "model": "MP-04",
+            "revision": 1,
+            "rows": [
+              {
+                "available": "2026-01-01T00:00:00Z",
+                "id": "y0",
+                "revision": 1,
+                "source": "synthetic",
+                "w": 1,
+                "x": 1
+              },
+              {
+                "available": "2026-01-01T00:00:00Z",
+                "id": "y1",
+                "revision": 1,
+                "source": "synthetic",
+                "w": 1,
+                "x": 1
+              },
+              {
+                "available": "2026-01-01T00:00:00Z",
+                "id": "y2",
+                "revision": 1,
+                "source": "synthetic",
+                "w": 2,
+                "x": 3
+              }
+            ],
+            "source": "synthetic"
+          },
+          "objective": {
+            "asof": "AS_KNOWN",
+            "available": "2026-01-01T00:00:00Z",
+            "contract": "1.0",
+            "cut": "2026-01-10T12:00:00Z",
+            "game": "M0",
+            "home": true,
+            "league": "L",
+            "mode": "original",
+            "period": "REG",
+            "rival": "B",
+            "scale": "equipo-encuentro",
+            "season": "S",
+            "start": "2026-01-10T18:00:00Z",
+            "team": "A",
+            "unit": "TEAM_MATCH",
+            "var": "DEF-01"
+          },
+          "policy": {
+            "synthetic": true
+          },
+          "source": {
+            "available": "2026-01-01T00:00:00Z",
+            "decision": "EMIT",
+            "estimand": "collective",
+            "fixture_id": "paired-y",
+            "kind": "fixture",
+            "model_id": "FIXTURE",
+            "revision": 1,
+            "scale": "eventos",
+            "source": "synthetic",
+            "state": "OBSERVED",
+            "value": "2",
+            "version": "1.0"
+          }
+        },
+        "kind": "MP"
+      }
+    }
+  },
+  {
+    "candidate": {
+      "available": "2026-01-01T00:00:00Z",
+      "model": "MD-01",
+      "revision": 1,
+      "source": "synthetic"
+    },
+    "pair": {
+      "x": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "player": "J1",
+        "regime": "S",
+        "rival": "B",
+        "role": "punta",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "PLAYER_MATCH",
+        "var": "OFF-01"
+      },
+      "y": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "player": "J1",
+        "regime": "S",
+        "rival": "B",
+        "role": "punta",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "PLAYER_MATCH",
+        "var": "DEF-01"
+      }
+    },
+    "policy": {
+      "synthetic": true
+    },
+    "queries": [
+      {
+        "op": "and",
+        "x": {
+          "k": 1,
+          "op": "ge"
+        },
+        "y": {
+          "k": 1,
+          "op": "ge"
+        }
+      },
+      {
+        "op": "or",
+        "x": {
+          "k": 1,
+          "op": "ge"
+        },
+        "y": {
+          "k": 1,
+          "op": "ge"
+        }
+      },
+      {
+        "op": "conditional",
+        "x": {
+          "k": 1,
+          "op": "ge"
+        },
+        "y": {
+          "k": 1,
+          "op": "ge"
+        }
+      }
+    ],
+    "relation": {
+      "authorized": true,
+      "available": "2026-01-01T00:00:00Z",
+      "comparable": true,
+      "estimands": [
+        "conditional",
+        "conditional"
+      ],
+      "kind": "ASSOCIATION",
+      "revision": 1,
+      "source": "synthetic",
+      "x": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "player": "J1",
+        "regime": "S",
+        "rival": "B",
+        "role": "punta",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "PLAYER_MATCH",
+        "var": "OFF-01"
+      },
+      "y": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "player": "J1",
+        "regime": "S",
+        "rival": "B",
+        "role": "punta",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "PLAYER_MATCH",
+        "var": "DEF-01"
+      }
+    },
+    "sources": {
+      "x": {
+        "input": {
+          "candidate": {
+            "available": "2026-01-01T00:00:00Z",
+            "hypothesis": true,
+            "model": "MP-01",
+            "revision": 1,
+            "source": "synthetic",
+            "structural": true
+          },
+          "objective": {
+            "asof": "AS_KNOWN",
+            "contract": "1.0",
+            "cut": "2026-01-10T12:00:00Z",
+            "game": "M0",
+            "home": true,
+            "league": "L",
+            "mode": "original",
+            "period": "REG",
+            "player": "J1",
+            "regime": "S",
+            "rival": "B",
+            "role": "punta",
+            "season": "S",
+            "start": "2026-01-10T18:00:00Z",
+            "team": "A",
+            "unit": "PLAYER_MATCH",
+            "var": "OFF-01"
+          },
+          "policy": {
+            "synthetic": true
+          },
+          "queries": [
+            {
+              "k": 0,
+              "op": "pmf"
+            },
+            {
+              "k": 2,
+              "op": "pmf"
+            },
+            {
+              "a": 1,
+              "b": 3,
+              "op": "range"
+            },
+            {
+              "a": 4,
+              "b": 8,
+              "op": "range"
+            }
+          ],
+          "source": {
+            "available": "2026-01-01T00:00:00Z",
+            "field": "projection",
+            "input": {
+              "context": {
+                "reference": {
+                  "alpha": 0.5,
+                  "available": "2026-01-01T00:00:00Z",
+                  "branches": {
+                    "C": {
+                      "frame": [
+                        "T2"
+                      ],
+                      "mirror": true,
+                      "rows": [
+                        {
+                          "against": "B",
+                          "available": "2026-01-02T18:00:00Z",
+                          "contract": "1.0",
+                          "end": "2026-01-02T18:00:00Z",
+                          "f1": "MATCH",
+                          "id": "T2",
+                          "league": "L",
+                          "meta_time": "2026-01-02T18:00:00Z",
+                          "mode": "original",
+                          "period": "REG",
+                          "producer": "D",
+                          "revision": 1,
+                          "season": "S",
+                          "source": "sint\u00e9tico",
+                          "stat": "eventos",
+                          "state": "OBSERVED",
+                          "unit": "TEAM_MATCH",
+                          "value": 14,
+                          "var": "OFF-01",
+                          "weight": 1
+                        }
+                      ]
+                    },
+                    "P": {
+                      "frame": [
+                        "T1"
+                      ],
+                      "mirror": false,
+                      "rows": [
+                        {
+                          "available": "2026-01-01T18:00:00Z",
+                          "contract": "1.0",
+                          "end": "2026-01-01T18:00:00Z",
+                          "f1": "MATCH",
+                          "id": "T1",
+                          "league": "L",
+                          "meta_time": "2026-01-01T18:00:00Z",
+                          "mode": "original",
+                          "period": "REG",
+                          "producer": "A",
+                          "revision": 1,
+                          "season": "S",
+                          "source": "sint\u00e9tico",
+                          "stat": "eventos",
+                          "state": "OBSERVED",
+                          "unit": "TEAM_MATCH",
+                          "value": 16,
+                          "var": "OFF-01",
+                          "weight": 1
+                        }
+                      ]
+                    },
+                    "b": {
+                      "frame": [
+                        "T3"
+                      ],
+                      "mirror": false,
+                      "rows": [
+                        {
+                          "available": "2026-01-03T18:00:00Z",
+                          "contract": "1.0",
+                          "end": "2026-01-03T18:00:00Z",
+                          "f1": "MATCH",
+                          "id": "T3",
+                          "league": "L",
+                          "meta_time": "2026-01-03T18:00:00Z",
+                          "mode": "original",
+                          "period": "REG",
+                          "producer": "C",
+                          "revision": 1,
+                          "season": "S",
+                          "source": "sint\u00e9tico",
+                          "stat": "eventos",
+                          "state": "OBSERVED",
+                          "unit": "TEAM_MATCH",
+                          "value": 12,
+                          "var": "OFF-01",
+                          "weight": 1
+                        }
+                      ]
+                    }
+                  },
+                  "contract": "1.0",
+                  "cut": "2026-01-10T12:00:00Z",
+                  "game": "M0",
+                  "league": "L",
+                  "mode": "original",
+                  "model": "CM-02",
+                  "period": "REG",
+                  "regime": "S",
+                  "revision": 1,
+                  "role": "punta",
+                  "scale": "eventos",
+                  "season": "S",
+                  "source": "synthetic",
+                  "team": "A",
+                  "var": "OFF-01"
+                },
+                "scenarios": {
+                  "available": "2026-01-01T00:00:00Z",
+                  "complete": true,
+                  "exclusive": true,
+                  "horizon": 90,
+                  "items": [
+                    {
+                      "available": "2026-01-01T00:00:00Z",
+                      "constant": true,
+                      "conv": "nominal",
+                      "id": "S",
+                      "p": 0.6,
+                      "rate": 3.6,
+                      "revision": 1,
+                      "role": "punta",
+                      "source": "synthetic",
+                      "t": 75,
+                      "unit": "min",
+                      "z": "S"
+                    },
+                    {
+                      "available": "2026-01-01T00:00:00Z",
+                      "constant": true,
+                      "conv": "nominal",
+                      "id": "B",
+                      "p": 0.3,
+                      "rate": 1.8,
+                      "revision": 1,
+                      "role": "punta",
+                      "source": "synthetic",
+                      "t": 15,
+                      "unit": "min",
+                      "z": "B"
+                    },
+                    {
+                      "available": "2026-01-01T00:00:00Z",
+                      "constant": true,
+                      "conv": "nominal",
+                      "id": "U",
+                      "p": 0.1,
+                      "rate": null,
+                      "revision": 1,
+                      "role": "punta",
+                      "source": "synthetic",
+                      "t": 0,
+                      "unit": "min",
+                      "z": "U"
+                    }
+                  ],
+                  "revision": 1,
+                  "source": "synthetic",
+                  "structural": true
+                }
+              },
+              "exposure": {
+                "available": "2026-01-01T00:00:00Z",
+                "constant": true,
+                "conv": "nominal",
+                "horizon": 90,
+                "minutes": 60,
+                "period": "REG",
+                "revision": 1,
+                "role": "punta",
+                "source": "synthetic",
+                "unit": "min"
+              },
+              "objective": {
+                "asof": "AS_KNOWN",
+                "contract": "1.0",
+                "cut": "2026-01-10T12:00:00Z",
+                "game": "M0",
+                "home": true,
+                "league": "L",
+                "mode": "original",
+                "period": "REG",
+                "player": "J1",
+                "regime": "S",
+                "rival": "B",
+                "role": "punta",
+                "season": "S",
+                "start": "2026-01-10T18:00:00Z",
+                "team": "A",
+                "unit": "PLAYER_MATCH",
+                "var": "OFF-01"
+              },
+              "policy": {
+                "minimum": 1
+              },
+              "sample": {
+                "available": "2026-01-01T00:00:00Z",
+                "frame": [
+                  "M1",
+                  "M2",
+                  "M3",
+                  "M4"
+                ],
+                "rows": [
+                  {
+                    "available": "2026-01-01T18:00:00Z",
+                    "contract": "1.0",
+                    "conv": "nominal",
+                    "end": "2026-01-01T18:00:00Z",
+                    "id": "M1",
+                    "league": "L",
+                    "meta_time": "2026-01-01T18:00:00Z",
+                    "mode": "original",
+                    "partition": true,
+                    "period": "REG",
+                    "player": "J1",
+                    "precision": "exact",
+                    "revision": 1,
+                    "role": "punta",
+                    "season": "S",
+                    "source": "synthetic",
+                    "state": "OBSERVED",
+                    "t": 60,
+                    "team": "A",
+                    "time_unit": "min",
+                    "total": 10,
+                    "total_available": "2026-01-01T18:00:00Z",
+                    "unit": "PLAYER_MATCH",
+                    "var": "OFF-01",
+                    "w": 1,
+                    "x": 2,
+                    "z": "S"
+                  },
+                  {
+                    "available": "2026-01-02T18:00:00Z",
+                    "contract": "1.0",
+                    "conv": "nominal",
+                    "end": "2026-01-02T18:00:00Z",
+                    "id": "M2",
+                    "league": "L",
+                    "meta_time": "2026-01-02T18:00:00Z",
+                    "mode": "original",
+                    "partition": true,
+                    "period": "REG",
+                    "player": "J1",
+                    "precision": "exact",
+                    "revision": 1,
+                    "role": "punta",
+                    "season": "S",
+                    "source": "synthetic",
+                    "state": "OBSERVED",
+                    "t": 90,
+                    "team": "A",
+                    "time_unit": "min",
+                    "total": 20,
+                    "total_available": "2026-01-02T18:00:00Z",
+                    "unit": "PLAYER_MATCH",
+                    "var": "OFF-01",
+                    "w": 2,
+                    "x": 4,
+                    "z": "S"
+                  },
+                  {
+                    "available": "2026-01-03T18:00:00Z",
+                    "contract": "1.0",
+                    "conv": "nominal",
+                    "end": "2026-01-03T18:00:00Z",
+                    "id": "M3",
+                    "league": "L",
+                    "meta_time": "2026-01-03T18:00:00Z",
+                    "mode": "original",
+                    "partition": true,
+                    "period": "REG",
+                    "player": "J1",
+                    "precision": "exact",
+                    "revision": 1,
+                    "role": "punta",
+                    "season": "S",
+                    "source": "synthetic",
+                    "state": "ZERO",
+                    "t": 0,
+                    "team": "A",
+                    "time_unit": "min",
+                    "total": 0,
+                    "total_available": "2026-01-03T18:00:00Z",
+                    "unit": "PLAYER_MATCH",
+                    "var": "OFF-01",
+                    "w": 1,
+                    "x": 0,
+                    "z": "U"
+                  },
+                  {
+                    "available": "2026-01-04T18:00:00Z",
+                    "contract": "1.0",
+                    "conv": "nominal",
+                    "end": "2026-01-04T18:00:00Z",
+                    "id": "M4",
+                    "league": "L",
+                    "meta_time": "2026-01-04T18:00:00Z",
+                    "mode": "original",
+                    "partition": true,
+                    "period": "REG",
+                    "player": "J1",
+                    "precision": "exact",
+                    "revision": 1,
+                    "role": "punta",
+                    "season": "S",
+                    "source": "synthetic",
+                    "state": "NULL",
+                    "t": null,
+                    "team": "A",
+                    "time_unit": "min",
+                    "total": null,
+                    "total_available": "2026-01-04T18:00:00Z",
+                    "unit": "PLAYER_MATCH",
+                    "var": "OFF-01",
+                    "w": 1,
+                    "x": null,
+                    "z": "Q"
+                  }
+                ]
+              }
+            },
+            "kind": "MI",
+            "revision": 1,
+            "source": "synthetic"
+          }
+        },
+        "kind": "MP"
+      },
+      "y": {
+        "input": {
+          "candidate": {
+            "available": "2026-01-01T00:00:00Z",
+            "hypothesis": true,
+            "model": "MP-01",
+            "revision": 1,
+            "source": "synthetic"
+          },
+          "objective": {
+            "asof": "AS_KNOWN",
+            "contract": "1.0",
+            "cut": "2026-01-10T12:00:00Z",
+            "game": "M0",
+            "home": true,
+            "league": "L",
+            "mode": "original",
+            "period": "REG",
+            "player": "J1",
+            "regime": "S",
+            "rival": "B",
+            "role": "punta",
+            "season": "S",
+            "start": "2026-01-10T18:00:00Z",
+            "team": "A",
+            "unit": "PLAYER_MATCH",
+            "var": "DEF-01"
+          },
+          "policy": {
+            "synthetic": true
+          },
+          "source": {
+            "available": "2026-01-01T00:00:00Z",
+            "decision": "EMIT",
+            "estimand": "conditional",
+            "fixture_id": "FD",
+            "kind": "fixture",
+            "model_id": "FIXTURE",
+            "revision": 1,
+            "scale": "eventos",
+            "source": "synthetic",
+            "state": "OBSERVED",
+            "value": 1,
+            "version": "1.0"
+          }
+        },
+        "kind": "MP"
+      }
+    }
+  },
+  {
+    "candidate": {
+      "available": "2026-01-01T00:00:00Z",
+      "model": "MD-03",
+      "revision": 1,
+      "source": "synthetic"
+    },
+    "pair": {
+      "x": {
+        "asof": "AS_KNOWN",
+        "available": "2026-01-01T00:00:00Z",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "scale": "equipo-encuentro",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "y": {
+        "asof": "AS_KNOWN",
+        "available": "2026-01-01T00:00:00Z",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "scale": "equipo-encuentro",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "DEF-01"
+      }
+    },
+    "policy": {
+      "synthetic": true
+    },
+    "queries": [
+      {
+        "op": "and",
+        "x": {
+          "k": 1,
+          "op": "ge"
+        },
+        "y": {
+          "k": 1,
+          "op": "ge"
+        }
+      },
+      {
+        "op": "or",
+        "x": {
+          "k": 1,
+          "op": "ge"
+        },
+        "y": {
+          "k": 1,
+          "op": "ge"
+        }
+      },
+      {
+        "op": "conditional",
+        "x": {
+          "k": 1,
+          "op": "ge"
+        },
+        "y": {
+          "k": 1,
+          "op": "ge"
+        }
+      }
+    ],
+    "relation": {
+      "authorized": true,
+      "available": "2026-01-01T00:00:00Z",
+      "comparable": true,
+      "estimands": [
+        "collective",
+        "collective"
+      ],
+      "kind": "ASSOCIATION",
+      "revision": 1,
+      "source": "synthetic",
+      "x": {
+        "asof": "AS_KNOWN",
+        "available": "2026-01-01T00:00:00Z",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "scale": "equipo-encuentro",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "y": {
+        "asof": "AS_KNOWN",
+        "available": "2026-01-01T00:00:00Z",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "scale": "equipo-encuentro",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "DEF-01"
+      }
+    },
+    "sources": {
+      "x": {
+        "input": {
+          "candidate": {
+            "available": "2026-01-01T00:00:00Z",
+            "fixed": true,
+            "hypothesis": true,
+            "model": "MP-03",
+            "n": 1,
+            "p": "3/4",
+            "revision": 1,
+            "source": "synthetic"
+          },
+          "objective": {
+            "asof": "AS_KNOWN",
+            "available": "2026-01-01T00:00:00Z",
+            "contract": "1.0",
+            "cut": "2026-01-10T12:00:00Z",
+            "game": "M0",
+            "home": true,
+            "league": "L",
+            "mode": "original",
+            "period": "REG",
+            "rival": "B",
+            "scale": "equipo-encuentro",
+            "season": "S",
+            "start": "2026-01-10T18:00:00Z",
+            "team": "A",
+            "unit": "TEAM_MATCH",
+            "var": "OFF-01"
+          },
+          "policy": {
+            "synthetic": true
+          },
+          "source": {
+            "available": "2026-01-01T00:00:00Z",
+            "decision": "EMIT",
+            "estimand": "collective",
+            "fixture_id": "FD",
+            "kind": "fixture",
+            "model_id": "FIXTURE",
+            "revision": 1,
+            "scale": "eventos",
+            "source": "synthetic",
+            "state": "OBSERVED",
+            "value": "3/4",
+            "version": "1.0"
+          }
+        },
+        "kind": "MP"
+      },
+      "y": {
+        "input": {
+          "candidate": {
+            "available": "2026-01-01T00:00:00Z",
+            "fixed": true,
+            "hypothesis": true,
+            "model": "MP-03",
+            "n": 1,
+            "p": "1/2",
+            "revision": 1,
+            "source": "synthetic"
+          },
+          "objective": {
+            "asof": "AS_KNOWN",
+            "available": "2026-01-01T00:00:00Z",
+            "contract": "1.0",
+            "cut": "2026-01-10T12:00:00Z",
+            "game": "M0",
+            "home": true,
+            "league": "L",
+            "mode": "original",
+            "period": "REG",
+            "rival": "B",
+            "scale": "equipo-encuentro",
+            "season": "S",
+            "start": "2026-01-10T18:00:00Z",
+            "team": "A",
+            "unit": "TEAM_MATCH",
+            "var": "DEF-01"
+          },
+          "policy": {
+            "synthetic": true
+          },
+          "source": {
+            "available": "2026-01-01T00:00:00Z",
+            "decision": "EMIT",
+            "estimand": "collective",
+            "fixture_id": "FD",
+            "kind": "fixture",
+            "model_id": "FIXTURE",
+            "revision": 1,
+            "scale": "eventos",
+            "source": "synthetic",
+            "state": "OBSERVED",
+            "value": "1/2",
+            "version": "1.0"
+          }
+        },
+        "kind": "MP"
+      }
+    }
+  }
+]

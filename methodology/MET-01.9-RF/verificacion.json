@@ -1,0 +1,11 @@
+{
+  "contracts": 64,
+  "hash": "dd74f2ba49d0e5002097fc8d1a7bc4d20a6a7e57683c7c80e1180b33c075938a",
+  "integrations": 15,
+  "mandatory": 8,
+  "mutations_historical": 4,
+  "mutations_new": 2,
+  "protected": 2522,
+  "regressions": 76,
+  "rf": 46
+}

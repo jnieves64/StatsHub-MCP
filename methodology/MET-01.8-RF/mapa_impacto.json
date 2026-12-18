@@ -1,0 +1,6 @@
+{
+  "R01": "NB2 log mass and tail error; all 62 queries; historical M4",
+  "R02": "source, proof, basis, empirical row; historical M2",
+  "R03": "mixture and decisions; all 62; historical M3; 15 integration controls",
+  "nonaffected": "CM/MI and dependencies, catalog classification, 722 documentary only; M1 domain logic unchanged"
+}

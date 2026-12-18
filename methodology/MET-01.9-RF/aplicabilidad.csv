@@ -1,0 +1,65 @@
+variable,version,nature,unit,profile,TEAM_MATCH,PLAYER_MATCH,CT05,condition
+OFF-01,1.0,conteo,eventos,"T03,T04",CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+OFF-02,1.0,conteo,eventos,no descriptor in scope,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+OFF-03,1.0,conteo,eventos,no descriptor in scope,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+OFF-04,1.0,conteo,eventos,no descriptor in scope,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+OFF-05,1.0,conteo,eventos,T04,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+OFF-06,1.0,conteo,eventos,no descriptor in scope,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+OFF-07,1.0,conteo,eventos,no descriptor in scope,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+OFF-08,1.0,conteo,eventos,no descriptor in scope,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+OFF-09,1.0,conteo,eventos,no descriptor in scope,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+OFF-10,1.0,conteo,eventos,no descriptor in scope,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+OFF-11,1.0,modelo,eventos esperados,no descriptor in scope,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,Context or descriptive only; no count adjustment
+OFF-12,1.0,modelo,eventos esperados,no descriptor in scope,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,Context or descriptive only; no count adjustment
+DIS-01,1.0,conteo,eventos,"T02,T03",CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+DIS-02,1.0,conteo,eventos,T02,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+DIS-03,1.0,conteo,eventos,no descriptor in scope,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+DIS-04,1.0,proporción,fracción,T02 derived through DIS-02/DIS-01,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,Context or descriptive only; no count adjustment
+DIS-05,1.0,conteo,eventos,no descriptor in scope,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+DIS-06,1.0,conteo,eventos,no descriptor in scope,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+DIS-07,1.0,proporción,fracción,T01,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,Context or descriptive only; no count adjustment
+DIS-08,1.0,conteo,eventos,no descriptor in scope,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+DIS-09,1.0,conteo,eventos,no descriptor in scope,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+DIS-10,1.0,conteo,eventos,no descriptor in scope,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+DEF-01,1.0,conteo,eventos,no descriptor in scope,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+DEF-02,1.0,conteo,eventos,no descriptor in scope,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+DEF-03,1.0,conteo,eventos,no descriptor in scope,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+DEF-04,1.0,conteo,eventos,no descriptor in scope,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+DEF-05,1.0,conteo,eventos,no descriptor in scope,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+DEF-06,1.0,conteo,eventos,no descriptor in scope,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+DEF-07,1.0,conteo,eventos,T05,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+DEF-08,1.0,conteo,eventos,no descriptor in scope,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+DEF-09,1.0,conteo,eventos,T05,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+DEF-10,1.0,conteo,eventos,no descriptor in scope,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+DCP-01,1.0,conteo,eventos,no descriptor in scope,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+DCP-02,1.0,conteo,eventos,no descriptor in scope,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+DCP-03,1.0,conteo,eventos,no descriptor in scope,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+DCP-04,1.0,conteo,eventos,no descriptor in scope,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+DCP-05,1.0,conteo,eventos,no descriptor in scope,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+DCP-06,1.0,conteo,eventos,no descriptor in scope,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+DCP-07,1.0,conteo,eventos,no descriptor in scope,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+DCP-08,1.0,conteo,eventos,no descriptor in scope,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+GK-01,1.0,conteo,eventos,no descriptor in scope,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+GK-02,1.0,conteo,eventos,no descriptor in scope,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+GK-03,1.0,conteo,eventos,no descriptor in scope,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+GK-04,1.0,conteo,eventos,no descriptor in scope,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+GK-05,1.0,conteo,eventos,no descriptor in scope,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+GK-06,1.0,proporción,fracción,no descriptor in scope,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,Context or descriptive only; no count adjustment
+TER-01,1.0,conteo,eventos,no descriptor in scope,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+TER-02,1.0,conteo,eventos,no descriptor in scope,CONDITIONAL,NOT_APPLICABLE,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+TER-03,1.0,conteo,eventos,no descriptor in scope,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+TER-04,1.0,conteo,eventos,no descriptor in scope,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+TER-05,1.0,conteo,eventos,no descriptor in scope,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+TER-06,1.0,conteo,eventos,no descriptor in scope,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+TER-07,1.0,conteo,eventos,no descriptor in scope,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+TER-08,1.0,conteo,eventos,no descriptor in scope,CONDITIONAL,CONDITIONAL,MP01/02 only when CT04 valid and support compatible,"Authentic compatible expectation, independent accredited effect, domain/support"
+EXP-01,1.0,duración,minutos,no descriptor in scope,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,Context or descriptive only; no count adjustment
+EXP-02,1.0,binaria,indicador,no descriptor in scope,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,Context or descriptive only; no count adjustment
+EXP-03,1.0,binaria,indicador,no descriptor in scope,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,Context or descriptive only; no count adjustment
+EXP-04,1.0,categoría,etiqueta,no descriptor in scope,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,Context or descriptive only; no count adjustment
+EXP-05,1.0,categoría,etiqueta,no descriptor in scope,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,Context or descriptive only; no count adjustment
+EXP-06,1.0,instante,minuto de reloj declarado,no descriptor in scope,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,Context or descriptive only; no count adjustment
+EXP-07,1.0,instante,minuto de reloj declarado,no descriptor in scope,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,Context or descriptive only; no count adjustment
+EXP-08,1.0,binaria,indicador,no descriptor in scope,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,Context or descriptive only; no count adjustment
+EXP-09,1.0,binaria,indicador,no descriptor in scope,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,Context or descriptive only; no count adjustment
+EXP-10,1.0,binaria,indicador,no descriptor in scope,NOT_APPLICABLE,NOT_APPLICABLE,NOT_APPLICABLE,Context or descriptive only; no count adjustment

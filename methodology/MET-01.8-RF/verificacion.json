@@ -1,0 +1,26 @@
+{
+  "groups": {
+    "boundary": {
+      "pass_count": 8,
+      "total": 8
+    },
+    "literal": {
+      "pass_count": 52,
+      "total": 62
+    },
+    "rf": {
+      "pass_count": 19,
+      "total": 19
+    },
+    "successors": {
+      "pass_count": 14,
+      "total": 14
+    }
+  },
+  "hash": "1e91d4c8f80ecff43efdadc3a76b5f4b678e30f0b958f05f2b9ad7041879cead",
+  "integrations": 15,
+  "intervals": 66,
+  "mutations": 6,
+  "protected": 2289,
+  "relationships": 320
+}

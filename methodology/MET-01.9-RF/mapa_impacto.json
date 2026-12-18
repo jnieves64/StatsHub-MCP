@@ -1,0 +1,5 @@
+{
+  "historical": "722 documentary only; no full previous campaigns",
+  "routes": "CT01-05, CM02, MI projection, MP01/02, actual CLI, facade/cache, four semantic mutations",
+  "tolerance": "exact rational; probability abs/rel 1e-10; MP interval also checked"
+}

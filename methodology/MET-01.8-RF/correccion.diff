@@ -1,0 +1,265 @@
+--- EXP-01/probabilistico.py
++++ RF/probabilistico.py
+@@ -8,7 +8,7 @@
+ rf=mi.rf
+ BAD,INC,NA='INVALID','INCOMPLETE','NOT_APPLICABLE'
+ STAT=(BAD,INC,NA)
+-KEYS=('team','rival','game','player','league','season','var','period','unit','mode','contract','role','regime','home','cut','asof')
++KEYS=('team','rival','game','player','league','season','var','period','unit','mode','contract','role','regime','home','cut','asof','start')
+ def canonical(x):
+  return json.dumps(mi.clean(x),sort_keys=True,ensure_ascii=True,separators=(',',':'),allow_nan=False)
+ def uid(x):return hashlib.sha256(canonical(x).encode()).hexdigest()
+@@ -23,11 +23,28 @@
+  v=num(x);need(v>=0);return v
+ def integer(x):
+  need(type(x)==int);return x
+-def proof(q,o):
+- need(isinstance(q,dict))
++def same_context_value(key,a,b):
++ if key in ('start','cut'):return rf.m.utc(a)==rf.m.utc(b)
++ return a==b
++def check_context(q,o,historical=False):
++ keys=KEYS
++ if historical:
++  keys=tuple(k for k in keys if k not in ('game','start','home','rival','cut'))
++  if 'game' in q:need(isinstance(q['game'],str) and q['game'] and q['game']!=o['game'])
++ c=rf.cat[o['var']]
++ need(all(k in o and same_context_value(k,q[k],o[k]) for k in keys if k in q and k!='unit'))
++ if 'unit' in q:need(q['unit'] in (o['unit'],c['unidad']))
++ if 'scale' in q:need(q['scale'] in (c['unidad'],'equipo-encuentro' if o['unit']=='TEAM_MATCH' else 'jugador-encuentro'))
++ if 'contract_version' in q:need(q['contract_version']==o['contract'])
++ for k in ('nature','naturaleza'):
++  if k in q:need(q[k]==c['naturaleza'])
++def check_available(q,o):
+  need(q.get('available') is not None,INC)
+  status=mi.when(q['available'],o['cut']);need(not status,status)
+- need(all(k in o and o[k]==q[k] for k in KEYS if k in q))
++def proof(q,o,historical=False):
++ need(isinstance(q,dict))
++ check_available(q,o)
++ check_context(q,o,historical)
+  need(q.get('source') and q.get('revision') is not None,INC)
+  need(type(q['revision']) in (int,str) and bool(q['revision']))
+ def objective(o):
+@@ -62,23 +79,33 @@
+   item=q
+  elif kind=='CM':
+   args=q['input'];target=args['o']
+-  need(all(target.get(k)==o[k] for k in KEYS if k in o))
++  need(all(same_context_value(k,target.get(k),o[k]) for k in KEYS if k in o))
++  need(target.get('scale')=='equipo-encuentro')
+   out=rf.direct(**args);need(isinstance(out,dict),out if isinstance(out,str) else BAD)
+   item=next(r for r in out['results'] if r['model_id']==q['model_id'])
+  elif kind=='MI':
+-  args=q['input'];need(args['objective']==o)
++  args=q['input'];target=args['objective'];need(set(target)==set(o) and all(same_context_value(k,target[k],o[k]) for k in o))
+   need(q.get('field') in ('history','projection','contribution','adjusted','regularized','scenario','conditional','blend'),NA)
+   out=mi.estimate_individual(**args);item=out['results'][q['field']]
+  else:raise Rejection(INC)
+  need(item.get('state') in ('OBSERVED','ZERO'),item.get('state') if item.get('state') in STAT else INC)
+- need(item.get('unit',item.get('scale'))==c['unidad'])
++ if kind=='fixture':
++  need(c['unidad'] in (item.get('unit'),item.get('scale')))
++ else:
++  need(item.get('unit')==c['unidad'])
++  if 'scale' in item:need(item['scale']==('equipo-encuentro' if o['unit']=='TEAM_MATCH' else 'jugador-encuentro'))
++  if 'state' in q:need(q['state']==item['state'])
++
+  d=item.get('decision');d=d[0] if isinstance(d,list) else d
+  need(d in ('EMIT','ABSTAIN'))
++ if 'decision' in q:
++  need(q['decision'] in ('EMIT','ABSTAIN'))
++  if q['decision']=='ABSTAIN':d='ABSTAIN'
+  need(item.get('value') is not None,INC)
+  value=nonnegative(item['value'])
+  need((value==0)==(item['state']=='ZERO'))
+  return value,d,dict(kind=kind,record=item,producer=out,accreditation=q)
+-def distribution(o,c,q,mu,prop):
++def distribution(o,c,q,mu,prop,linked=False):
+  proof(q,o);model=q['model'];need(q.get('hypothesis') is True,INC)
+  bound=q.get('bound')
+  if bound is not None:need(integer(bound)>=0)
+@@ -99,6 +126,7 @@
+   if prop:
+    need(n>0,NA)
+    basis=q.get('basis');need(isinstance(basis,dict),INC)
++   check_available(basis,o);check_context(basis,o)
+    expected=('GK-01','GK-03') if o['var']=='GK-06' else ('DIS-02','DIS-01')
+    need(basis.get('eligible') is True and all(basis.get(k) for k in ('numerator','denominator')),INC)
+    need((basis['numerator'],basis['denominator'])==expected)
+@@ -112,9 +140,17 @@
+   rows=q.get('rows');need(isinstance(rows,list),INC);mass={};ids=set();excluded=[]
+   for row in rows:
+    need(isinstance(row,dict))
+-   if mi.when(row.get('available'),o['cut'])==INC and row.get('available'):
++   # Exclude an unequivocally future revision or historical encounter before
++   # inspecting values, weights, identities or unit metadata.
++   if row.get('available') and mi.when(row['available'],o['cut'])==INC:
+     excluded.append(row.get('id'));continue
+-   proof(row,o);need(row.get('id') and row['id'] not in ids);ids.add(row['id'])
++   if row.get('end') is not None:
++    if rf.m.utc(row['end'])>=rf.m.utc(o['cut']):
++     excluded.append(row.get('id'));continue
++   elif row.get('source')!='synthetic':raise Rejection(INC)
++   proof(row,o,historical=True)
++   if row.get('end') is not None:need(rf.m.utc(row['end'])<=rf.m.utc(row['available']))
++   need(row.get('id') and row['id'] not in ids);ids.add(row['id'])
+    w=nonnegative(row.get('w'));x=integer(row.get('x'));need(x>=0)
+    if w:mass[x]=mass.get(x,F(0))+w
+   total=sum(mass.values());need(total>0,INC)
+@@ -128,21 +164,43 @@
+   generic=q.get('combination_authorized') is True
+   need(participation or generic,INC)
+   if generic:need(not q.get('conditional'))
++  else:need(o['unit']=='PLAYER_MATCH')
+   ids=[p.get('id') for p in parts];need(all(ids) and len(set(ids))==len(ids))
+   weights=[nonnegative(p.get('weight')) for p in parts];need(sum(weights)==1)
+-  mixture=[];pa=F(0);active=[]
++  mixture=[];pa=F(0);active=[];abstentions=[]
+   for part,w in zip(parts,weights):
+    if not w:continue
+    proof(part,o);z=part.get('z')
+    if generic:
++    need(z is None)
+     need(part.get('estimand')==q.get('estimand') and bool(q.get('estimand')),INC);z='S'
+-   need(z!='Q' and z is not None,INC);need(z in ('S','B','U','N'))
++   else:
++    need(z!='Q' and z is not None,INC);need(z in ('S','B','U','N'))
++    if 'estimand' in part:need(part['estimand'] in ('conditional','appearance'))
++    elif not linked:raise Rejection(INC)
++   if not linked:
++    need(part.get('scale') is not None,INC)
++   state=part.get('state')
++   if state is None and linked:
++    state='ZERO' if z in ('U','N') or (part.get('mean') is not None and num(part['mean'])==0) else 'OBSERVED'
++   if not (prop and z in ('U','N') and state==NA):
++    need(state in ('OBSERVED','ZERO'),state if state in STAT else INC if state is None else BAD)
++   decision=part.get('decision','EMIT' if linked else None)
++   need(decision in ('EMIT','ABSTAIN'),INC if decision is None else BAD)
++   if decision=='ABSTAIN':abstentions.append(part['id'])
+    if z in ('U','N'):
++    if prop:
++     need(part.get('mean') is None)
++     need(state in (NA,'ZERO'))
++     if q.get('conditional'):continue
++     raise Rejection(NA)
++    need(state=='ZERO' and (part.get('mean') is None or num(part['mean'])==0))
+     if q.get('conditional'):continue
+     need(not prop,NA);need(q.get('structural') is True,INC)
+     child=dict(model='MP-01',mean=F(0),variance=F(0),prop=False,parameters={'mu':F(0)},support=[0,0])
+    else:
+     pa+=w;need(part.get('mean') is not None,INC)
++    need((num(part['mean'])==0)==(state=='ZERO'))
+     need(part.get('model') in ('MP-01','MP-02','MP-03','MP-04'))
+     applicable(o,c,part['model'])
+     child=distribution(o,c,part,nonnegative(part['mean']),prop)
+@@ -151,7 +209,7 @@
+   need(sum(w*x['mean'] for w,x in mixture)==mu)
+   highs=[x['support'][1] for _,x in mixture];high=None if None in highs else max(highs)
+   need(bound is None or high is not None and high<=bound,NA)
+-  d.update(variance=sum(w*(x['variance']+(x['mean']-mu)**2) for w,x in mixture),parameters={'components':mixture,'appearance':pa,'active':active},support=[0,high])
++  d.update(variance=sum(w*(x['variance']+(x['mean']-mu)**2) for w,x in mixture),parameters={'components':mixture,'appearance':pa,'active':active,'abstentions':abstentions},support=[0,high])
+  if mu==0 and not prop:d['support']=[0,0]
+  return d
+ 
+@@ -184,13 +242,32 @@
+  if hi is not None and hi<lo:return D(0),D(0)
+  mu=decimal(p['mu'])
+  if not mu:return (D(1) if lo==0 else D(0)),D(0)
++ relative_error=D(0)
+  if d['model']=='MP-01':
+   mass=(-mu).exp()
+   def ratio(k):return mu/D(k+1)
+   def bound_ratio(k):return ratio(k)
+  else:
+-  r=decimal(p['r']);success=r/(r+mu);failure=mu/(r+mu)
+-  mass=(r*success.ln()).exp()
++  r=decimal(p['r']);x=mu/r;failure=mu/(r+mu)
++  if x<=D('0.125'):
++   # r*log(1+x) = mu*(1 - x/2 + x**2/3 - ...).
++   # Scaling by mu before accumulation avoids cancellation even for r=1e100.
++   term=D(1);series=term;j=1
++   while True:
++    term=-term*x*D(j)/D(j+1);j+=1
++    budget[0]-=1;need(budget[0]>=0,INC)
++    if abs(term)<=D('1e-83'):break
++    series+=term
++   log_mass=-mu*series
++   log_error=abs(mu)*(abs(term)+D('1e-80'))
++  else:
++   log_mass=-r*(1+x).ln()
++   log_error=abs(log_mass)*D('1e-80')
++  # Account for the absolute log error after exponentiation. A large
++  # amplification cannot be certified at the active precision.
++  need(log_error<D('0.01'),INC)
++  relative_error=2*log_error
++  mass=log_mass.exp()
+   def ratio(k):return (D(k)+r)/D(k+1)*failure
+   def bound_ratio(k):return max(failure,ratio(k))
+  need(mass>0,INC)
+@@ -200,12 +277,12 @@
+   if k>=lo:total+=mass
+   if hi is not None and k>=hi:break
+   if hi is None and k>=lo:
+-   rr=bound_ratio(k)
++   rr=bound_ratio(k)*(1+D('1e-80'))
+    if rr<1:
+     tail=mass*rr/(1-rr)
+     if tail<=min(tol/10,total*D('1e-12')):break
+   mass*=ratio(k);need(mass>0,INC);k+=1
+- return total,tail
++ return total,tail+(abs(total)+tail)*(relative_error+D(k+1)*D('1e-80'))
+ def query(d,q,decision):
+  try:
+   need(isinstance(q,dict));budget=q.get('budget',20000);need(integer(budget)>0)
+@@ -218,7 +295,8 @@
+    # Conservative decimal arithmetic allowance for the supported operation budget.
+    err+=abs(v)*D('1e-75')
+    need(err<=decimal(tol) and 0<=v<=1+err,INC)
+-   if v>1:v=D(1)
++   if v>1:
++    err+=v-1;v=D(1)
+    val=float(v);need(math.isfinite(val) and (val!=0 or v==0),INC)
+    rounding=abs(D.from_float(val)-v);err+=rounding
+    need(err<=decimal(tol),INC)
+@@ -245,7 +323,8 @@
+     result.update(table=rows,omitted=float(1-v),operations=budget-remaining[0])
+    return result
+  except Rejection as e:return rejected(str(e))|{'query':q}
+- except (TypeError,ValueError,KeyError,ArithmeticError,AttributeError,DecimalException):return rejected(BAD)|{'query':q}
++ except (DecimalException,OverflowError):return rejected(INC)|{'query':q}
++ except (TypeError,ValueError,KeyError,ArithmeticError,AttributeError):return rejected(BAD)|{'query':q}
+ def rejected(status):
+  return dict(state=status,value=None,decision='ABSTAIN',cause=status)
+ def construct(objective_data,source_data,candidate,policy=None,queries=()):
+@@ -254,6 +333,7 @@
+   o=objective_data;c=objective(o)
+   need(isinstance(candidate,dict));model=candidate.get('model');prop=applicable(o,c,model)
+   if policy is not None:need(isinstance(policy,dict) and type(policy.get('synthetic')) is bool)
++  proof(candidate,o)
+   mu,decision,origin=source(source_data,o,c)
+   if model=='MP-05' and origin['kind']=='fixture' and candidate.get('combination_authorized'):
+    need(candidate.get('estimand')==source_data.get('estimand'))
+@@ -265,10 +345,12 @@
+    expected={k:v for k,v in profile.items() if isinstance(v,dict)}
+    need(set(active)==set(expected))
+    for k,part in active.items():
++    proof(part,o)
+     record=expected[k]
+     need(part['z']==record['z'] and num(part['weight'])==num(record['p']))
+     if part['z'] in ('S','B'):need(part.get('mean') is not None and num(part['mean'])==num(record['value']))
+-  d=distribution(o,c,candidate,mu,prop)
++  d=distribution(o,c,candidate,mu,prop,linked=origin['kind']=='MI')
++  if d['parameters'].get('abstentions'):decision='ABSTAIN'
+   dec='EMIT' if decision=='EMIT' and policy and policy['synthetic'] and o['asof']=='AS_KNOWN' else 'ABSTAIN'
+   result=dict(state='ZERO' if mu==0 else 'OBSERVED',value=mu,decision=dec,cause='synthetic policy' if dec=='EMIT' else 'source or policy',origin=origin,**d)
+   need(isinstance(queries,(list,tuple)))
+@@ -277,7 +359,7 @@
+  except (ValueError,TypeError,KeyError,ArithmeticError,AttributeError,IndexError,StopIteration):result=rejected(BAD)|{'queries':[]}
+  if result['state'] in STAT and isinstance(queries,(list,tuple)):
+   result['queries']=[rejected(result['state'])|{'query':q} for q in queries]
+- out=mi.clean(result|dict(candidate_id=candidate.get('model') if isinstance(candidate,dict) else None,objective=objective_data,inputs=args,version='1.0.0',nature='synthetic marginal candidate',config_id=uid(args)))
++ out=mi.clean(result|dict(candidate_id=candidate.get('model') if isinstance(candidate,dict) else None,objective=objective_data,inputs=args,version='1.0.0',implementation='MET-01.8-RF',nature='synthetic marginal candidate',config_id=uid(args)))
+  out['materialization_id']=uid(out);return out
+ def evaluate(objective,source,candidate,policy=None,queries=()):
+  return construct(objective,source,candidate,policy,queries)

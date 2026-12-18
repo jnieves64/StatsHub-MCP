@@ -1,0 +1,9 @@
+{
+  "draft_acta": "ebfdcb5a22a9a06aa0a8b2486f823c05f1efb6b7f80015c1ea2e8b95b7378c91",
+  "draft_docs": {
+    "README_RF.md": "4dec8f4edebaa534c897f81c9f4998c5abd984be3ab8000d6dad692dd9497f14",
+    "informe_RF.md": "016da7b0af6b931faa474af586d4d26a4d9df89e5557ba352e0541413cd45215"
+  },
+  "draft_zip": "454412d486ad14ea445ea78fc11b90580cc514d2b26f66e924f690e852a7a8a9",
+  "reason": "PowerShell transport replaced accents with question marks in two draft documents. Corrected presentation only before delivery; no case, code, expectation or result changed."
+}

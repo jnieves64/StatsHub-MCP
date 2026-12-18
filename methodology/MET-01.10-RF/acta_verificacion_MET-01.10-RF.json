@@ -1,0 +1,31 @@
+{
+  "archivo": "MET-01.10-RF_evidencias_auditoria.zip",
+  "bytes": 1124373,
+  "crc": "PASS",
+  "criterios": {
+    "CA-RF01": "PASS",
+    "CA-RF02": "PASS",
+    "CA-RF03": "PASS",
+    "CA-RF04": "PASS",
+    "CA-RF05": "PASS"
+  },
+  "dictamen": "PASS",
+  "limitaciones": "Synthetic scope; historical five fixture discrepancies preserved; methodology inventory scope and exclusions; independent closure pending.",
+  "manifest": "d6dc3ccb5828724d49154863702d3c5eaeadf4199c79afb78cadc57c68e32839",
+  "miembros": 101,
+  "sha256": "e422d07409266ee5e3b42f008b949062d06049f4ce318de48bb0b5c3bd07f66e",
+  "verificacion": {
+    "contracts": 64,
+    "hash": "48fa8805a707d15ced4d5afa13868d6fcb2d636b50fbfd8d0854306c15cef17a",
+    "historical": 65,
+    "historical_conforming": 60,
+    "historical_exact": 65,
+    "historical_fixture_discrepancies": 5,
+    "integrations": 14,
+    "mandatory": 6,
+    "mutations_historical": 4,
+    "mutations_new": 3,
+    "protected": 2763,
+    "rf": 35
+  }
+}

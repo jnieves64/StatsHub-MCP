@@ -1,0 +1,10 @@
+{
+  "cases": 65,
+  "contracts": 64,
+  "fixture_discrepancies": 5,
+  "hash": "a113ee94d53e96cd805891a0211d60fe4689d31394085fa0ba0cdbd56aa68bb8",
+  "integrations": 14,
+  "mutations": 4,
+  "passed": 60,
+  "protected": 2643
+}

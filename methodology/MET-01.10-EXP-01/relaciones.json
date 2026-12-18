@@ -1,0 +1,54 @@
+{
+  "ASSOCIATION": {
+    "condition": "no structural proof, never bypass mandatory relation",
+    "routes": [
+      "MD-01",
+      "MD-02",
+      "MD-03 authorized"
+    ]
+  },
+  "DISJOINT": {
+    "RIM-10/11/12": "explicit partition and coverage, sum only here",
+    "routes": [
+      "MD-01",
+      "MD-02",
+      "MD-03"
+    ]
+  },
+  "IDENTICAL": {
+    "condition": "same magnitude, full law equivalence",
+    "routes": [
+      "MD-01",
+      "MD-02",
+      "MD-03 degenerate only"
+    ]
+  },
+  "RIM_09": "trivariate excluded",
+  "RIM_14_15": "diagnostic, no automatic identity",
+  "SUBSET": {
+    "RIM-06": [
+      "OFF-01",
+      "OFF-02"
+    ],
+    "RIM-07": [
+      "DIS-01",
+      "DIS-02"
+    ],
+    "RIM-08": [
+      [
+        "DEF-07",
+        "DEF-08"
+      ],
+      [
+        "DEF-09",
+        "DEF-10"
+      ]
+    ],
+    "routes": [
+      "MD-01",
+      "MD-02",
+      "MD-03 compatible support",
+      "MD-04"
+    ]
+  }
+}
