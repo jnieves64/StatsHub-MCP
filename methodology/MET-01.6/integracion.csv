@@ -1,0 +1,9 @@
+id,adaptador,componente,entrada,esperado,obtenido,estado
+RG-MC01,transporte.py / ensayo.py,dom,"Validador MET-01.2 sobre OFF-01 0,4,-1,2.5,true.","[true,true,false,false,false]","[true,true,false,false,false]",PASS
+RG-MC02,transporte.py / ensayo.py,CORE,"Perfil CORE MET-01.3-EXP-02 de conteo [2,4,6] con pesos uniformes.","[4,3]","[""4"",3]",PASS
+RG-MC03,transporte.py / ensayo.py,motor4,Constructor/admisión real MET-01.4-EXP-02 de FC-01 con revisión futura en D/selección.,"[4,[""M1""],[""M1""],1]","[""4"",[""M1""],[""M1""],1]",PASS
+RG-MC04,transporte.py / ensayo.py,motor4,"Constructor MET-01.4-EXP-02 ventana fija de últimas 2 posiciones [M1=2,M2=4,M3=NULL] con marco completo.","[[""M2"",""M3""],[""M2""],4,""1/2""]","[[""M2"",""M3""],[""M2""],""4"",""1/2""]",PASS
+RG-MC05,transporte.py / ensayo.py,api4,"Ponderación/ESS real MET-01.4-EXP-02, FC-02.","[13,""8/3""]","[""13"",""8/3""]",PASS
+RG-MC06,transporte.py / ensayo.py,adaptar,"HA-10 real MET-01.5 adenda, FC-13.","[""AB"",7,135,""14/3"",""1/2"",2,30]","[""AB"",7,135,""14/3"",""1/2"",2,30]",PASS
+RG-MC07,transporte.py / ensayo.py,adaptar,"FE-05 real MET-01.5 adenda con entradas de fixtures.json production: S4/90 w1, S3/45 w2, B2/15 w3, U NULL/0 sin peso, cuatro oportunidades.","[9,3,""9/4"",""22/3"",""27/5"",""32/5""]","[9,""3"",""9/4"",""22/3"",""27/5"",""32/5""]",PASS
+RG-MC08,transporte.py / ensayo.py,contexto,"Adenda HA-27/28 prueba integración con composición de revisión futura y unidad/convención ausente; usar casos originales residuos.py/esperados.json (solo funciones objetivo, no ejecutar runner total).","[true,[9,3,""9/4"",9,""15/2"",8],[9,3,""9/4"",9,""15/2"",8]]","[true,[9,""3"",""9/4"",""9"",""15/2"",""8""],[9,""3"",""9/4"",""9"",""15/2"",""8""]]",PASS

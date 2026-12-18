@@ -1,0 +1,1 @@
+{"cambio": "rank=maps[ELIG if wt==REAL else REAL]", "control": "[[4,0],[\"1/16\",\"1\"],\"81/17\"]", "estado": "PASS", "id": "MC-M02", "obtenido": "[[1,0],[\"1/2\",\"1\"],\"11/3\"]", "previo": "rank=maps[wt]", "prueba": "PC-M05", "sha256": "d4af4507309c4c2d2f7f9a641875280f600e71de15a9e08f49f4e4a4ce204247"}

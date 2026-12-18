@@ -1,0 +1,11 @@
+﻿id,esperado,obtenido,estado
+EX-M01,"[[""1"",""2""],[""2""],[""1""],[""2""],[""1""],[""2""],[""1""],[""1"",""2""],""ajustada""]","[[""1"",""2""],[""2""],[""1""],[""2""],[""1""],[""2""],[""1""],[""1"",""2""],""ajustada""]",PASS
+EX-M02,"[[""3"",""4"",""5""],[""4"",""5""]]","[[""3"",""4"",""5""],[""4"",""5""]]",PASS
+EX-M03,"[[""1""],[""1""]]","[[""1""],[""1""]]",PASS
+EX-M04,"[true,""INCOMPLETE""]","[true,""INCOMPLETE""]",PASS
+EX-M05,"[""HA10"",""NOT_APPLICABLE""]","[""HA10"",""NOT_APPLICABLE""]",PASS
+EX-M06,"[true,true]","[true,true]",PASS
+EX-M07,"[""NOT_APPLICABLE"",null,null,""NOT_APPLICABLE""]","[""NOT_APPLICABLE"",null,null,""NOT_APPLICABLE""]",PASS
+EX-M08,"[64,4288,true,true,true]","[64,4288,true,true,true]",PASS
+EX-M09,"[8,true,true]","[8,true,true]",PASS
+EX-M10,true,true,PASS

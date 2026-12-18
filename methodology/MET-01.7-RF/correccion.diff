@@ -1,0 +1,168 @@
+--- EXP-01/individual.py
++++ RF/individual.py
+@@ -24,9 +24,14 @@
+  if s in (None,''):return I
+  try:return I if m.utc(s)>m.utc(cut) else None
+  except (TypeError,ValueError,OverflowError):return B
++CONTEXT_KEYS = ('player','team','game','league','season','regime','contract','var','period','mode')
++def context_error(q,o):
++ if not isinstance(q,dict):return I
++ if any(key in q and q[key]!=o[key] for key in CONTEXT_KEYS):return B
++
+ def evidence(q,o):
+- if not isinstance(q,dict) or not q.get('source'):return I
+- return when(q.get('available'),o['cut'])
++ if not isinstance(q,dict):return I
++ return when(q.get('available'),o['cut']) or context_error(q,o) or (None if q.get('source') else I)
+ def canon(a):
+  a=deepcopy(a)
+  if isinstance(a.get('sample'),dict) and isinstance(a['sample'].get('rows'),list):a['sample']['rows'].sort(key=uid)
+@@ -104,7 +109,9 @@
+   if r['z'] not in ('S','B'):excluded[i]=r['z']
+   elif r['role']!=o['role'] or o['regime'] not in ('ALL',r['z']):excluded[i]='rol/régimen'
+   elif r['x']==None:excluded[i]=r['state']
+- if not sel:raise Reject(I)
++ if not sel:
++  diag.update(excluded={i:'ABSENT' for i in frame},history_status=I)
++  return []
+  cfg.update(weight='generic',factors=[{i:r['w'] for i,r in sel.items()}],factor_time=s['available'])
+  sample=rf.api.Universe.build(data,frame,cfg).materialize(cfg)
+  ids=sample['sets']['VS'];rows=[sel[i] for i in ids]
+@@ -136,10 +143,21 @@
+  d['reference']={k:out[k] for k in ('objective_id','config_id','materialization_id')}|dict(origin='RF',model='CM-02',output=v,scope={k:z for k,z in q.items() if k!='branches'},objective=obj)
+  if v['unit']!=q['scale'] or v['scale']!='equipo-encuentro':return B
+  return v['value'] if v['value']!=None else v['state']
+-def share(rows,d):
++def share(rows,d,o):
+  pairs=[];bad={};key='id'
+  for r in rows:
+-  x,y=r['x'],r.get('total');i=r[key]
++  i=r[key]
++  scope=r.get('total_scope',{})
++  stamps=[r['total_available']] if 'total_available' in r else []
++  if isinstance(scope,dict) and 'available' in scope:stamps.append(scope['available'])
++  statuses=[when(t,o['cut']) for t in stamps]
++  if I in statuses and any(t and when(t,o['cut'])==I for t in stamps):
++   bad[i]='FUTURE';continue
++  if not stamps or any(statuses):
++   bad[i]=B if B in statuses else I;continue
++  if not isinstance(scope,dict) or context_error(scope,o|dict(game=i,regime=r['z'])):
++   bad[i]=B;continue
++  x,y=r['x'],r.get('total')
+   if r.get('partition') is not True or y==None:bad[i]=I
+   elif any(key in r.get('total_scope',{}) and r['total_scope'][key]!=r[key] for key in ('id','team','var','contract','period','role','z')):bad[i]=B
+   elif type(y)!=int or x>y:bad[i]=B
+@@ -150,11 +168,11 @@
+  d['share_sums']=[sum(w*x for _,w,x,y in pairs),den]
+  if B in bad.values():return B
+  if I in bad.values():return I
+- return d['share_sums'][0]/den if den else N
++ return d['share_sums'][0]/den if den else I if 'FUTURE' in bad.values() else N
+ def projected(o,e,rate):
++ err=evidence(e,o)
++ if err:return err
+  if isinstance(rate,str):return rate
+- err=evidence(e,o)
+- if err:return err
+  if any(e.get(k)==None for k in ('minutes','unit','conv','role','period','horizon')) or e.get('constant') is not True:return I
+  if e['unit']!='min' or e['conv']!='nominal' or e['role']!=o['role'] or e['period']!=o['period']:return B
+  if not number(e['minutes']) or not number(e['horizon']) or not 0<e['minutes']<=e['horizon']:return B
+@@ -165,6 +183,7 @@
+  if q.get('complete') is not True or q.get('exclusive') is not True:return I
+  items=q.get('items')
+  if not items or not number(q.get('horizon')) or not q['horizon']:return I
++ if not all(isinstance(v,dict) for v in items):return B
+  if not all(v.get('id') for v in items) or len(set(v['id'] for v in items))!=len(items):return B
+  if any(v.get('p')==None for v in items):return I
+  if not all(number(v['p']) for v in items):return B
+@@ -175,17 +194,25 @@
+  for v,p in zip(items,w):
+   z=v.get('z');t=v.get('t');name=v['id']
+   if not p:profile[name]='INACTIVE';means.append(None);continue
++  err=evidence(v,o)
++  if err:return err
+   if z=='Q' or z is None:return I
+   if z not in ('S','B','U','N'):return B
+-  if any(key in v and v[key]!=o[key] for key in ('var','period','team','player','game','contract')):return B
+-  err=evidence(v,o)
+-  if err:return err
+   if t is None or not v.get('role'):return I
+   if v.get('unit')!='min' or v.get('conv')!='nominal' or not number(t) or t>q['horizon']:return B
+   if z in ('S','B'):
+    if not t:return B
+    pa+=p
+    if prop:
++    basis=v.get('basis',q.get('basis'))
++    err=evidence(basis,o)
++    if err:return err
++    if not basis.get('var') or not basis.get('contract'):return I
++    if o['var']=='GK-06' and basis.get('eligible') is not True:return I
++    components=('GK-01','GK-03') if o['var']=='GK-06' else ('DIS-02','DIS-01')
++    pair=basis.get('numerator'),basis.get('denominator')
++    if None in pair:return I
++    if pair!=components:return B
+     if v.get('mean')==None:return I
+     if not number(v['mean']) or v['mean']>1:return B
+     value=frac(v['mean'])
+@@ -212,6 +239,8 @@
+  if q.get('estimand')!='appearance':return B
+ def blend(o,q):
+  if not isinstance(q,dict):return I
++ if 'available' in q and when(q['available'],o['cut']):return when(q['available'],o['cut'])
++ if context_error(q,o):return B
+  w=q.get('weights');parts=q.get('parts')
+  if not w or not parts:return I
+  if len(w)!=len(parts) or not all(number(a) for a in w):return B
+@@ -233,6 +262,7 @@
+  parts=q['players'];ids=[r.get('player') for r in parts]
+  if not all(ids) or len(set(ids))!=len(ids) or not number(q['total']):return B
+  for r in parts:
++  if context_error({k:v for k,v in r.items() if k!='player'},o):return B
+   if r.get('team')!=o['team'] or not number(r.get('value')):return B
+   if any(k in r and r[k]!=q[k] for k in ('var','period','scale','scenario','game')):return B
+   if 'available' in r and when(r['available'],o['cut']):return when(r['available'],o['cut'])
+@@ -252,6 +282,7 @@
+   d['adjusted']=err or (I if f==None else B if not number(f) else rf.adjust(history,factor['applied'],factor['effect'],frac(f),o['var']))
+  if prior:
+   a,k,y=[prior.get(x) for x in ('mass','k','value')]
++  if k and evidence(prior,o):d['regularized']=evidence(prior,o);return
+   if a==None or k==None:d['regularized']=I;return
+   if not number(a) or not number(k):d['regularized']=B;return
+   err=composition(o,prior) if k else None
+@@ -269,7 +300,12 @@
+  if count:
+   for key in FIELDS:
+    if key!='joint':v[key]=I
+- rows=select(o,s,c,d)
++ if s is None:
++  rows=[]
++  d['excluded']={}
++  d['history_status']=I
++ else:
++  rows=select(o,s,c,d)
+  weights=[frac(r['w']) for r in rows];mass=sum(weights);d.update(mass=mass,ess=ep.ess(weights) if mass else N)
+  if not rows or not mass:
+   v['history']=I if not rows else N
+@@ -292,7 +328,9 @@
+     v['history'],v['joint']=result['means'] if isinstance(result,dict) else [result]*2
+  elif not count:
+   model=ctx.get('model')
+-  if not model or not all(model.get(key) for key in ('id','source','scale','version')) or any(not r.get('model') for r in rows):v['history']=I
++  if not isinstance(model,dict) or evidence(model,o):v['history']=evidence(model,o)
++  elif not all(model.get(key) for key in ('id','source','scale','version')) or any(not r.get('model') for r in rows):v['history']=I
++  elif any(evidence(r['model'],o) for r in rows):v['history']=next(evidence(r['model'],o) for r in rows if evidence(r['model'],o))
+   elif model['scale']!=c['unidad'] or any(r['model']!=model for r in rows):v['history']=B
+   return v
+  else:
+@@ -304,9 +342,9 @@
+   result=ep.estimate(records,d['ids'],var=k,convention='nominal')
+   d['exposure']=result
+   if rows:v['simple'],v['pooled'],v['rate']=result['es'][3:]
+-  d['sample_pair_coverage']=dict(numerator=len(result['pairs']),denominator=len(s['frame']))
++  d['sample_pair_coverage']=dict(numerator=len(result['pairs']),denominator=len(s['frame']) if s is not None else None)
+   v['projection']=safe(projected,o,e,v['rate'])
+-  v['share']=safe(share,rows,d) if rows else I
++  v['share']=safe(share,rows,d,o) if rows else I
+   v['collective']=safe(collective,o,ctx.get('reference'),d)
+   x,y=v['share'],v['collective']
+   v['contribution']=B if B in (x,y) else x if isinstance(x,str) else y if isinstance(y,str) else x*y

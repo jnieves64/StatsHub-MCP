@@ -1,0 +1,4758 @@
+{
+  "FP-01.base": {
+    "expected": {
+      "decision": null,
+      "mean": 2,
+      "prob": {
+        "0": "0.1353352832366126918939994949724844034076315459095758814681588726540733741014876899371",
+        "1": "0.2706705664732253837879989899449688068152630918191517629363177453081467482029753798742",
+        "2": "0.2706705664732253837879989899449688068152630918191517629363177453081467482029753798742",
+        "5": "0.3233235838169365405300025251375779829618422704521205926592056367296331294925615503145",
+        "6": "0.5413411329464507675759979798899376136305261836383035258726354906162934964059507597484",
+        "7": "0.6766764161830634594699974748624220170381577295478794073407943632703668705074384496855"
+      },
+      "query_states": {},
+      "state": "OBSERVED",
+      "variance": 2
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "hypothesis": true,
+        "model": "MP-01",
+        "revision": 1,
+        "source": "synthetic"
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": 0,
+          "op": "pmf"
+        },
+        {
+          "k": 1,
+          "op": "pmf"
+        },
+        {
+          "k": 2,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "pmf"
+        },
+        {
+          "k": 4,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "ge"
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "op": "range"
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "op": "table"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": 2,
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-01.zero": {
+    "expected": {
+      "decision": null,
+      "mean": 0,
+      "prob": {
+        "0": 1,
+        "1": 0,
+        "2": 1,
+        "3": 0
+      },
+      "query_states": {},
+      "state": "ZERO",
+      "variance": 0
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "hypothesis": true,
+        "model": "MP-01",
+        "revision": 1,
+        "source": "synthetic"
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": 0,
+          "op": "pmf"
+        },
+        {
+          "k": -1,
+          "op": "cdf"
+        },
+        {
+          "k": -1,
+          "op": "ge"
+        },
+        {
+          "k": -1,
+          "op": "pmf"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "ZERO",
+        "value": 0,
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-02.base": {
+    "expected": {
+      "decision": null,
+      "mean": 2,
+      "prob": {
+        "0": "1/4",
+        "1": "1/4",
+        "2": "3/16",
+        "5": "5/16"
+      },
+      "query_states": {},
+      "state": "OBSERVED",
+      "variance": 4
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "hypothesis": true,
+        "model": "MP-02",
+        "r": 2,
+        "revision": 1,
+        "source": "synthetic"
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": 0,
+          "op": "pmf"
+        },
+        {
+          "k": 1,
+          "op": "pmf"
+        },
+        {
+          "k": 2,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "pmf"
+        },
+        {
+          "k": 4,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "ge"
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "op": "range"
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "op": "table"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": 2,
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-02.future": {
+    "expected": {
+      "decision": null,
+      "mean": null,
+      "prob": {},
+      "query_states": {},
+      "state": "INCOMPLETE",
+      "variance": null
+    },
+    "input": {
+      "candidate": {
+        "available": "2030-01-01T00:00:00Z",
+        "hypothesis": true,
+        "model": "MP-02",
+        "r": "bad",
+        "revision": 1,
+        "source": "synthetic"
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": 0,
+          "op": "pmf"
+        },
+        {
+          "k": 1,
+          "op": "pmf"
+        },
+        {
+          "k": 2,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "pmf"
+        },
+        {
+          "k": 4,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "ge"
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "op": "range"
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "op": "table"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": 2,
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-02.missing": {
+    "expected": {
+      "decision": null,
+      "mean": null,
+      "prob": {},
+      "query_states": {},
+      "state": "INCOMPLETE",
+      "variance": null
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "hypothesis": true,
+        "model": "MP-02",
+        "r": null,
+        "revision": 1,
+        "source": "synthetic"
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": 0,
+          "op": "pmf"
+        },
+        {
+          "k": 1,
+          "op": "pmf"
+        },
+        {
+          "k": 2,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "pmf"
+        },
+        {
+          "k": 4,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "ge"
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "op": "range"
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "op": "table"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": 2,
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-02.negative": {
+    "expected": {
+      "decision": null,
+      "mean": null,
+      "prob": {},
+      "query_states": {},
+      "state": "INVALID",
+      "variance": null
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "hypothesis": true,
+        "model": "MP-02",
+        "r": -1,
+        "revision": 1,
+        "source": "synthetic"
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": 0,
+          "op": "pmf"
+        },
+        {
+          "k": 1,
+          "op": "pmf"
+        },
+        {
+          "k": 2,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "pmf"
+        },
+        {
+          "k": 4,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "ge"
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "op": "range"
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "op": "table"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": 2,
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-02.zero": {
+    "expected": {
+      "decision": null,
+      "mean": null,
+      "prob": {},
+      "query_states": {},
+      "state": "INVALID",
+      "variance": null
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "hypothesis": true,
+        "model": "MP-02",
+        "r": 0,
+        "revision": 1,
+        "source": "synthetic"
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": 0,
+          "op": "pmf"
+        },
+        {
+          "k": 1,
+          "op": "pmf"
+        },
+        {
+          "k": 2,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "pmf"
+        },
+        {
+          "k": 4,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "ge"
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "op": "range"
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "op": "table"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": 2,
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-03.badp": {
+    "expected": {
+      "decision": null,
+      "mean": null,
+      "prob": {},
+      "query_states": {},
+      "state": "INVALID",
+      "variance": null
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "fixed": true,
+        "hypothesis": true,
+        "model": "MP-03",
+        "n": 4,
+        "p": 2,
+        "revision": 1,
+        "source": "synthetic"
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": 0,
+          "op": "pmf"
+        },
+        {
+          "k": 1,
+          "op": "pmf"
+        },
+        {
+          "k": 2,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "pmf"
+        },
+        {
+          "k": 4,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "ge"
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "op": "range"
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "op": "table"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": 2,
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-03.base": {
+    "expected": {
+      "decision": null,
+      "mean": 2,
+      "prob": {
+        "0": "1/16",
+        "1": "1/4",
+        "2": "3/8",
+        "3": "1/4",
+        "4": "1/16"
+      },
+      "query_states": {},
+      "state": "OBSERVED",
+      "variance": 1
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "fixed": true,
+        "hypothesis": true,
+        "model": "MP-03",
+        "n": 4,
+        "p": "1/2",
+        "revision": 1,
+        "source": "synthetic"
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": 0,
+          "op": "pmf"
+        },
+        {
+          "k": 1,
+          "op": "pmf"
+        },
+        {
+          "k": 2,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "pmf"
+        },
+        {
+          "k": 4,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "ge"
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "op": "range"
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "op": "table"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": 2,
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-03.boundary.0None": {
+    "expected": {
+      "decision": null,
+      "mean": 0,
+      "prob": {},
+      "query_states": {},
+      "state": "ZERO",
+      "variance": 0
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "fixed": true,
+        "hypothesis": true,
+        "model": "MP-03",
+        "n": 0,
+        "p": null,
+        "revision": 1,
+        "source": "synthetic"
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": 0,
+          "op": "pmf"
+        },
+        {
+          "k": 1,
+          "op": "pmf"
+        },
+        {
+          "k": 2,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "pmf"
+        },
+        {
+          "k": 4,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "ge"
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "op": "range"
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "op": "table"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "ZERO",
+        "value": 0,
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-03.boundary.40": {
+    "expected": {
+      "decision": null,
+      "mean": 0,
+      "prob": {},
+      "query_states": {},
+      "state": "ZERO",
+      "variance": 0
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "fixed": true,
+        "hypothesis": true,
+        "model": "MP-03",
+        "n": 4,
+        "p": 0,
+        "revision": 1,
+        "source": "synthetic"
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": 0,
+          "op": "pmf"
+        },
+        {
+          "k": 1,
+          "op": "pmf"
+        },
+        {
+          "k": 2,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "pmf"
+        },
+        {
+          "k": 4,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "ge"
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "op": "range"
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "op": "table"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "ZERO",
+        "value": 0,
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-03.boundary.41": {
+    "expected": {
+      "decision": null,
+      "mean": 4,
+      "prob": {},
+      "query_states": {},
+      "state": "OBSERVED",
+      "variance": 0
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "fixed": true,
+        "hypothesis": true,
+        "model": "MP-03",
+        "n": 4,
+        "p": 1,
+        "revision": 1,
+        "source": "synthetic"
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": 0,
+          "op": "pmf"
+        },
+        {
+          "k": 1,
+          "op": "pmf"
+        },
+        {
+          "k": 2,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "pmf"
+        },
+        {
+          "k": 4,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "ge"
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "op": "range"
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "op": "table"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": 4,
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-03.contradiction": {
+    "expected": {
+      "decision": null,
+      "mean": null,
+      "prob": {},
+      "query_states": {},
+      "state": "INVALID",
+      "variance": null
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "fixed": true,
+        "hypothesis": true,
+        "model": "MP-03",
+        "n": 4,
+        "p": "1/2",
+        "revision": 1,
+        "source": "synthetic"
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": 0,
+          "op": "pmf"
+        },
+        {
+          "k": 1,
+          "op": "pmf"
+        },
+        {
+          "k": 2,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "pmf"
+        },
+        {
+          "k": 4,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "ge"
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "op": "range"
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "op": "table"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": 3,
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-03.missing": {
+    "expected": {
+      "decision": null,
+      "mean": null,
+      "prob": {},
+      "query_states": {},
+      "state": "INCOMPLETE",
+      "variance": null
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "fixed": true,
+        "hypothesis": true,
+        "model": "MP-03",
+        "n": null,
+        "p": "1/2",
+        "revision": 1,
+        "source": "synthetic"
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": 0,
+          "op": "pmf"
+        },
+        {
+          "k": 1,
+          "op": "pmf"
+        },
+        {
+          "k": 2,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "pmf"
+        },
+        {
+          "k": 4,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "ge"
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "op": "range"
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "op": "table"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": 2,
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-03.noninteger": {
+    "expected": {
+      "decision": null,
+      "mean": null,
+      "prob": {},
+      "query_states": {},
+      "state": "INVALID",
+      "variance": null
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "fixed": true,
+        "hypothesis": true,
+        "model": "MP-03",
+        "n": 2.5,
+        "p": "1/2",
+        "revision": 1,
+        "source": "synthetic"
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": 0,
+          "op": "pmf"
+        },
+        {
+          "k": 1,
+          "op": "pmf"
+        },
+        {
+          "k": 2,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "pmf"
+        },
+        {
+          "k": 4,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "ge"
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "op": "range"
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "op": "table"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": 2,
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-04.base": {
+    "expected": {
+      "decision": null,
+      "mean": "1/2",
+      "prob": {
+        "0": "11/16",
+        "1": 0
+      },
+      "query_states": {},
+      "state": "OBSERVED",
+      "variance": "1/16"
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "basis": {
+          "denominator": "DIS-01",
+          "eligible": true,
+          "numerator": "DIS-02"
+        },
+        "fixed": true,
+        "hypothesis": true,
+        "model": "MP-03",
+        "n": 4,
+        "p": "1/2",
+        "revision": 1,
+        "source": "synthetic"
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "DIS-04"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": "1/2",
+          "op": "ge"
+        },
+        {
+          "k": "1/3",
+          "op": "pmf"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "fracci\u00f3n",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": "1/2",
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-04.keeper": {
+    "expected": {
+      "decision": null,
+      "mean": null,
+      "prob": {},
+      "query_states": {},
+      "state": "INCOMPLETE",
+      "variance": null
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "fixed": true,
+        "hypothesis": true,
+        "model": "MP-03",
+        "n": 4,
+        "p": "1/2",
+        "revision": 1,
+        "source": "synthetic"
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "player": "J",
+        "regime": "S",
+        "rival": "B",
+        "role": "keeper",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "PLAYER_MATCH",
+        "var": "GK-06"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": "1/2",
+          "op": "ge"
+        },
+        {
+          "k": "1/3",
+          "op": "pmf"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "fracci\u00f3n",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": "1/2",
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-04.possession": {
+    "expected": {
+      "decision": null,
+      "mean": null,
+      "prob": {},
+      "query_states": {},
+      "state": "NOT_APPLICABLE",
+      "variance": null
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "fixed": true,
+        "hypothesis": true,
+        "model": "MP-03",
+        "n": 4,
+        "p": "1/2",
+        "revision": 1,
+        "source": "synthetic"
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "player": "J",
+        "regime": "S",
+        "rival": "B",
+        "role": "keeper",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "DIS-07"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": "1/2",
+          "op": "ge"
+        },
+        {
+          "k": "1/3",
+          "op": "pmf"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "fracci\u00f3n",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": "1/2",
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-04.zero": {
+    "expected": {
+      "decision": null,
+      "mean": null,
+      "prob": {},
+      "query_states": {},
+      "state": "NOT_APPLICABLE",
+      "variance": null
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "basis": {
+          "denominator": "DIS-01",
+          "eligible": true,
+          "numerator": "DIS-02"
+        },
+        "fixed": true,
+        "hypothesis": true,
+        "model": "MP-03",
+        "n": 0,
+        "p": "1/2",
+        "revision": 1,
+        "source": "synthetic"
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "DIS-04"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": "1/2",
+          "op": "ge"
+        },
+        {
+          "k": "1/3",
+          "op": "pmf"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "fracci\u00f3n",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": "1/2",
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-05.base": {
+    "expected": {
+      "decision": null,
+      "mean": "5/4",
+      "prob": {
+        "0": "1/4",
+        "1": "1/2",
+        "2": 0,
+        "3": "1/4"
+      },
+      "query_states": {},
+      "state": "OBSERVED",
+      "variance": "19/16"
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "hypothesis": true,
+        "model": "MP-04",
+        "revision": 1,
+        "rows": [
+          {
+            "available": "2026-01-01T00:00:00Z",
+            "id": "0",
+            "revision": 1,
+            "source": "synthetic",
+            "w": 1,
+            "x": 0
+          },
+          {
+            "available": "2026-01-01T00:00:00Z",
+            "id": "1",
+            "revision": 1,
+            "source": "synthetic",
+            "w": 2,
+            "x": 1
+          },
+          {
+            "available": "2026-01-01T00:00:00Z",
+            "id": "2",
+            "revision": 1,
+            "source": "synthetic",
+            "w": 1,
+            "x": 3
+          }
+        ],
+        "source": "synthetic"
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": 0,
+          "op": "pmf"
+        },
+        {
+          "k": 1,
+          "op": "pmf"
+        },
+        {
+          "k": 2,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "pmf"
+        },
+        {
+          "k": 4,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "ge"
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "op": "range"
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "op": "table"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": "5/4",
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-05.empty": {
+    "expected": {
+      "decision": null,
+      "mean": null,
+      "prob": {},
+      "query_states": {},
+      "state": "INCOMPLETE",
+      "variance": null
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "hypothesis": true,
+        "model": "MP-04",
+        "revision": 1,
+        "rows": [],
+        "source": "synthetic"
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": 0,
+          "op": "pmf"
+        },
+        {
+          "k": 1,
+          "op": "pmf"
+        },
+        {
+          "k": 2,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "pmf"
+        },
+        {
+          "k": 4,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "ge"
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "op": "range"
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "op": "table"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": "5/4",
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-05.future": {
+    "expected": {
+      "decision": null,
+      "mean": "5/4",
+      "prob": {},
+      "query_states": {},
+      "state": "OBSERVED",
+      "variance": "19/16"
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "hypothesis": true,
+        "model": "MP-04",
+        "revision": 1,
+        "rows": [
+          {
+            "available": "2026-01-01T00:00:00Z",
+            "id": "0",
+            "revision": 1,
+            "source": "synthetic",
+            "w": 1,
+            "x": 0
+          },
+          {
+            "available": "2026-01-01T00:00:00Z",
+            "id": "1",
+            "revision": 1,
+            "source": "synthetic",
+            "w": 2,
+            "x": 1
+          },
+          {
+            "available": "2026-01-01T00:00:00Z",
+            "id": "2",
+            "revision": 1,
+            "source": "synthetic",
+            "w": 1,
+            "x": 3
+          },
+          {
+            "available": "2030-01-01T00:00:00Z",
+            "id": "future",
+            "revision": 1,
+            "source": "synthetic",
+            "w": "bad",
+            "x": "malformed"
+          }
+        ],
+        "source": "synthetic"
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": 0,
+          "op": "pmf"
+        },
+        {
+          "k": 1,
+          "op": "pmf"
+        },
+        {
+          "k": 2,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "pmf"
+        },
+        {
+          "k": 4,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "ge"
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "op": "range"
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "op": "table"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": "5/4",
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-05.weight": {
+    "expected": {
+      "decision": null,
+      "mean": null,
+      "prob": {},
+      "query_states": {},
+      "state": "INVALID",
+      "variance": null
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "hypothesis": true,
+        "model": "MP-04",
+        "revision": 1,
+        "rows": [
+          {
+            "available": "2026-01-01T00:00:00Z",
+            "id": "0",
+            "revision": 1,
+            "source": "synthetic",
+            "w": -1,
+            "x": 0
+          },
+          {
+            "available": "2026-01-01T00:00:00Z",
+            "id": "1",
+            "revision": 1,
+            "source": "synthetic",
+            "w": 2,
+            "x": 1
+          },
+          {
+            "available": "2026-01-01T00:00:00Z",
+            "id": "2",
+            "revision": 1,
+            "source": "synthetic",
+            "w": 1,
+            "x": 3
+          }
+        ],
+        "source": "synthetic"
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": 0,
+          "op": "pmf"
+        },
+        {
+          "k": 1,
+          "op": "pmf"
+        },
+        {
+          "k": 2,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "pmf"
+        },
+        {
+          "k": 4,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "ge"
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "op": "range"
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "op": "table"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": "5/4",
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-06.conditional": {
+    "expected": {
+      "decision": null,
+      "mean": "21/10",
+      "prob": {},
+      "query_states": {},
+      "state": "OBSERVED",
+      "variance": "93/25"
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "complete": true,
+        "conditional": true,
+        "exclusive": true,
+        "hypothesis": true,
+        "model": "MP-05",
+        "parts": [
+          {
+            "available": "2026-01-01T00:00:00Z",
+            "hypothesis": true,
+            "id": "S",
+            "mean": 3,
+            "model": "MP-01",
+            "revision": 1,
+            "source": "synthetic",
+            "weight": "3/5",
+            "z": "S"
+          },
+          {
+            "available": "2026-01-01T00:00:00Z",
+            "hypothesis": true,
+            "id": "B",
+            "mean": "3/10",
+            "model": "MP-01",
+            "revision": 1,
+            "source": "synthetic",
+            "weight": "3/10",
+            "z": "B"
+          },
+          {
+            "available": "2026-01-01T00:00:00Z",
+            "id": "U",
+            "revision": 1,
+            "source": "synthetic",
+            "weight": "1/10",
+            "z": "U"
+          }
+        ],
+        "revision": 1,
+        "source": "synthetic",
+        "structural": true
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": 0,
+          "op": "pmf"
+        },
+        {
+          "k": 1,
+          "op": "pmf"
+        },
+        {
+          "k": 2,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "pmf"
+        },
+        {
+          "k": 4,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "ge"
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "op": "range"
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "op": "table"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": "21/10",
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-06.mix": {
+    "expected": {
+      "decision": null,
+      "mean": "189/100",
+      "prob": {
+        "0": "0.3521177072252337256076675831853821276336951249127558338291696566060658747013261613967"
+      },
+      "query_states": {},
+      "state": "OBSERVED",
+      "variance": "37449/10000"
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "complete": true,
+        "exclusive": true,
+        "hypothesis": true,
+        "model": "MP-05",
+        "parts": [
+          {
+            "available": "2026-01-01T00:00:00Z",
+            "hypothesis": true,
+            "id": "S",
+            "mean": 3,
+            "model": "MP-01",
+            "revision": 1,
+            "source": "synthetic",
+            "weight": "3/5",
+            "z": "S"
+          },
+          {
+            "available": "2026-01-01T00:00:00Z",
+            "hypothesis": true,
+            "id": "B",
+            "mean": "3/10",
+            "model": "MP-01",
+            "revision": 1,
+            "source": "synthetic",
+            "weight": "3/10",
+            "z": "B"
+          },
+          {
+            "available": "2026-01-01T00:00:00Z",
+            "id": "U",
+            "revision": 1,
+            "source": "synthetic",
+            "weight": "1/10",
+            "z": "U"
+          }
+        ],
+        "revision": 1,
+        "source": "synthetic",
+        "structural": true
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": 0,
+          "op": "pmf"
+        },
+        {
+          "k": 1,
+          "op": "pmf"
+        },
+        {
+          "k": 2,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "pmf"
+        },
+        {
+          "k": 4,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "ge"
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "op": "range"
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "op": "table"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": "189/100",
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-07.duplicate": {
+    "expected": {
+      "decision": null,
+      "mean": null,
+      "prob": {},
+      "query_states": {},
+      "state": "INVALID",
+      "variance": null
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "complete": true,
+        "exclusive": true,
+        "hypothesis": true,
+        "model": "MP-05",
+        "parts": [
+          {
+            "available": "2026-01-01T00:00:00Z",
+            "hypothesis": true,
+            "id": "S",
+            "mean": 3,
+            "model": "MP-01",
+            "revision": 1,
+            "source": "synthetic",
+            "weight": "3/5",
+            "z": "S"
+          },
+          {
+            "available": "2026-01-01T00:00:00Z",
+            "hypothesis": true,
+            "id": "S",
+            "mean": "3/10",
+            "model": "MP-01",
+            "revision": 1,
+            "source": "synthetic",
+            "weight": "3/10",
+            "z": "B"
+          },
+          {
+            "available": "2026-01-01T00:00:00Z",
+            "id": "U",
+            "revision": 1,
+            "source": "synthetic",
+            "weight": "1/10",
+            "z": "U"
+          }
+        ],
+        "revision": 1,
+        "source": "synthetic",
+        "structural": true
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": 0,
+          "op": "pmf"
+        },
+        {
+          "k": 1,
+          "op": "pmf"
+        },
+        {
+          "k": 2,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "pmf"
+        },
+        {
+          "k": 4,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "ge"
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "op": "range"
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "op": "table"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": "189/100",
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-07.inactive": {
+    "expected": {
+      "decision": null,
+      "mean": "189/100",
+      "prob": {},
+      "query_states": {},
+      "state": "OBSERVED",
+      "variance": "37449/10000"
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "complete": true,
+        "exclusive": true,
+        "hypothesis": true,
+        "model": "MP-05",
+        "parts": [
+          {
+            "available": "2026-01-01T00:00:00Z",
+            "hypothesis": true,
+            "id": "S",
+            "mean": 3,
+            "model": "MP-01",
+            "revision": 1,
+            "source": "synthetic",
+            "weight": "3/5",
+            "z": "S"
+          },
+          {
+            "available": "2026-01-01T00:00:00Z",
+            "hypothesis": true,
+            "id": "B",
+            "mean": "3/10",
+            "model": "MP-01",
+            "revision": 1,
+            "source": "synthetic",
+            "weight": "3/10",
+            "z": "B"
+          },
+          {
+            "available": "2026-01-01T00:00:00Z",
+            "id": "U",
+            "revision": 1,
+            "source": "synthetic",
+            "weight": "1/10",
+            "z": "U"
+          },
+          {
+            "available": "2026-01-01T00:00:00Z",
+            "id": "unused",
+            "revision": 1,
+            "source": "synthetic",
+            "weight": 0
+          }
+        ],
+        "revision": 1,
+        "source": "synthetic",
+        "structural": true
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": 0,
+          "op": "pmf"
+        },
+        {
+          "k": 1,
+          "op": "pmf"
+        },
+        {
+          "k": 2,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "pmf"
+        },
+        {
+          "k": 4,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "ge"
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "op": "range"
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "op": "table"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": "189/100",
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-07.incomplete": {
+    "expected": {
+      "decision": null,
+      "mean": null,
+      "prob": {},
+      "query_states": {},
+      "state": "INCOMPLETE",
+      "variance": null
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "complete": false,
+        "exclusive": true,
+        "hypothesis": true,
+        "model": "MP-05",
+        "parts": [
+          {
+            "available": "2026-01-01T00:00:00Z",
+            "hypothesis": true,
+            "id": "S",
+            "mean": 3,
+            "model": "MP-01",
+            "revision": 1,
+            "source": "synthetic",
+            "weight": "3/5",
+            "z": "S"
+          },
+          {
+            "available": "2026-01-01T00:00:00Z",
+            "hypothesis": true,
+            "id": "B",
+            "mean": "3/10",
+            "model": "MP-01",
+            "revision": 1,
+            "source": "synthetic",
+            "weight": "3/10",
+            "z": "B"
+          },
+          {
+            "available": "2026-01-01T00:00:00Z",
+            "id": "U",
+            "revision": 1,
+            "source": "synthetic",
+            "weight": "1/10",
+            "z": "U"
+          }
+        ],
+        "revision": 1,
+        "source": "synthetic",
+        "structural": true
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": 0,
+          "op": "pmf"
+        },
+        {
+          "k": 1,
+          "op": "pmf"
+        },
+        {
+          "k": 2,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "pmf"
+        },
+        {
+          "k": 4,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "ge"
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "op": "range"
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "op": "table"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": "189/100",
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-07.mass": {
+    "expected": {
+      "decision": null,
+      "mean": null,
+      "prob": {},
+      "query_states": {},
+      "state": "INVALID",
+      "variance": null
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "complete": true,
+        "exclusive": true,
+        "hypothesis": true,
+        "model": "MP-05",
+        "parts": [
+          {
+            "available": "2026-01-01T00:00:00Z",
+            "hypothesis": true,
+            "id": "S",
+            "mean": 3,
+            "model": "MP-01",
+            "revision": 1,
+            "source": "synthetic",
+            "weight": "3/5",
+            "z": "S"
+          },
+          {
+            "available": "2026-01-01T00:00:00Z",
+            "hypothesis": true,
+            "id": "B",
+            "mean": "3/10",
+            "model": "MP-01",
+            "revision": 1,
+            "source": "synthetic",
+            "weight": "3/10",
+            "z": "B"
+          }
+        ],
+        "revision": 1,
+        "source": "synthetic",
+        "structural": true
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": 0,
+          "op": "pmf"
+        },
+        {
+          "k": 1,
+          "op": "pmf"
+        },
+        {
+          "k": 2,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "pmf"
+        },
+        {
+          "k": 4,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "ge"
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "op": "range"
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "op": "table"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": "189/100",
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-07.missing": {
+    "expected": {
+      "decision": null,
+      "mean": null,
+      "prob": {},
+      "query_states": {},
+      "state": "INCOMPLETE",
+      "variance": null
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "complete": true,
+        "exclusive": true,
+        "hypothesis": true,
+        "model": "MP-05",
+        "parts": [
+          {
+            "available": "2026-01-01T00:00:00Z",
+            "hypothesis": true,
+            "id": "S",
+            "mean": 3,
+            "model": "MP-01",
+            "revision": 1,
+            "source": "synthetic",
+            "weight": "3/5",
+            "z": "S"
+          },
+          {
+            "available": "2026-01-01T00:00:00Z",
+            "hypothesis": true,
+            "id": "B",
+            "mean": null,
+            "model": "MP-01",
+            "revision": 1,
+            "source": "synthetic",
+            "weight": "3/10",
+            "z": "B"
+          },
+          {
+            "available": "2026-01-01T00:00:00Z",
+            "id": "U",
+            "revision": 1,
+            "source": "synthetic",
+            "weight": "1/10",
+            "z": "U"
+          }
+        ],
+        "revision": 1,
+        "source": "synthetic",
+        "structural": true
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": 0,
+          "op": "pmf"
+        },
+        {
+          "k": 1,
+          "op": "pmf"
+        },
+        {
+          "k": 2,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "pmf"
+        },
+        {
+          "k": 4,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "ge"
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "op": "range"
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "op": "table"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": "189/100",
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-07.none": {
+    "expected": {
+      "decision": null,
+      "mean": 0,
+      "prob": {},
+      "query_states": {},
+      "state": "ZERO",
+      "variance": 0
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "complete": true,
+        "exclusive": true,
+        "hypothesis": true,
+        "model": "MP-05",
+        "parts": [
+          {
+            "available": "2026-01-01T00:00:00Z",
+            "id": "U",
+            "revision": 1,
+            "source": "synthetic",
+            "weight": 1,
+            "z": "U"
+          }
+        ],
+        "revision": 1,
+        "source": "synthetic",
+        "structural": true
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": 0,
+          "op": "pmf"
+        },
+        {
+          "k": 1,
+          "op": "pmf"
+        },
+        {
+          "k": 2,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "pmf"
+        },
+        {
+          "k": 4,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "ge"
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "op": "range"
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "op": "table"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "ZERO",
+        "value": 0,
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-07.none_cond": {
+    "expected": {
+      "decision": null,
+      "mean": null,
+      "prob": {},
+      "query_states": {},
+      "state": "NOT_APPLICABLE",
+      "variance": null
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "complete": true,
+        "conditional": true,
+        "exclusive": true,
+        "hypothesis": true,
+        "model": "MP-05",
+        "parts": [
+          {
+            "available": "2026-01-01T00:00:00Z",
+            "id": "U",
+            "revision": 1,
+            "source": "synthetic",
+            "weight": 1,
+            "z": "U"
+          }
+        ],
+        "revision": 1,
+        "source": "synthetic",
+        "structural": true
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": 0,
+          "op": "pmf"
+        },
+        {
+          "k": 1,
+          "op": "pmf"
+        },
+        {
+          "k": 2,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "pmf"
+        },
+        {
+          "k": 4,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "ge"
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "op": "range"
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "op": "table"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "ZERO",
+        "value": 0,
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-08.DIS-04": {
+    "expected": {
+      "decision": null,
+      "mean": null,
+      "prob": {},
+      "query_states": {},
+      "state": "NOT_APPLICABLE",
+      "variance": null
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "hypothesis": true,
+        "model": "MP-01",
+        "revision": 1,
+        "source": "synthetic"
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "DIS-04"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": 0,
+          "op": "pmf"
+        },
+        {
+          "k": 1,
+          "op": "pmf"
+        },
+        {
+          "k": 2,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "pmf"
+        },
+        {
+          "k": 4,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "ge"
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "op": "range"
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "op": "table"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": 2,
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-08.EXP-01": {
+    "expected": {
+      "decision": null,
+      "mean": null,
+      "prob": {},
+      "query_states": {},
+      "state": "NOT_APPLICABLE",
+      "variance": null
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "hypothesis": true,
+        "model": "MP-01",
+        "revision": 1,
+        "source": "synthetic"
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "EXP-01"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": 0,
+          "op": "pmf"
+        },
+        {
+          "k": 1,
+          "op": "pmf"
+        },
+        {
+          "k": 2,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "pmf"
+        },
+        {
+          "k": 4,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "ge"
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "op": "range"
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "op": "table"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": 2,
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-08.OFF-11": {
+    "expected": {
+      "decision": null,
+      "mean": null,
+      "prob": {},
+      "query_states": {},
+      "state": "NOT_APPLICABLE",
+      "variance": null
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "hypothesis": true,
+        "model": "MP-01",
+        "revision": 1,
+        "source": "synthetic"
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-11"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": 0,
+          "op": "pmf"
+        },
+        {
+          "k": 1,
+          "op": "pmf"
+        },
+        {
+          "k": 2,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "pmf"
+        },
+        {
+          "k": 4,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "ge"
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "op": "range"
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "op": "table"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": 2,
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-08.OFF-12": {
+    "expected": {
+      "decision": null,
+      "mean": null,
+      "prob": {},
+      "query_states": {},
+      "state": "NOT_APPLICABLE",
+      "variance": null
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "hypothesis": true,
+        "model": "MP-01",
+        "revision": 1,
+        "source": "synthetic"
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-12"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": 0,
+          "op": "pmf"
+        },
+        {
+          "k": 1,
+          "op": "pmf"
+        },
+        {
+          "k": 2,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "pmf"
+        },
+        {
+          "k": 4,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "ge"
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "op": "range"
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "op": "table"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": 2,
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-08.bound": {
+    "expected": {
+      "decision": null,
+      "mean": null,
+      "prob": {},
+      "query_states": {},
+      "state": "NOT_APPLICABLE",
+      "variance": null
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "bound": 4,
+        "hypothesis": true,
+        "model": "MP-01",
+        "revision": 1,
+        "source": "synthetic"
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": 0,
+          "op": "pmf"
+        },
+        {
+          "k": 1,
+          "op": "pmf"
+        },
+        {
+          "k": 2,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "pmf"
+        },
+        {
+          "k": 4,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "ge"
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "op": "range"
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "op": "table"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": 2,
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-08.rate": {
+    "expected": {
+      "decision": null,
+      "mean": null,
+      "prob": {},
+      "query_states": {},
+      "state": "INVALID",
+      "variance": null
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "hypothesis": true,
+        "model": "MP-01",
+        "revision": 1,
+        "source": "synthetic"
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": 0,
+          "op": "pmf"
+        },
+        {
+          "k": 1,
+          "op": "pmf"
+        },
+        {
+          "k": 2,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "pmf"
+        },
+        {
+          "k": 4,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "ge"
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "op": "range"
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "op": "table"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "rate",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": 2,
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-09.abstain": {
+    "expected": {
+      "decision": "ABSTAIN",
+      "mean": 2,
+      "prob": {},
+      "query_states": {},
+      "state": "OBSERVED",
+      "variance": 2
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "hypothesis": true,
+        "model": "MP-01",
+        "revision": 1,
+        "source": "synthetic"
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": 0,
+          "op": "pmf"
+        },
+        {
+          "k": 1,
+          "op": "pmf"
+        },
+        {
+          "k": 2,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "pmf"
+        },
+        {
+          "k": 4,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "ge"
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "op": "range"
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "op": "table"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "ABSTAIN",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": 2,
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-09.contract": {
+    "expected": {
+      "decision": null,
+      "mean": null,
+      "prob": {},
+      "query_states": {},
+      "state": "INVALID",
+      "variance": null
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "hypothesis": true,
+        "model": "MP-01",
+        "revision": 1,
+        "source": "synthetic"
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": 0,
+          "op": "pmf"
+        },
+        {
+          "k": 1,
+          "op": "pmf"
+        },
+        {
+          "k": 2,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "pmf"
+        },
+        {
+          "k": 4,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "ge"
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "op": "range"
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "op": "table"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "contract": "contradiction",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": 2,
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-09.future": {
+    "expected": {
+      "decision": null,
+      "mean": null,
+      "prob": {},
+      "query_states": {},
+      "state": "INCOMPLETE",
+      "variance": null
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "hypothesis": true,
+        "model": "MP-01",
+        "revision": 1,
+        "source": "synthetic"
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": 0,
+          "op": "pmf"
+        },
+        {
+          "k": 1,
+          "op": "pmf"
+        },
+        {
+          "k": 2,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "pmf"
+        },
+        {
+          "k": 4,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "ge"
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "op": "range"
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "op": "table"
+        }
+      ],
+      "source": {
+        "available": "2030-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": "bad",
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-09.game": {
+    "expected": {
+      "decision": null,
+      "mean": null,
+      "prob": {},
+      "query_states": {},
+      "state": "INVALID",
+      "variance": null
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "hypothesis": true,
+        "model": "MP-01",
+        "revision": 1,
+        "source": "synthetic"
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": 0,
+          "op": "pmf"
+        },
+        {
+          "k": 1,
+          "op": "pmf"
+        },
+        {
+          "k": 2,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "pmf"
+        },
+        {
+          "k": 4,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "ge"
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "op": "range"
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "op": "table"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "game": "contradiction",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": 2,
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-09.period": {
+    "expected": {
+      "decision": null,
+      "mean": null,
+      "prob": {},
+      "query_states": {},
+      "state": "INVALID",
+      "variance": null
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "hypothesis": true,
+        "model": "MP-01",
+        "revision": 1,
+        "source": "synthetic"
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": 0,
+          "op": "pmf"
+        },
+        {
+          "k": 1,
+          "op": "pmf"
+        },
+        {
+          "k": 2,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "pmf"
+        },
+        {
+          "k": 4,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "ge"
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "op": "range"
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "op": "table"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "period": "contradiction",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": 2,
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-09.policy": {
+    "expected": {
+      "decision": null,
+      "mean": null,
+      "prob": {},
+      "query_states": {},
+      "state": "INVALID",
+      "variance": null
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "hypothesis": true,
+        "model": "MP-01",
+        "revision": 1,
+        "source": "synthetic"
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "policy": {
+        "synthetic": 1
+      },
+      "queries": [
+        {
+          "k": 0,
+          "op": "pmf"
+        },
+        {
+          "k": 1,
+          "op": "pmf"
+        },
+        {
+          "k": 2,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "pmf"
+        },
+        {
+          "k": 4,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "ge"
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "op": "range"
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "op": "table"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": 2,
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-09.regime": {
+    "expected": {
+      "decision": null,
+      "mean": null,
+      "prob": {},
+      "query_states": {},
+      "state": "INVALID",
+      "variance": null
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "hypothesis": true,
+        "model": "MP-01",
+        "revision": 1,
+        "source": "synthetic"
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": 0,
+          "op": "pmf"
+        },
+        {
+          "k": 1,
+          "op": "pmf"
+        },
+        {
+          "k": 2,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "pmf"
+        },
+        {
+          "k": 4,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "ge"
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "op": "range"
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "op": "table"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "regime": "contradiction",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": 2,
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-09.season": {
+    "expected": {
+      "decision": null,
+      "mean": null,
+      "prob": {},
+      "query_states": {},
+      "state": "INVALID",
+      "variance": null
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "hypothesis": true,
+        "model": "MP-01",
+        "revision": 1,
+        "source": "synthetic"
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": 0,
+          "op": "pmf"
+        },
+        {
+          "k": 1,
+          "op": "pmf"
+        },
+        {
+          "k": 2,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "pmf"
+        },
+        {
+          "k": 4,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "ge"
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "op": "range"
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "op": "table"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "season": "contradiction",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": 2,
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-09.var": {
+    "expected": {
+      "decision": null,
+      "mean": null,
+      "prob": {},
+      "query_states": {},
+      "state": "INVALID",
+      "variance": null
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "hypothesis": true,
+        "model": "MP-01",
+        "revision": 1,
+        "source": "synthetic"
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": 0,
+          "op": "pmf"
+        },
+        {
+          "k": 1,
+          "op": "pmf"
+        },
+        {
+          "k": 2,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "pmf"
+        },
+        {
+          "k": 4,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "ge"
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "op": "range"
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "op": "table"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": 2,
+        "var": "contradiction",
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-11.budget": {
+    "expected": {
+      "decision": null,
+      "mean": 20,
+      "prob": {
+        "1": "0.1561737618886060655241028701127271527931809788444150947690066494309312867852896603485"
+      },
+      "query_states": {
+        "0": "INCOMPLETE"
+      },
+      "state": "OBSERVED",
+      "variance": 820
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "hypothesis": true,
+        "model": "MP-02",
+        "r": "1/2",
+        "revision": 1,
+        "source": "synthetic"
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "budget": 2,
+          "k": 100,
+          "op": "ge"
+        },
+        {
+          "k": 0,
+          "op": "pmf"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": 20,
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-11.large": {
+    "expected": {
+      "decision": null,
+      "mean": 1000,
+      "prob": {
+        "0": "0.01261461134872149971803693647457875764715489427807484086809413053112089175820298087461",
+        "1": "0.5084093671685059912142590928724599584579137055731931301957911246112489905737365295375",
+        "2": "0.0009626304058665571609420120510456899405757262953405102744495635440948429198086018764",
+        "3": "1.054854784211731489212973456666441044762832274943962766903375413987858392528135200066E-49"
+      },
+      "query_states": {},
+      "state": "OBSERVED",
+      "variance": 1000
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "hypothesis": true,
+        "model": "MP-01",
+        "revision": 1,
+        "source": "synthetic"
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": 1000,
+          "op": "pmf"
+        },
+        {
+          "k": 1000,
+          "op": "cdf"
+        },
+        {
+          "k": 1100,
+          "op": "ge"
+        },
+        {
+          "k": 1500,
+          "op": "pmf"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": 1000,
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-12.badbudget": {
+    "expected": {
+      "decision": null,
+      "mean": 2,
+      "prob": {},
+      "query_states": {
+        "0": "INVALID"
+      },
+      "state": "OBSERVED",
+      "variance": 2
+    },
+    "input": {
+      "candidate": {
+        "available": "2026-01-01T00:00:00Z",
+        "hypothesis": true,
+        "model": "MP-01",
+        "revision": 1,
+        "source": "synthetic"
+      },
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "budget": true,
+          "k": 1,
+          "op": "pmf"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": 2,
+        "version": "1.0"
+      }
+    }
+  },
+  "FP-12.malformed": {
+    "expected": {
+      "decision": null,
+      "mean": null,
+      "prob": {},
+      "query_states": {},
+      "state": "INVALID",
+      "variance": null
+    },
+    "input": {
+      "candidate": [],
+      "objective": {
+        "asof": "AS_KNOWN",
+        "contract": "1.0",
+        "cut": "2026-01-10T12:00:00Z",
+        "game": "M0",
+        "home": true,
+        "league": "L",
+        "mode": "original",
+        "period": "REG",
+        "rival": "B",
+        "season": "S",
+        "start": "2026-01-10T18:00:00Z",
+        "team": "A",
+        "unit": "TEAM_MATCH",
+        "var": "OFF-01"
+      },
+      "policy": {
+        "synthetic": true
+      },
+      "queries": [
+        {
+          "k": 0,
+          "op": "pmf"
+        },
+        {
+          "k": 1,
+          "op": "pmf"
+        },
+        {
+          "k": 2,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "pmf"
+        },
+        {
+          "k": 4,
+          "op": "pmf"
+        },
+        {
+          "k": 3,
+          "op": "ge"
+        },
+        {
+          "a": 1,
+          "b": 2,
+          "op": "range"
+        },
+        {
+          "a": 0,
+          "b": 2,
+          "op": "table"
+        }
+      ],
+      "source": {
+        "available": "2026-01-01T00:00:00Z",
+        "decision": "EMIT",
+        "estimand": "appearance",
+        "fixture_id": "FP",
+        "kind": "fixture",
+        "model_id": "FIXTURE",
+        "revision": 1,
+        "scale": "eventos",
+        "source": "synthetic",
+        "state": "OBSERVED",
+        "value": 2,
+        "version": "1.0"
+      }
+    }
+  }
+}

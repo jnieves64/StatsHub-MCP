@@ -1,0 +1,13 @@
+{
+  "excluded_directories": [
+    "MET-01.8-EXP-01",
+    "MET-01.2/.venv",
+    "MET-01.3/tmpva8h63pl",
+    "MET-01.5/tmp01cpjlel",
+    "MET-01.7-EXP-01/tmpwyafnwxj"
+  ],
+  "files": 2218,
+  "historical_exception": "MET-01.2 historical missing files not verified.",
+  "outside_scope": "Project folders outside methodology (knowledge, backups, credentials and configuration) untouched, not independently hashed.",
+  "root": "methodology"
+}

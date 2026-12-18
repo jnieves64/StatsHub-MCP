@@ -1,0 +1,10 @@
+{
+ "archivo": "MET-01.7-RF_evidencias_auditoria.zip",
+ "bytes": 107464,
+ "crc": "PASS",
+ "dictamen": "PARTIAL",
+ "manifiesto": "631651d4419ffe77637c5163c911ac61c7c040a8b94e92e869e92a4dc1d22a1f",
+ "miembros": 42,
+ "reproducibilidad": "9452baba64174c1031058472764b07b2c6872a16ff758c816d371849b76e53dc",
+ "sha256": "ba7cfd0bf093bd170699368fbf4fca8a26a96ec74c7ae050de101484d82f97b8"
+}

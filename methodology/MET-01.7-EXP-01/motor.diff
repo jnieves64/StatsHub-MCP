@@ -1,0 +1,69 @@
+--- intento1.txt
++++ version_A.txt
+@@ -82,6 +82,10 @@
+  for (i,rev),r in pool.items():
+   z=r['z'];require(z in ('S','B','U','N','Q'))
+   x=r.get('x');state=r['state']
++  if o['var']=='GK-06' and state in ('OBSERVED','ZERO') and not rf.dom.dominio('proporción',x):
++   diag.setdefault('domain_errors',{})[i]=B
++   excluded[i]=B
++   continue
+   if state in ('OBSERVED','ZERO'):
+    require(number(x) and (x==0)==(state=='ZERO'))
+    if c['naturaleza']=='conteo':require(type(x)==int)
+@@ -119,10 +123,12 @@
+ def collective(o,q,d):
+  err=relationship(o,q,('team','game','league','season','contract','cut','mode','regime'))
+  if err:return err
++ if 'alpha' in q and not number(q['alpha']):return B
+  if q.get('model')!='CM-02' or not q.get('branches') or 'alpha' not in q:return I
+  obj={k:v for k,v in o.items() if k in rf.objective()}
+  obj.update(unit='TEAM_MATCH',available=q['available'],scale='equipo-encuentro')
+  if set(obj)!=set(rf.objective()):return I
++ if q['branches'].keys()-{'P','C','b'}:return B
+  out=rf.direct(obj,q['branches'],alpha=q['alpha'],minimum=1)
+  if isinstance(out,str):return out
+  v=out['results'][1]
+@@ -169,6 +175,7 @@
+   if not p:profile[name]='INACTIVE';means.append(None);continue
+   if z=='Q' or z is None:return I
+   if z not in ('S','B','U','N'):return B
++  if any(key in v and v[key]!=o[key] for key in ('var','period','team','player','game','contract')):return B
+   err=evidence(v,o)
+   if err:return err
+   if t is None or not v.get('role'):return I
+@@ -268,6 +275,7 @@
+   v['history']=history['mean'] if history['mean']!=None else history['estado']
+  if prop:
+   v['history']=v['joint']=I
++  if k=='GK-06':d['limitation']='base de elegibilidad no acreditada'
+   if k=='DIS-04' and rows:
+    pairs=[]
+    for r,w in zip(rows,weights):
+@@ -290,9 +298,10 @@
+    t=r.get('t')
+    if r.get('precision')!='exact':t=None
+    records.append(ep.row(r['id'],r['z'],r['x'],t,w,precision=r.get('precision'),unit=r.get('time_unit'),conv=r.get('conv'),period=r['period'],available=r['available'],revision=r['revision'],source=r['source']))
+-  result=ep.estimate(records,s['frame'],var=k,convention='nominal')
++  result=ep.estimate(records,d['ids'],var=k,convention='nominal')
+   d['exposure']=result
+   if rows:v['simple'],v['pooled'],v['rate']=result['es'][3:]
++  d['sample_pair_coverage']=dict(numerator=len(result['pairs']),denominator=len(s['frame']))
+   v['projection']=safe(projected,o,e,v['rate'])
+   v['share']=safe(share,rows,d) if rows else I
+   v['collective']=safe(collective,o,ctx.get('reference'),d)
+@@ -319,12 +328,14 @@
+   if field=='minutes':unit='min'
+   if field in ('rate','pooled','simple'):unit='eventos/90 min'
+   if field in ('spread','scenario_spread'):unit='eventos²'
++  if field in ('spread','scenario_spread') and c.get('naturaleza')=='proporción':unit='fracción²'
+   if x not in (I,B,N) and (not number(x) or unit=='fracción' and x>1):x=B
+   n=len(d['ids'])
+   if field in ('rate','pooled','simple','projection'):n=len(d.get('exposure',{}).get('pairs',[]))
+   if field in ('share','contribution'):n=len(d.get('valid_pairs',[]))
+   reason=rf.emit(x,o,n,minimum)
+   if number(x) and ((field=='regularized' and d.get('pure')) or (field in ('rate','pooled','simple','projection') and B in d.get('exposure',{}).get('diagnostic',{}).values())):reason=['ABSTAIN','referencia pura o conflicto de exposición']
++  if number(x) and field in ('contribution','collective') and d.get('reference',{}).get('output',{}).get('decision',['ABSTAIN'])[0]!='EMIT':reason=['ABSTAIN','referencia no emitible']
+   results[field]=dict(model_id=f'MI-{j:02}',version=L0,estimand_id=field,state=rf.state(x),value=str(frac(x)) if number(x) else None,decision=reason[0],cause=reason[1],unit=unit,scale='jugador-encuentro' if field not in ('collective','residual') else 'equipo-encuentro',n=n)
+  out=clean(dict(version=L0,objective=o,config_id=uid(data),results=results,diagnostic=d,dependencies=dict(context=context,exposure=exposure,policy=policy),limits=['sintético','sin calibración ni independencia inferida']))
+  out['materialization_id']=uid(out)

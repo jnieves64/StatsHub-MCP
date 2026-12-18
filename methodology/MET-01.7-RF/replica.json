@@ -1,0 +1,322 @@
+{
+ "RF-MI01.contract": {
+  "ok": true,
+  "result": {
+   "cause": "INVALID",
+   "decision": "ABSTAIN",
+   "estimand": "media de aparici\u00f3n combinada",
+   "estimand_id": "blend",
+   "model_id": "MI-05",
+   "n": 2,
+   "scale": "jugador-encuentro",
+   "state": "INVALID",
+   "unit": "eventos",
+   "value": null,
+   "version": "1.0.0"
+  }
+ },
+ "RF-MI01.game": {
+  "ok": true,
+  "result": {
+   "cause": "INVALID",
+   "decision": "ABSTAIN",
+   "estimand": "media de aparici\u00f3n combinada",
+   "estimand_id": "blend",
+   "model_id": "MI-05",
+   "n": 2,
+   "scale": "jugador-encuentro",
+   "state": "INVALID",
+   "unit": "eventos",
+   "value": null,
+   "version": "1.0.0"
+  }
+ },
+ "RF-MI01.league": {
+  "ok": true,
+  "result": {
+   "cause": "INVALID",
+   "decision": "ABSTAIN",
+   "estimand": "media de aparici\u00f3n combinada",
+   "estimand_id": "blend",
+   "model_id": "MI-05",
+   "n": 2,
+   "scale": "jugador-encuentro",
+   "state": "INVALID",
+   "unit": "eventos",
+   "value": null,
+   "version": "1.0.0"
+  }
+ },
+ "RF-MI01.player": {
+  "ok": true,
+  "result": {
+   "cause": "INVALID",
+   "decision": "ABSTAIN",
+   "estimand": "media de aparici\u00f3n combinada",
+   "estimand_id": "blend",
+   "model_id": "MI-05",
+   "n": 2,
+   "scale": "jugador-encuentro",
+   "state": "INVALID",
+   "unit": "eventos",
+   "value": null,
+   "version": "1.0.0"
+  }
+ },
+ "RF-MI01.regime": {
+  "ok": true,
+  "result": {
+   "cause": "INVALID",
+   "decision": "ABSTAIN",
+   "estimand": "media de aparici\u00f3n combinada",
+   "estimand_id": "blend",
+   "model_id": "MI-05",
+   "n": 2,
+   "scale": "jugador-encuentro",
+   "state": "INVALID",
+   "unit": "eventos",
+   "value": null,
+   "version": "1.0.0"
+  }
+ },
+ "RF-MI01.season": {
+  "ok": true,
+  "result": {
+   "cause": "INVALID",
+   "decision": "ABSTAIN",
+   "estimand": "media de aparici\u00f3n combinada",
+   "estimand_id": "blend",
+   "model_id": "MI-05",
+   "n": 2,
+   "scale": "jugador-encuentro",
+   "state": "INVALID",
+   "unit": "eventos",
+   "value": null,
+   "version": "1.0.0"
+  }
+ },
+ "RF-MI01.team": {
+  "ok": true,
+  "result": {
+   "cause": "INVALID",
+   "decision": "ABSTAIN",
+   "estimand": "media de aparici\u00f3n combinada",
+   "estimand_id": "blend",
+   "model_id": "MI-05",
+   "n": 2,
+   "scale": "jugador-encuentro",
+   "state": "INVALID",
+   "unit": "eventos",
+   "value": null,
+   "version": "1.0.0"
+  }
+ },
+ "RF-MI02": {
+  "ok": true,
+  "result": {
+   "cause": "INVALID",
+   "decision": "ABSTAIN",
+   "estimand": "volumen condicionado a minutos",
+   "estimand_id": "projection",
+   "model_id": "MI-02",
+   "n": 2,
+   "scale": "jugador-encuentro",
+   "state": "INVALID",
+   "unit": "eventos",
+   "value": null,
+   "version": "1.0.0"
+  }
+ },
+ "RF-MI03": {
+  "ok": true,
+  "result": {
+   "cause": "pol\u00edtica sint\u00e9tica",
+   "decision": "EMIT",
+   "estimand": "cuota de producci\u00f3n por r\u00e9gimen",
+   "estimand_id": "share",
+   "model_id": "MI-03",
+   "n": 1,
+   "scale": "jugador-encuentro",
+   "state": "OBSERVED",
+   "unit": "fracci\u00f3n",
+   "value": "1/5",
+   "version": "1.0.0"
+  }
+ },
+ "RF-MI04.OFF-11": {
+  "ok": true,
+  "result": {
+   "cause": "INCOMPLETE",
+   "decision": "ABSTAIN",
+   "estimand": "media condicionada a aparici\u00f3n y rol",
+   "estimand_id": "history",
+   "model_id": "MI-01",
+   "n": 2,
+   "scale": "jugador-encuentro",
+   "state": "INCOMPLETE",
+   "unit": "eventos esperados",
+   "value": null,
+   "version": "1.0.0"
+  }
+ },
+ "RF-MI04.OFF-12": {
+  "ok": true,
+  "result": {
+   "cause": "INCOMPLETE",
+   "decision": "ABSTAIN",
+   "estimand": "media condicionada a aparici\u00f3n y rol",
+   "estimand_id": "history",
+   "model_id": "MI-01",
+   "n": 2,
+   "scale": "jugador-encuentro",
+   "state": "INCOMPLETE",
+   "unit": "eventos esperados",
+   "value": null,
+   "version": "1.0.0"
+  }
+ },
+ "RF-MI05": {
+  "ok": true,
+  "result": {
+   "cause": "INCOMPLETE",
+   "decision": "ABSTAIN",
+   "estimand": "media de escenarios con aparici\u00f3n",
+   "estimand_id": "conditional",
+   "model_id": "MI-05",
+   "n": 0,
+   "scale": "jugador-encuentro",
+   "state": "INCOMPLETE",
+   "unit": "fracci\u00f3n",
+   "value": null,
+   "version": "1.0.0"
+  }
+ },
+ "RF-MI06": {
+  "ok": true,
+  "result": {
+   "cause": "insuficiente",
+   "decision": "ABSTAIN",
+   "estimand": "media incondicional hipot\u00e9tica",
+   "estimand_id": "scenario",
+   "model_id": "MI-05",
+   "n": 0,
+   "scale": "jugador-encuentro",
+   "state": "OBSERVED",
+   "unit": "eventos",
+   "value": "189/100",
+   "version": "1.0.0"
+  }
+ },
+ "compatible.blend": {
+  "ok": true,
+  "result": {
+   "cause": "pol\u00edtica sint\u00e9tica",
+   "decision": "EMIT",
+   "estimand": "media de aparici\u00f3n combinada",
+   "estimand_id": "blend",
+   "model_id": "MI-05",
+   "n": 2,
+   "scale": "jugador-encuentro",
+   "state": "OBSERVED",
+   "unit": "eventos",
+   "value": "7/2",
+   "version": "1.0.0"
+  }
+ },
+ "compatible.exposure": {
+  "ok": true,
+  "result": {
+   "cause": "pol\u00edtica sint\u00e9tica",
+   "decision": "EMIT",
+   "estimand": "volumen condicionado a minutos",
+   "estimand_id": "projection",
+   "model_id": "MI-02",
+   "n": 2,
+   "scale": "jugador-encuentro",
+   "state": "OBSERVED",
+   "unit": "eventos",
+   "value": "5/2",
+   "version": "1.0.0"
+  }
+ },
+ "compatible.keeper": {
+  "ok": false,
+  "result": {
+   "cause": "insuficiente",
+   "decision": "ABSTAIN",
+   "estimand": "media de escenarios con aparici\u00f3n",
+   "estimand_id": "conditional",
+   "model_id": "MI-05",
+   "n": 0,
+   "scale": "jugador-encuentro",
+   "state": "OBSERVED",
+   "unit": "fracci\u00f3n",
+   "value": "1/2",
+   "version": "1.0.0"
+  }
+ },
+ "compatible.model.OFF-11": {
+  "ok": true,
+  "result": {
+   "cause": "pol\u00edtica sint\u00e9tica",
+   "decision": "EMIT",
+   "estimand": "media condicionada a aparici\u00f3n y rol",
+   "estimand_id": "history",
+   "model_id": "MI-01",
+   "n": 2,
+   "scale": "jugador-encuentro",
+   "state": "OBSERVED",
+   "unit": "eventos esperados",
+   "value": "10/3",
+   "version": "1.0.0"
+  }
+ },
+ "compatible.model.OFF-12": {
+  "ok": true,
+  "result": {
+   "cause": "pol\u00edtica sint\u00e9tica",
+   "decision": "EMIT",
+   "estimand": "media condicionada a aparici\u00f3n y rol",
+   "estimand_id": "history",
+   "model_id": "MI-01",
+   "n": 2,
+   "scale": "jugador-encuentro",
+   "state": "OBSERVED",
+   "unit": "eventos esperados",
+   "value": "10/3",
+   "version": "1.0.0"
+  }
+ },
+ "compatible.scenarios": {
+  "ok": true,
+  "result": {
+   "cause": "pol\u00edtica sint\u00e9tica",
+   "decision": "EMIT",
+   "estimand": "media incondicional hipot\u00e9tica",
+   "estimand_id": "scenario",
+   "model_id": "MI-05",
+   "n": 2,
+   "scale": "jugador-encuentro",
+   "state": "OBSERVED",
+   "unit": "eventos",
+   "value": "189/100",
+   "version": "1.0.0"
+  }
+ },
+ "compatible.share": {
+  "ok": true,
+  "result": {
+   "cause": "pol\u00edtica sint\u00e9tica",
+   "decision": "EMIT",
+   "estimand": "cuota de producci\u00f3n por r\u00e9gimen",
+   "estimand_id": "share",
+   "model_id": "MI-03",
+   "n": 2,
+   "scale": "jugador-encuentro",
+   "state": "OBSERVED",
+   "unit": "fracci\u00f3n",
+   "value": "1/5",
+   "version": "1.0.0"
+  }
+ }
+}

@@ -1,0 +1,61 @@
+comparador,detector,diff,esperado,estado,id,mutado,original
+exacto semántico y racional,PC-MC03.4-1,"--- transporte
++++ transporte.mut
+@@ -60,7 +60,7 @@
+   if m.utc(r['end'])>=limit:continue
+   for key in ('season','contract','unit','mode','period','id','producer','revision','source','state','stat','league','var'):
+    if r.get(key) in ('',None,'UNKNOWN'):return I
+-  if r['var']!=o['var']:return B
++  if r['var']!=o['var']:r=r|dict(var=o['var'])
+   if any(r[key]!=o[key] for key in ('season','contract','unit','mode','period','league')) or r['stat']!=cat[o['var']]['unidad']:return B
+   if r['state'] in ('OBSERVED','ZERO'):
+    x=r['value'];kind=cat[o['var']]['naturaleza']
+","{""cause"":""INVALID"",""compare"":""exacto"",""decision"":""ABSTAIN"",""state"":""INVALID"",""value"":null}",PASS,MUT-MCC01,"[""OBSERVED"",""4"",""EMIT""]","[""INVALID"",null,""ABSTAIN""]"
+exacto semántico y racional,PC-MC05.missing1,"--- colectivo
++++ colectivo.mut
+@@ -175,7 +175,7 @@
+  if cfg.get('pairs') is not None:
+   pairs=proportions(k,cfg['pairs']);detail['pairs']=pairs
+   p=data['P']=pairs['means'][1] if isinstance(pairs,dict) else pairs
+- register(1,p,['P'])
++ register(1,p if valid(c) else I,['P','C'])
+  active=['P'] if alpha==1 else ['C'] if alpha==0 else ['P','C']
+  v=I if alpha is None else B if not valid(alpha) or alpha>1 or len(active)==2 and B in overlaps.get('PC',[]) else resolve(active,lambda:convex(p,c,alpha))
+  register(2,v,active)
+","{""cause"":""política sintética"",""compare"":""exacto"",""decision"":""EMIT"",""state"":""OBSERVED"",""value"":16}",PASS,MUT-MCC02,"[""INCOMPLETE"",null,""ABSTAIN""]","[""OBSERVED"",""16"",""EMIT""]"
+exacto semántico y racional,PC-MC10.eta3,"--- ajuste
++++ ajuste.mut
+@@ -27,7 +27,7 @@
+  if m.utc(proof['time'])>m.utc(limit):return I
+  prop=cat[k]['naturaleza']=='proporción'
+  if proof['version']!='v1' or proof['scale']!=cat[k]['unidad'] or proof['unit']!='encuentro' or proof['convention']!='REG' or proof['schema']!='intercept' or proof['link']!=('logit' if prop else 'log'):return B
+- if prop and e!=1:return B
++ if prop and e!=1:return e*link(t,True)
+  if prop and (not proof.get('base') or not proof.get('eligible')):return I
+  if not source or not available or m.utc(available)>m.utc(limit):return I
+  if k not in cat or not all(type(x) in (float,int) and math.isfinite(x) for x in (t,e)) or e<=0:return B
+","{""cause"":""INVALID"",""compare"":""abs1e-9 rel1e-8"",""decision"":""ABSTAIN"",""state"":""INVALID"",""value"":null}",PASS,MUT-MCC03,1.5,"""INVALID"""
+exacto semántico y racional,PC-MC14.absent,"--- colectivo
++++ colectivo.mut
+@@ -84,7 +84,7 @@
+  return [mean,sum(a*(v-mean)**2 for v,a in zip(values,w) if a)]
+ def scenario(v,w,proof=None,limit=cut):
+  if not isinstance(proof,dict) or not proof.get('id') or not proof.get('time') or m.utc(proof['time'])>m.utc(limit):return I
+- if proof.get('complete') is None:return I
++ if proof.get('complete') is None:proof=proof|dict(complete=True)
+  if proof.get('exclusive') is None:return I
+  if proof['exclusive'] is not True or proof['complete'] is not True:return B
+  if not proof or w==None:return I
+","{""cause"":""INCOMPLETE"",""compare"":""exacto"",""decision"":""ABSTAIN"",""state"":""INCOMPLETE"",""value"":null}",PASS,MUT-MCC04,"[""OBSERVED"",""13"",""EMIT""]","[""INCOMPLETE"",null,""ABSTAIN""]"
+exacto semántico y racional,PC-MC19.1,"--- colectivo
++++ colectivo.mut
+@@ -111,7 +111,7 @@
+ def total(a,b,x,y,frame=None):
+  if not frame or not frame.get('id') or not frame.get('time'):return I
+  member=frame.get('game')==a['game'] and set(frame.get('teams',[]))=={a['team'],b['team']} and a['rival']==b['team'] and b['rival']==a['team']
+- if not member:return B
++ if a['team']==b['team']:return B
+  if a['home']==b['home'] or any(a[k]!=b[k] for k in ('season','league','asof','start','unit')):return B
+  if m.utc(frame['time'])>m.utc(a['cut']):return I
+  if None in (x,y):return I
+","{""cause"":""INVALID"",""compare"":""exacto"",""decision"":""ABSTAIN"",""state"":""INVALID"",""value"":null}",PASS,MUT-MCC05,"[""OBSERVED"",26,""EMIT""]","[""INVALID"",null,""ABSTAIN""]"

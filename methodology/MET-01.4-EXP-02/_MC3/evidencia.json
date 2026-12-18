@@ -1,0 +1,1 @@
+{"cambio": "if c.get('action')!=4:require(c.get('factor_time') and c['factor_time']<=limit,INC)", "control": "\"INCOMPLETE\"", "estado": "PASS", "id": "MC-M03", "obtenido": "\"VALID\"", "previo": "require(c.get('factor_time') and c['factor_time']<=limit,INC)", "prueba": "PC-M09", "sha256": "fa04b7cae7d75bda880234ad3e91cd2043c7b47927f0b564899514f78bbfcc26"}

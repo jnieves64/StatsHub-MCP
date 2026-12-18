@@ -1,0 +1,363 @@
+--- EXP-01/transporte.py
++++ EXP-02/transporte.py
+@@ -23,17 +23,27 @@
+ def objective(**kw):
+  return dict(team='A',rival='B',league='L',season='S',game='M0',home=True,period='REG',mode='original',contract='1.0',unit='TEAM_MATCH',var='OFF-01',asof='AS_KNOWN',start=start,cut=cut,available=cut,scale='equipo-encuentro')|kw
+ def validate(o):
++ for key in objective():
++  x=o.get(key)
++  if x in (None,'','UNKNOWN'):return I
++  if key=='home':
++   if type(x)!=bool:return B
++  elif type(x)!=str or not x.strip():return B
++ if o['scale']!='equipo-encuentro':return B
++ try:
++  for key in ('available','start','cut'):m.utc(o[key])
++ except (TypeError,ValueError):return B
+  if o['team']==o['rival'] or o['unit']!='TEAM_MATCH' or o['mode']!='original' or o['asof'] not in ('AS_KNOWN','UNVERIFIED','RETROSPECTIVE'):return B
+  if m.utc(o['cut'])>=m.utc(o['start']):return B
+  if m.utc(o['available'])>m.utc(o['cut']):return I
+  c=cat.get(o['var'])
+  if not c or 'equipo-encuentro' not in c['observacion'] or o['contract']!=c['version'] or o['period'] not in c['periodos']:return B
+  return 'VALID'
+-def history(values,weights=None,first=1,producer='A',prefix='M',origin=known):
++def history(values,weights=None,first=1,producer='A',prefix='M',origin=known,variable='OFF-01'):
+  rs=[]
+  for j,x in enumerate(values):
+   n=first+j;end=datetime.fromisoformat(origin)+timedelta(days=n-1,hours=20)
+-  rs.append(dict(id=prefix+str(n),producer=producer,value=x,weight=1 if weights is None else weights[j],end=end.isoformat(),available=(end+timedelta(hours=1)).isoformat(),meta_time=end.isoformat(),revision=1,source='sintético',state='NULL' if x is None else 'ZERO' if x==0 else 'OBSERVED',period='REG',league='L',f1='MATCH'))
++  rs.append(dict(var=variable,season='S',contract='1.0',unit='TEAM_MATCH',mode='original',stat=cat[variable]['unidad'],id=prefix+str(n),producer=producer,value=x,weight=1 if weights is None else weights[j],end=end.isoformat(),available=(end+timedelta(hours=1)).isoformat(),meta_time=end.isoformat(),revision=1,source='sintético',state='NULL' if x is None else 'ZERO' if x==0 else 'OBSERVED',period='REG',league='L',f1='MATCH'))
+  return rs
+ def signal(o,rows,frame,side='P',mirror=False,window=None,via=True,origin=known):
+  state=validate(o)
+@@ -44,8 +54,18 @@
+  entity={'P':o['team'],'C':o['rival'],'b':'población L'}[side]
+  data=[];limit=m.utc(o['cut'])
+  for r in rows:
+-  if not r.get('available') or not r.get('end'):return I
+-  if m.utc(r['available'])>limit or m.utc(r['end'])>=limit:continue
++  if not r.get('available'):return I
++  if m.utc(r['available'])>limit:continue
++  if not r.get('end'):return I
++  if m.utc(r['end'])>=limit:continue
++  for key in ('season','contract','unit','mode','period','id','producer','revision','source','state','stat','league','var'):
++   if r.get(key) in ('',None,'UNKNOWN'):return I
++  if r['var']!=o['var']:return B
++  if any(r[key]!=o[key] for key in ('season','contract','unit','mode','period','league')) or r['stat']!=cat[o['var']]['unidad']:return B
++  if r['state'] in ('OBSERVED','ZERO'):
++   x=r['value'];kind=cat[o['var']]['naturaleza']
++   if type(x) not in (int,float,F) or not 0<=x<float('inf') or kind=='conteo' and type(x)!=int or kind=='proporción' and x>1:return B
++   if (x==0)!=(r['state']=='ZERO'):return B
+   if r['id']==o['game'] or r['period']!=o['period'] or r.get('mode',o['mode'])!=o['mode']:return B
+   if not r.get('meta_time') or m.utc(r['meta_time'])>limit:return I
+   if r['league']!=o['league'] or side=='P' and r['producer']!=o['team']:return B
+@@ -53,7 +73,7 @@
+   if r['weight'] is None:return I
+   try:m.num(r['weight'])
+   except ValueError:return B
+-  data.append(m.obs(r['id'],r['value'],r['end'],entity=entity,var=o['var'],period=r['period'],unit=o['unit'],avail=r['available'],rev=str(r['revision']),order=r['revision'],source=r['source'],f1=r['f1'],state=r['state'],meta={k:[r[k],r['meta_time']] for k in ['producer','weight','league']}))
++  data.append(m.obs(r['id'],r['value'],r['end'],entity=entity,var=r['var'],period=r['period'],unit=r['unit'],avail=r['available'],rev=str(r['revision']),order=r['revision'],source=r['source'],f1=r['f1'],state=r['state'],meta={k:[r[k],r['meta_time']] for k in ['producer','weight','league']}))
+  if not data:return I
+  c=m.cfg(entity=entity,var=o['var'],period=o['period'],unit=o['unit'],cut=o['cut'],start=origin,frame_time=origin,axis='MATCH',asof=o['asof'],objective=side+' '+o['game'])
+  if c['asof']=='RETROSPECTIVE':c['extract']=o['cut']
+--- EXP-01/colectivo.py
++++ EXP-02/colectivo.py
+@@ -19,6 +19,7 @@
+ def convex(p,c,a):
+  if a==None:return I
+  if not valid(a) or a>1:return B
++ if a and p is not None and not valid(p) or a!=1 and c is not None and not valid(c):return B
+  if a==1:return p if p!=None else I
+  if not a:return c if c!=None else I
+  if p==None or c==None:return I
+@@ -26,12 +27,13 @@
+  return a*p+(1-a)*c
+ def normalized(p,c,b,k='OFF-01',compatible=True):
+  if classify(k,3)['estado']==N:return N
+- if not compatible:return B
++ if not compatible or any(x is not None and not valid(x) for x in (p,c,b)):return B
+  if None in (p,c,b):return I
+  if not all(map(valid,[p,c,b])):return B
+  if not b:return N
+  return F(p)*c/b
+ def adjust(v,tags,name,factor):
++ if not valid(v):return B
+  if name in tags:return B
+  if not valid(factor) or not factor:return B
+  return v*factor
+@@ -39,37 +41,13 @@
+  if not valid(v):return ['ABSTAIN',state(v)]
+  if o['asof']!='AS_KNOWN':return ['ABSTAIN',o['asof']]
+  if minimum==None:return ['ABSTAIN','sin política']
++ if type(minimum)!=int or minimum<0:return ['ABSTAIN','política inválida']
+  if n<minimum:return ['ABSTAIN','insuficiente']
+  return ['EMIT','política sintética']
+-def direct(o,branches,alpha=F(1,2),minimum=None,tags=(),via=False):
+- status=validate(o)
+- if status!='VALID':return status
+- if set(branches)!={'P','C','b'}:return I
+- sig={k:signal(o,side=k,via=via,**v) for k,v in branches.items()}
+- if not isinstance(sig['P'],dict):return sig['P']
+- conf=dict(objective=o,models=['CM-01','CM-02','CM-03'],version='1.0.0',alpha=alpha,policy=minimum,adjustments=tags,parameters_available=known,estimand='media por equipo-encuentro',unit=cat[o['var']]['unidad'],population='L sintética',missing='sin imputación',selection={k:{j:x for j,x in v.items() if j!='rows'} for k,v in branches.items()})
+- overlaps={}
+- for l,r in [('P','C'),('P','b'),('C','b')]:
+-  if isinstance(sig[l],dict) and isinstance(sig[r],dict):
+-   overlaps[l+r]=[overlap(sig[l],sig[r],f) for f in ('events','valid_events')]
+- p,c,b=[sig[k]['value'] if isinstance(sig[k],dict) else None for k in ('P','C','b')]
+- vals=[p,convex(p,c,alpha),normalized(p,c,b,o['var'])]
+- if B in overlaps.get('PC',[]) and alpha not in (0,1):vals[1]=B
+- if any(B in pair for pair in overlaps.values()):vals[2]=B
+- if c is None and alpha!=1:vals[1]=sig['C']
+- if c is None or b is None:vals[2]=B if B in (sig['C'],sig['b']) else I
+- results=[]
+- for j,v in enumerate(vals,1):
+-  active=['P'] if j==1 else [k for k,mass in [('P',alpha),('C',1-alpha if valid(alpha) else None)] if mass] if j==2 else ['P','C','b']
+-  n=min((sig[k]['n'] for k in active if isinstance(sig[k],dict)),default=0)
+-  results.append(dict(model_id=f'CM-{j:02}',version='1.0',state=state(v),value=v if valid(v) else None,dependencies=active,decision=emit(v,o,n,minimum)))
+- out=dict(objective_id=uid(o),config_id=uid(conf),estimand_id=uid([o,conf['estimand']]),configuration=conf,signals=sig,overlap=overlaps,results=results,limits=['sintético','sin independencia acreditada','sin calibración'])
+- out['materialization_id']=uid(out)
+- return out
+ class Facade:
+  def __init__(self):self.memo={}
+  def evaluate(self,o,branches,**kw):
+-  key=uid([o,branches,kw])
++  key=uid(clean([o,branches,kw]))
+   if key not in self.memo:self.memo[key]=direct(o,branches,via=True,**kw)
+   return deepcopy(self.memo[key])
+ def strength(y,refs,w,target):
+@@ -84,6 +62,10 @@
+  return [ratio,ratio*target]
+ def transfer(x,f,o):
+  if cat[o['var']]['naturaleza']=='proporción':return N
++ if not f.get('origin') or not f.get('time') or not isinstance(f.get('proof'),dict):return I
++ proof=f['proof']
++ if not proof.get('id') or not proof.get('time') or m.utc(proof['time'])>m.utc(o['cut']):return I
++ if f['origin']!=proof.get('origin'):return B
+  if f.get('factor')==None or not f.get('proof') or m.utc(f['time'])>m.utc(o['cut']):return I
+  if f['target']!=o['league'] or f['period']!=o['period'] or f['var']!=o['var'] or not f['origin']:return B
+  return adjust(x,[],'transfer',f['factor'])
+@@ -100,15 +82,19 @@
+  if any(not valid(v) for v,a in zip(values,w) if a):return I
+  mean=sum(a*v for v,a in zip(values,w) if a)
+  return [mean,sum(a*(v-mean)**2 for v,a in zip(values,w) if a)]
+-def scenario(v,w,proof=True):
++def scenario(v,w,proof=None,limit=cut):
++ if not isinstance(proof,dict) or not proof.get('id') or not proof.get('time') or m.utc(proof['time'])>m.utc(limit):return I
++ if proof.get('complete') is None:return I
++ if proof.get('exclusive') is None:return I
++ if proof['exclusive'] is not True or proof['complete'] is not True:return B
+  if not proof or w==None:return I
+  if len(set(v))!=len(w):return B
+  return weighted(list(v.values()),w)
+-def shrink(x,b,mass,k,authorized=True):
++def shrink(x,b,mass,k,authorized=None,limit=cut):
+  if None in (mass,k):return I
+  if not valid(mass) or not valid(k):return B
+  if not mass+k:return N
+- if k and not authorized:return I
++ if k and not mass and (not isinstance(authorized,dict) or not authorized.get('id') or not authorized.get('time') or m.utc(authorized['time'])>m.utc(limit)):return I
+  return convex(x,b,F(mass)/(mass+k))
+ def proportions(k,rows):
+  if k in ('DIS-07','GK-06'):return I
+@@ -122,11 +108,107 @@
+  mass=sum(w for x,d,w in good)
+  if not mass:return B if B in bad else I if I in bad else N
+  return dict(means=[sum(w*F(x,d) for x,d,w in good)/mass,F(sum(w*x for x,d,w in good))/sum(w*d for x,d,w in good)],excluded=bad,coverage=F(len(good),len(rows)),pairs=good)
+-def total(a,b,x,y):
++def total(a,b,x,y,frame=None):
++ if not frame or not frame.get('id') or not frame.get('time'):return I
++ member=frame.get('game')==a['game'] and set(frame.get('teams',[]))=={a['team'],b['team']} and a['rival']==b['team'] and b['rival']==a['team']
++ if not member:return B
++ if a['home']==b['home'] or any(a[k]!=b[k] for k in ('season','league','asof','start','unit')):return B
++ if m.utc(frame['time'])>m.utc(a['cut']):return I
++ if None in (x,y):return I
++ if not valid(x) or not valid(y):return B
+  if a['team']==b['team'] or any(a[k]!=b[k] for k in ('game','var','period','mode','contract','cut','scale')):return B
++ if validate(a)!='VALID' or validate(b)!='VALID':return B
+  c=cat[a['var']]
+  if 'encuentro' not in c['observacion'] or c['naturaleza']!='conteo' or not c['agregacion'].startswith('suma'):return N
+  return [x+y,None]
+ def subset(total,success,compatible=True):
++ if None in (total,success):return [I,total,success,'ABSTAIN']
++ if not valid(total) or not valid(success):return [B,total,success,'ABSTAIN']
+  if not compatible or success>total:return [B,total,success,'ABSTAIN']
+- return ['OBSERVED',total-success]
++ return [state(total-success),total-success]
++import ajuste
++def clean(x):
++ if type(x)==float and not isfinite(x):return {'nonfinite':str(x)}
++ if isinstance(x,dict):return {k:clean(v) for k,v in x.items()}
++ if isinstance(x,(list,tuple)):return [clean(v) for v in x]
++ return x
++def gate(o,q):
++ c=cat[o['var']]
++ if c['naturaleza']=='conteo':return None
++ if not q or not all(q.get(k) for k in ('id','time','source','version','scale')) or m.utc(q['time'])>m.utc(o['cut']):return I
++ if q['version']!='v1' or q['scale']!=c['unidad']:return B
++ if c['naturaleza']=='proporción':
++  if not q.get('base') or q.get('eligible') is None:return I
++  if q['eligible'] is not True or q['base']!={'DIS-04':'intentos','DIS-07':'tiempo','GK-06':'tiros'}[o['var']]:return B
++def direct(o,branches,alpha=F(1,2),minimum=None,tags=(),via=False,cfg=None):
++ status=validate(o)
++ if status!='VALID':return status
++ cfg=cfg or {};q=cfg.get('proof');k=o['var'];contract=cat[k]
++ branches=deepcopy(branches)
++ for item in branches.values():item['rows'].sort(key=lambda x:dump(clean(x)))
++ sig={s:signal(o,side=s,via=via,**branches[s]) if s in branches else I for s in ('P','C','b')}
++ conf=clean(dict(objective=o,alpha=alpha,minimum=minimum,tags=tags,settings=cfg,branches=branches,version='1.0.0'))
++ overlaps={}
++ for l,r in [('P','C'),('P','b'),('C','b')]:
++  if isinstance(sig[l],dict) and isinstance(sig[r],dict):overlaps[l+r]=[overlap(sig[l],sig[r],f) for f in ('events','valid_events')]
++ data={s:v['value'] if type(v)==dict else v for s,v in sig.items()}
++ p,c,b=[data[s] for s in ('P','C','b')]
++ counts={s:v['n'] if type(v)==dict else 0 for s,v in sig.items()}
++ results=[];block=gate(o,q);detail={}
++ def resolve(active,calc):
++  vals=[data[s] for s in active]
++  if B in vals:return B
++  if I in vals:return I
++  if N in vals:return N
++  return calc()
++ def register(j,v,active,n=None):
++  mid=f'CM-{j:02}'
++  if classify(k,j)['estado']==N:v=N
++  elif block:v=block
++  if v is None:v=I
++  if v not in (B,I,N) and (not valid(v) or contract['naturaleza']=='proporción' and v>1):v=B
++  if n is None:n=min([counts[s] for s in active],default=0)
++  dec=emit(v,o,n,minimum)
++  if j==5 and cfg.get('mass')==0:dec=['ABSTAIN','referencia pura']
++  results.append(dict(model_id=mid,version=o['contract'],state=state(v),value=v if valid(v) else None,dependencies=active,inactive={s:state(data[s]) for s in data if s not in active},decision=dec,cause=state(v) if not valid(v) else dec[1],n=n,unit=contract['unidad'],scale=o['scale'],estimand='media por equipo-encuentro',config_id=uid(conf)))
++  data[mid]=v;counts[mid]=n
++ if cfg.get('pairs') is not None:
++  pairs=proportions(k,cfg['pairs']);detail['pairs']=pairs
++  p=data['P']=pairs['means'][1] if isinstance(pairs,dict) else pairs
++ register(1,p,['P'])
++ active=['P'] if alpha==1 else ['C'] if alpha==0 else ['P','C']
++ v=I if alpha is None else B if not valid(alpha) or alpha>1 or len(active)==2 and B in overlaps.get('PC',[]) else resolve(active,lambda:convex(p,c,alpha))
++ register(2,v,active)
++ active=['P','C','b']
++ register(3,B if any(B in x for x in overlaps.values()) else resolve(active,lambda:normalized(p,c,b,k)),active)
++ q=q or {}
++ coef=ajuste.coefficient(k,cfg.get('eta'),q.get('source'),q.get('time'),cfg.get('e'),o['cut'],proof=q)
++ detail['method']='parámetros externos'
++ register(4,coef,['eta','exposure','source'],int(valid(coef)))
++ mass,z=cfg.get('mass'),cfg.get('k')
++ active=(['CM-01'] if mass else [])+(['b'] if z else [])
++ if None in (mass,z):v=I
++ elif not valid(mass) or not valid(z):v=B
++ else:v=resolve(active,lambda:shrink(data['CM-01'],b,mass,z,cfg.get('authorization'),o['cut']))
++ register(5,v,active)
++ w=cfg.get('weights');ids=['CM-02','CM-03']
++ if w is None:mix=I
++ elif not isinstance(w,list) or len(w)!=2 or cfg.get('component_scale',o['scale'])!=o['scale']:mix=B
++ else:mix=weighted([data[s] for s in ids],w,cfg.get('graph'))
++ detail['dispersion']=mix[1] if isinstance(mix,list) else None
++ register(6,mix[0] if isinstance(mix,list) else mix,[s for s,x in zip(ids,w or []) if x])
++ aux=None
++ if 'values' in cfg:aux=scenario(dict(enumerate(cfg['values'])),w,q,o['cut'])
++ if 'tags' in cfg:aux=adjust(cfg['x'],cfg['tags'],'home',cfg['factor'])
++ if 'transfer' in cfg:aux=transfer(cfg['x'],cfg['transfer'],o)
++ if cfg.get('operation')=='subset':aux=subset(cfg['x'],cfg['y'])
++ if cfg.get('operation')=='total':
++  other=o|dict(team=o['rival'],rival=o['team'],home=not o['home'])|cfg.get('other',{})
++  aux=total(o,other,cfg['x'],cfg['y'],cfg.get('frame'))
++ out=dict(objective_id=uid(o),config_id=uid(conf),configuration=conf,signals=sig,overlap=overlaps,results=results,detail=detail,aux=aux)
++ if aux is not None:
++  val=aux
++  if isinstance(aux,list):val=(aux[0] if aux[0] in (B,I) else aux[1]) if cfg.get('operation')=='subset' else aux[0]
++  out['auxiliary']=dict(state=state(val),value=val if valid(val) else None,decision=emit(val,o,1,minimum),dependencies=['componentes','contexto'],inactive={})
++ out['materialization_id']=uid(out)
++ return out
+--- EXP-01/ajuste.py
++++ EXP-02/ajuste.py
+@@ -20,11 +20,19 @@
+  y=math.exp(t)
+  if not y or not math.isfinite(y):raise ArithmeticError
+  return y
+-def coefficient(k,t,source,available,e=1,limit=cut):
++def coefficient(k,t,source,available,e=1,limit=cut,proof=None):
++ if k not in cat or 'equipo-encuentro' not in cat[k]['observacion']:return B
++ if t is None or e is None:return I
++ if not isinstance(proof,dict) or not all(proof.get(x) for x in ('source','version','unit','convention','scale','id','time','schema','link')):return I
++ if m.utc(proof['time'])>m.utc(limit):return I
++ prop=cat[k]['naturaleza']=='proporción'
++ if proof['version']!='v1' or proof['scale']!=cat[k]['unidad'] or proof['unit']!='encuentro' or proof['convention']!='REG' or proof['schema']!='intercept' or proof['link']!=('logit' if prop else 'log'):return B
++ if prop and e!=1:return B
++ if prop and (not proof.get('base') or not proof.get('eligible')):return I
+  if not source or not available or m.utc(available)>m.utc(limit):return I
+  if k not in cat or not all(type(x) in (float,int) and math.isfinite(x) for x in (t,e)) or e<=0:return B
+  try:
+-  mu=e*link(t,cat[k]['naturaleza']=='proporción')
++  mu=(1 if prop else e)*link(t,cat[k]['naturaleza']=='proporción')
+   return mu if mu>0 and math.isfinite(mu) else I
+  except ArithmeticError:return I
+ def fit(X,y,offset,weights,ids,binomial=False,edges=None):
+--- EXP-01/ensayo.py
++++ EXP-02/ensayo.py
+@@ -1,6 +1,19 @@
+ from colectivo import *
+ import ajuste as fit
+ import math
++from plan import proof,base
++def scenario(v,w,proof_arg=proof):
++ import colectivo
++ return colectivo.scenario(v,w,proof_arg)
++def total(a,b,x,y):
++ import colectivo
++ return colectivo.total(a,b,x,y,base['frame'])
++def shrink(x,b,mass,k):
++ import colectivo
++ return colectivo.shrink(x,b,mass,k,proof)
++def external(k,t,src,time):
++ return fit.coefficient(k,t,src,time,proof=proof|dict(scale='eventos esperados',source=src,version=src.split('-')[-1] if src else None))
++
+ o=objective()
+ half=F(1,2)
+ def bundle(p=16,c=14,b=12):
+@@ -11,7 +24,7 @@
+ def forecasts():
+  bs=prepare(bundle())
+  v=direct(o,bs)
+- return [r['value'] if r['value']!=None else r['state'] for r in v['results']],v
++ return [r['value'] if r['value']!=None else r['state'] for r in v['results'][:3]],v
+ def series(x,w=None,**kw):
+  return signal(o,history(x,w),['M'+str(i+1) for i in range(len(x))],**kw)
+ def solve(X,y,e,binom=False,edges=None):
+@@ -38,13 +51,13 @@
+  v,full=forecasts();evidence['full']=full
+  fc.append(v+[F(full['signals'][k]['value'])/full['signals']['b']['value'] for k in 'PC'])
+  zero=direct(o,prepare(bundle(b=0)))
+- fc.append([r['value'] if r['value']!=None else r['state'] for r in zero['results']])
++ fc.append([r['value'] if r['value']!=None else r['state'] for r in zero['results'][:3]])
+  orig=deepcopy(v)
+  fc.append([adjust(v[1],['home'],'home',F(11,10)),orig==v])
+  refs=[dict(id=i,sources=['L'],base=z,cut=f'2026-01-0{i}T18:00Z',time=known) for i,z in enumerate([4,12],1)]
+  power=lambda rs:strength([8,12],rs,[1,1],10)
+  fc.append(power(refs))
+- tr=dict(factor=F(5,4),origin='L2',target='L',proof=True,time=known,var='OFF-01',period='REG')
++ tr=dict(factor=F(5,4),origin='L2',target='L',proof=proof,time=known,var='OFF-01',period='REG')
+  fc.append([transfer(8,tr,o),8])
+  se,sr=[series([4,6,8,10],window=n) for n in (None,2)]
+  evidence['windows']=[se,sr]
+@@ -85,7 +98,7 @@
+  pt.append([solve([a+[a[1]] for a in X],y,[1]*4),solve([X[0],X[3]],[6,4],[1,1],edges=[edges[0],edges[3]]),solve(intercept,[0,0],[1,1]),state(series([0,0])['value'])])
+  binom=solve(intercept,[2,3],[2,6],True)
+  pt.append([binom['means'][0],binom['beta'][0],solve(intercept,[2,6],[2,6],True),fit.link(0,True)])
+- pt.append([[fit.coefficient(k,math.log(1.5),src,t) for src,t in [('synthetic-v1',known),(None,known),('v1',late['available'])]] for k in ['OFF-11','OFF-12']])
++ pt.append([[external(k,math.log(1.5),src,t) for src,t in [('synthetic-v1',known),(None,known),('v1',late['available'])]] for k in ['OFF-11','OFF-12']])
+  pt.append([power([refs[0]|dict(sources=[1]),refs[1]]),power([refs[0]|dict(time=cut),refs[1]]),power([r|dict(base=0) for r in refs])])
+  pt.append([transfer(8,tr|kw,o) for kw in [dict(factor=None),dict(factor=-1),dict(target='Z')]]+[transfer(8,tr,objective(var='DIS-04'))])
+  pt.append([*delta(0,2),delta(7,9,False)])
+@@ -113,9 +126,9 @@
+  for k in samplevars:
+   kind=cat[k]['naturaleza']
+   tests[k]=[validate(objective(var=k)),validate(objective(var=k,unit='PLAYER_MATCH'))]
+-  if kind=='conteo':tests[k]+=[signal(objective(var=k),history([2]),['M1'])['value'],normalized(2,1,0,k)]
++  if kind=='conteo':tests[k]+=[signal(objective(var=k),history([2],variable=k),['M1'])['value'],normalized(2,1,0,k)]
+   if kind=='proporción':tests[k]+=[proportions(k,pairs),normalized(1,1,1,k)]
+-  if kind=='modelo':tests[k]+=[fit.coefficient(k,0,'v1',known),fit.coefficient(k,0,None,known)]
++  if kind=='modelo':tests[k]+=[external(k,0,'v1',known),external(k,0,None,known)]
+  evidence['branches']=tests
+  ok=all(r[1]==B and r[0]==(B if k.startswith('EXP') else 'VALID') for k,r in tests.items()) and all(tests[k][2:]==[2,N] for k in samplevars[:6]) and all(tests[k][2]==I for k in ['DIS-07','GK-06']) and all(tests[k][2:]==[1,I] for k in ['OFF-11','OFF-12']) and tests['DIS-04'][2]['means']==fc[11]
+  pt.append([len({(r['variable'],r['modelo']) for r in matrix}),*[sum(u in r['observacion'] for r in cat.values()) for u in ['equipo-encuentro']],sum(k.startswith('EXP') for k in cat),sum('encuentro' in r['observacion'] for r in cat.values()),sum(r['estado']==N and r['variable'].startswith('EXP') for r in matrix),sum(r['estado']==N and r['naturaleza']=='proporción' and r['modelo']=='CM-03' for r in matrix),ok])

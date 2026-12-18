@@ -1,0 +1,12 @@
+﻿id,estado,evidencia,detalle
+HA-19,Mitigación sintética,PT35 y suplemento,Eje omitido o índice ausente afecta al cálculo temporal. Se mantiene media independiente.
+HA-20,Mitigación sintética,PT33/36/37 y suplemento,Continuidad por eje. El hueco interrumpe racha confirmada y permite solo un límite superior. ACF convencional requiere regularidad.
+HA-21,Mitigación sintética,PT34 EX02 PT40 y suplemento,Separación del marco esperado y registros recibidos. En FM11 hay cinco participaciones y cuatro valores válidos.
+HA-07/08/09,Mitigaciones locales,EX08 y suplemento,"Registro previo, dominios e identidad explícitos. No se alteraron las investigaciones anteriores."
+HA-10/18,Diferidos,EX05 y norma B11,Sin nueva política de exposición cero ni resolución de HA18.
+INC-01,Corregida,historico.py,La copia inicial omitía principios_descriptivos.csv. Se incorporó desde el origen verificado y se repitieron inventarios y comprobaciones afectadas. El exportador distingue estado semántico de resultado de prueba.
+INC-02,Corregida,ensayo.py,FM08 conserva racionales codificados en JSON. El lector del fixture reconstruye Fraction antes de componer.
+INC-03,Corregida,motor4.expand,Se normalizó el contexto temporal al reutilizar la configuración en expansión. El primer intento mezcló Z y +00:00.
+INC-04,Detección reforzada,inicial_resultados_MUT.csv.txt,MUT01 sobrevivió inicialmente por el segundo corte de la ventana ALL. PT06 comprueba ahora admisión en D con los mismos IDs congelados.
+INC-06,Corregida,cerrar4.py,El informe buscaba el hash de proceso en la raíz. Se corrigió la ruta de lectura y se revalidó el cierre.
+INC-05,Corregida,medir_inicial.txt,El primer resumen comparaba hashes entre perfiles distintos. Se exige identidad por modo y misma carga entre modos. Tiempos preliminares descartados por concurrencia con memoria.

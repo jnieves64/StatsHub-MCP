@@ -1,0 +1,11 @@
+id,requisito,estado,evidencia
+CA-MCC01,"Protocolo aprobado, fuentes y hashes contrastados, copias aisladas, baseline reproducido y oráculos/variantes sellados antes de tocar implementación; limitaciones .2 y CA-MC12 previa declaradas.",FAIL,incidencias.md
+CA-MCC02,C01 / HA-32: PC-MC01–04 PASS íntegro; validación identidad original y exclusión temporal sin efectos laterales; trazabilidad de conflicto y marcos.,PASS,trazabilidad.csv / resultados_correctivos.json
+CA-MCC03,"C02 / HA-33: PC-MC05–08 PASS íntegro; dependencias activas, estados y política de suficiencia correctos; independencia de ramas.",PASS,trazabilidad.csv / resultados_correctivos.json
+CA-MCC04,"C03 / HA-34: PC-MC09–12 PASS íntegro; dominios, clasificación contractual, unidades/base/modelo fuente y exposición no eludibles.",PASS,trazabilidad.csv / resultados_correctivos.json
+CA-MCC05,"C04 / HA-35: PC-MC13–16 PASS íntegro; seis modelos en salida integrada, CM-04 con ajuste/evaluación distinguibles, acreditaciones, contextos, grafo y cache correctos.",PASS,trazabilidad.csv / resultados_correctivos.json
+CA-MCC06,C05 / HA-36: PC-MC17–20 PASS íntegro; identidad de equipos y dominio/contexto antes de sumar o relacionar; componentes preservados.,PASS,trazabilidad.csv / resultados_correctivos.json
+CA-MCC07,"20/20 grupos, todas sus variantes efectivas verificadas; cinco mutantes nuevos detectados semánticamente con control limpio PASS; ninguna expectativa adaptada post hoc.",PASS,mutaciones_correctivas.csv
+CA-MCC08,"Regresión directa deduplicada y justificada: FC/PT/RG/controles/mutantes afectados PASS; 384 relaciones contrastadas, sin inflar cobertura; 722 antecedentes conservados y contrastados, cero campañas históricas repetidas.",PASS,regresiones_directas.json
+CA-MCC09,"API directa/facade/cache equivalentes en resultados semánticos, dos procesos independientes con igual huella; sin excepciones encubiertas como estados ni alias.",PASS,procesos.json
+CA-MCC10,"Integridad y preservación de originales, restricciones operativas respetadas, evidencia y manifest completos, comprobación independiente satisfactoria y acta externa favorable postempaquetado; exclusiones y límites explícitos.",PENDIENTE_ACTA,acta_CA-MCC10.json

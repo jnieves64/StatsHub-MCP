@@ -1,0 +1,9 @@
+﻿id,tratamiento,estado
+HA-19,Índices sin acreditar dejan incompletos solo los procedimientos dependientes.,"Contraste local, pendiente de auditoría"
+HA-20,Continuidad diferenciada por cuatro ejes y huecos explícitos.,"Contraste local, pendiente de auditoría"
+HA-21,Marco esperado separado de estadísticas válidas.,"Contraste local, pendiente de auditoría"
+HA-22,Posiciones previas al filtro y eje elegible separado.,"Contraste local, pendiente de auditoría"
+HA-23,Recencia anclada incluso si la última seleccionada carece de valor válido.,"Contraste local, pendiente de auditoría"
+HA-24,Se valida antes de consultar la caché y tras cambios en ampliación.,"Contraste local, pendiente de auditoría"
+HA-25,Separación de validadores. Ningún contrato actual admite valores negativos.,"Contraste local, pendiente de auditoría"
+HA-26,Cobertura de las diez clases de dominio y unidad y 172 pares.,"Contraste local, pendiente de auditoría"

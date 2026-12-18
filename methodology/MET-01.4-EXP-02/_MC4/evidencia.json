@@ -1,0 +1,1 @@
+{"cambio": "values=[num(v) for v in x]", "control": "[\"-1/2\",\"2\"]", "estado": "PASS", "id": "MC-M04", "obtenido": "[null,null]", "previo": "values=[statistic(v,kind) for v in x]", "prueba": "PC-M13", "sha256": "3dbc3fc46d55413b01a0a8a9821c3802815bccfb6d232a449a033ec52d6213af"}

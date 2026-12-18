@@ -1,0 +1,206 @@
+﻿prueba,subcaso,variables,regla,entrada,esperado,obtenido,resultado,estado,modalidad,unidad,version,fuente,periodo
+PT-M01,0,OFF-01,RIM-01,0,True,True,PASS,VALID,original,eventos,1.0,sintética MET-01.2-C,REG
+PT-M01,1,OFF-01,RIM-01,1,True,True,PASS,VALID,original,eventos,1.0,sintética MET-01.2-C,REG
+PT-M01,25,OFF-01,RIM-01,25,True,True,PASS,VALID,original,eventos,1.0,sintética MET-01.2-C,REG
+PT-M01,-1,OFF-01,RIM-01,-1,False,False,PASS,VALID,original,eventos,1.0,sintética MET-01.2-C,REG
+PT-M01,2.5,OFF-01,RIM-01,2.5,False,False,PASS,VALID,original,eventos,1.0,sintética MET-01.2-C,REG
+PT-M01,True,OFF-01,RIM-01,True,False,False,PASS,VALID,original,eventos,1.0,sintética MET-01.2-C,REG
+PT-M01,False,OFF-01,RIM-01,False,False,False,PASS,VALID,original,eventos,1.0,sintética MET-01.2-C,REG
+PT-M01,'1',OFF-01,RIM-01,1,False,False,PASS,VALID,original,eventos,1.0,sintética MET-01.2-C,REG
+PT-M01,nan,OFF-01,RIM-01,nan,False,False,PASS,VALID,original,eventos,1.0,sintética MET-01.2-C,REG
+PT-M01,inf,OFF-01,RIM-01,inf,False,False,PASS,VALID,original,eventos,1.0,sintética MET-01.2-C,REG
+PT-M01,-inf,OFF-01,RIM-01,-inf,False,False,PASS,VALID,original,eventos,1.0,sintética MET-01.2-C,REG
+PT-M02,0,DIS-04,RIM-02,0,True,True,PASS,VALID,original,fracción,1.0,sintética MET-01.2-C,REG
+PT-M02,0.5,DIS-04,RIM-02,0.5,True,True,PASS,VALID,original,fracción,1.0,sintética MET-01.2-C,REG
+PT-M02,1,DIS-04,RIM-02,1,True,True,PASS,VALID,original,fracción,1.0,sintética MET-01.2-C,REG
+PT-M02,-0.01,DIS-04,RIM-02,-0.01,False,False,PASS,VALID,original,fracción,1.0,sintética MET-01.2-C,REG
+PT-M02,1.01,DIS-04,RIM-02,1.01,False,False,PASS,VALID,original,fracción,1.0,sintética MET-01.2-C,REG
+PT-M02,True,DIS-04,RIM-02,True,False,False,PASS,VALID,original,fracción,1.0,sintética MET-01.2-C,REG
+PT-M02,False,DIS-04,RIM-02,False,False,False,PASS,VALID,original,fracción,1.0,sintética MET-01.2-C,REG
+PT-M02,'1',DIS-04,RIM-02,1,False,False,PASS,VALID,original,fracción,1.0,sintética MET-01.2-C,REG
+PT-M02,nan,DIS-04,RIM-02,nan,False,False,PASS,VALID,original,fracción,1.0,sintética MET-01.2-C,REG
+PT-M02,inf,DIS-04,RIM-02,inf,False,False,PASS,VALID,original,fracción,1.0,sintética MET-01.2-C,REG
+PT-M02,-inf,DIS-04,RIM-02,-inf,False,False,PASS,VALID,original,fracción,1.0,sintética MET-01.2-C,REG
+PT-M03,3/60 x1,OFF-01 EXP-01,RIM-04,"[3,60,1]",1/20,1/20,PASS,VALID,intensidad,eventos/1 min,1.0,sintética MET-01.2-C,REG
+PT-M03,3/60 x90,OFF-01 EXP-01,RIM-04,"[3,60,90]",9/2,9/2,PASS,VALID,intensidad,eventos/90 min,1.0,sintética MET-01.2-C,REG
+PT-M03,3/-1 x1,OFF-01 EXP-01,RIM-04,"[3,-1,1]",INVALID,INVALID,PASS,INVALID,intensidad,eventos/1 min,1.0,sintética MET-01.2-C,REG
+PT-M04,0/0 x90,OFF-01 EXP-01,RIM-04,"[0,0,90]",NOT_APPLICABLE,NOT_APPLICABLE,PASS,NOT_APPLICABLE,intensidad,eventos/90 min,1.0,sintética MET-01.2-C,REG
+PT-M04,3/0 x90,OFF-01 EXP-01,RIM-04,"[3,0,90]",INVALID,INVALID,PASS,INVALID,intensidad,eventos/90 min,1.0,sintética MET-01.2-C,REG
+PT-M09,3/65 x90,OFF-01 EXP-01,RIM-04,"[3,65,90]",54/13,54/13,PASS,VALID,intensidad,eventos/90 min,1.0,sintética MET-01.2-C,REG
+PT-M09,0/65 x90,OFF-01 EXP-01,RIM-04,"[0,65,90]",0,0,PASS,VALID,intensidad,eventos/90 min,1.0,sintética MET-01.2-C,REG
+PT-M04,proporción 0,DIS-04,RIM-05,"[0,0]",NOT_APPLICABLE,NOT_APPLICABLE,PASS,NOT_APPLICABLE,proporción,fracción,1.0,sintética MET-01.2-C,REG
+PT-M04,proporción 3,DIS-04,RIM-05,"[3,0]",INVALID,INVALID,PASS,INVALID,proporción,fracción,1.0,sintética MET-01.2-C,REG
+PT-M05,OBSERVED,OFF-01,,"{""valor"":4}","[{""valor"":4},""OBSERVED"",""OBSERVED""]","[{""valor"":4},""OBSERVED"",""OBSERVED""]",PASS,VALID,original,eventos,1.0,sintética MET-01.2-C,REG
+PT-M05,ZERO,OFF-01,,"{""valor"":0}","[{""valor"":0},""ZERO"",""ZERO""]","[{""valor"":0},""ZERO"",""ZERO""]",PASS,VALID,original,eventos,1.0,sintética MET-01.2-C,REG
+PT-M05,NULL,OFF-01,,"{""valor"":null}","[{""valor"":null},""NULL"",""NULL""]","[{""valor"":null},""NULL"",""NULL""]",PASS,VALID,original,eventos,1.0,sintética MET-01.2-C,REG
+PT-M05,ABSENT,OFF-01,,{},"[{},""ABSENT"",""ABSENT""]","[{},""ABSENT"",""ABSENT""]",PASS,VALID,original,eventos,1.0,sintética MET-01.2-C,REG
+PT-M05,NOT_APPLICABLE,OFF-01,,"{""valor"":""NOT_APPLICABLE""}","[{""valor"":""NOT_APPLICABLE""},""NOT_APPLICABLE"",""NOT_APPLICABLE""]","[{""valor"":""NOT_APPLICABLE""},""NOT_APPLICABLE"",""NOT_APPLICABLE""]",PASS,VALID,original,eventos,1.0,sintética MET-01.2-C,REG
+PT-M05,INVALID,OFF-01,,"{""valor"":-1}","[{""valor"":-1},""INVALID"",""INVALID""]","[{""valor"":-1},""INVALID"",""INVALID""]",PASS,VALID,original,eventos,1.0,sintética MET-01.2-C,REG
+PT-M06,"(16, True)",OFF-01 OFF-02 OFF-03 OFF-04,RIM-09,"[[16,6,7,3],true]",VALID,VALID,PASS,VALID,original,eventos,1.0,sintética MET-01.2-C,REG
+PT-M06,"(15, True)",OFF-01 OFF-02 OFF-03 OFF-04,RIM-09,"[[15,6,7,3],true]",INVALID,INVALID,PASS,INVALID,original,eventos,1.0,sintética MET-01.2-C,REG
+PT-M06,"(15, False)",OFF-01 OFF-02 OFF-03 OFF-04,RIM-09,"[[15,6,7,3],false]",UNVERIFIED,UNVERIFIED,PASS,UNVERIFIED,original,eventos,1.0,sintética MET-01.2-C,REG
+PT-M06,"[15, 5, 4, 0, False]",OFF-01 OFF-02 OFF-04,RIM-05,"[15,5,4,0,false]","[""1/3"",""5/11""]","[""1/3"",""5/11""]",PASS,VALID,SOT_INTERNA SOT_REF_OPTA,fracción,1.0,sintética MET-01.2-C,REG
+PT-M06,"[15, 5, 4, 1, False]",OFF-01 OFF-02 OFF-04,RIM-05,"[15,5,4,1,false]","[""1/3"",""5/11""]","[""1/3"",""5/11""]",PASS,VALID,SOT_INTERNA SOT_REF_OPTA,fracción,1.0,sintética MET-01.2-C,REG
+PT-M06,"[15, 5, 4, 1, True]",OFF-01 OFF-02 OFF-04,RIM-05,"[15,5,4,1,true]","[""1/3"",""1/2""]","[""1/3"",""1/2""]",PASS,VALID,SOT_INTERNA SOT_REF_OPTA,fracción,1.0,sintética MET-01.2-C,REG
+PT-M07,48,DIS-01 DIS-02 DIS-03 DIS-04,RIM-07,"[60,48]","[12,""4/5""]","[12,""4/5""]",PASS,VALID,diferencia y precisión,eventos y fracción,1.0,sintética MET-01.2-C,REG
+PT-M07,61,DIS-01 DIS-02 DIS-03 DIS-04,RIM-07,"[60,61]",INVALID,INVALID,PASS,INVALID,diferencia y precisión,eventos y fracción,1.0,sintética MET-01.2-C,REG
+PT-M08,media,DIS-01 DIS-02 DIS-04,RIM-05,"[[9,10],[70,100]]","[79,110,""4/5""]","[79,110,""4/5""]",PASS,VALID,media,fracción,1.0,sintética MET-01.2-C,REG
+PT-M08,acumulada,DIS-01 DIS-02 DIS-04,RIM-05,"[[9,10],[70,100]]","[79,110,""79/110""]","[79,110,""79/110""]",PASS,VALID,acumulada,fracción,1.0,sintética MET-01.2-C,REG
+EX-M01,"((9, 10), (70, 100))",DIS-01 DIS-02 DIS-04,,"[[9,10],[70,100]]","[79,110,""79/110""]","[79,110,""79/110""]",PASS,VALID,acumulada,fracción,1.0,sintética MET-01.2-C,REG
+EX-M01,"((70, 100), (9, 10))",DIS-01 DIS-02 DIS-04,,"[[70,100],[9,10]]","[79,110,""79/110""]","[79,110,""79/110""]",PASS,VALID,acumulada,fracción,1.0,sintética MET-01.2-C,REG
+EX-M02,08,DIS-01 DIS-02 DIS-04,,"[[9,10],[70,100]]","[79,110,""79/110""]","[79,110,""79/110""]",PASS,VALID,recompuesta,fracción,1.0,sintética MET-01.2-C,REG
+PT-M10,media,OFF-01 EXP-01,RIM-04,"[[4,90],[3,45],[2,15]]","[9,150,""22/3""]","[9,150,""22/3""]",PASS,VALID,media,eventos/90 min,1.0,sintética MET-01.2-C,REG
+PT-M10,acumulada,OFF-01 EXP-01,RIM-04,"[[4,90],[3,45],[2,15]]","[9,150,""27/5""]","[9,150,""27/5""]",PASS,VALID,acumulada,eventos/90 min,1.0,sintética MET-01.2-C,REG
+EX-M01,"((4, 90), (3, 45), (2, 15))",OFF-01 EXP-01,,"[[4,90],[3,45],[2,15]]","[9,150,""27/5""]","[9,150,""27/5""]",PASS,VALID,acumulada,eventos/90 min,1.0,sintética MET-01.2-C,REG
+EX-M01,"((4, 90), (2, 15), (3, 45))",OFF-01 EXP-01,,"[[4,90],[2,15],[3,45]]","[9,150,""27/5""]","[9,150,""27/5""]",PASS,VALID,acumulada,eventos/90 min,1.0,sintética MET-01.2-C,REG
+EX-M01,"((3, 45), (4, 90), (2, 15))",OFF-01 EXP-01,,"[[3,45],[4,90],[2,15]]","[9,150,""27/5""]","[9,150,""27/5""]",PASS,VALID,acumulada,eventos/90 min,1.0,sintética MET-01.2-C,REG
+EX-M01,"((3, 45), (2, 15), (4, 90))",OFF-01 EXP-01,,"[[3,45],[2,15],[4,90]]","[9,150,""27/5""]","[9,150,""27/5""]",PASS,VALID,acumulada,eventos/90 min,1.0,sintética MET-01.2-C,REG
+EX-M01,"((2, 15), (4, 90), (3, 45))",OFF-01 EXP-01,,"[[2,15],[4,90],[3,45]]","[9,150,""27/5""]","[9,150,""27/5""]",PASS,VALID,acumulada,eventos/90 min,1.0,sintética MET-01.2-C,REG
+EX-M01,"((2, 15), (3, 45), (4, 90))",OFF-01 EXP-01,,"[[2,15],[3,45],[4,90]]","[9,150,""27/5""]","[9,150,""27/5""]",PASS,VALID,acumulada,eventos/90 min,1.0,sintética MET-01.2-C,REG
+EX-M02,10,OFF-01 EXP-01,,"[[4,90],[5,60]]","[9,150,""27/5""]","[9,150,""27/5""]",PASS,VALID,recompuesta,eventos/90 min,1.0,sintética MET-01.2-C,REG
+PT-M11,"[('H1', 0, 48, 6), ('H2', 48, 98, 7)]",OFF-01,RIM-10,"[[""H1"",0,48,6],[""H2"",48,98,7]]",13,13,PASS,VALID,suma,eventos,1.0,sintética MET-01.2-C,ver entrada
+PT-M11,"[('H1', 0, 48, 6)]",OFF-01,RIM-10,"[[""H1"",0,48,6]]",INCOMPLETE,INCOMPLETE,PASS,INCOMPLETE,suma,eventos,1.0,sintética MET-01.2-C,ver entrada
+PT-M11,"[('H1', 0, 48, 6), ('H2', 47, 98, 7)]",OFF-01,RIM-10,"[[""H1"",0,48,6],[""H2"",47,98,7]]",INVALID,INVALID,PASS,INVALID,suma,eventos,1.0,sintética MET-01.2-C,ver entrada
+PT-M12,"[('H1', 48), ('H2', 95), ('ET', 95), ('PEN', 121)]",OFF-01,RIM-10,"[[""H1"",48],[""H2"",95],[""ET"",95],[""PEN"",121]]","[48,95]","[48,95]",PASS,VALID,selección,minuto absoluto,1.0,sintética MET-01.2-C,ver entrada
+PT-M12,"[('mixto', 95)]",OFF-01,RIM-10,"[[""mixto"",95]]",UNVERIFIED,UNVERIFIED,PASS,UNVERIFIED,selección,minuto absoluto,1.0,sintética MET-01.2-C,ver entrada
+PT-M13,dos perspectivas,OFF-01,RIM-11,"[13,10]","{""A"":[13,10],""B"":[10,13],""total"":23}","{""A"":[13,10],""B"":[10,13],""total"":23}",PASS,VALID,colectiva,eventos,1.0,sintética MET-01.2-C,REG
+PT-M14,original,OFF-01 EXP-06 EXP-07 EXP-08 EXP-09,RIM-13,"[{""A"":[""M"",""T"",3,null],""B"":[""M"",""T"",2,null],""C"":[""M"",""T"",1,null],""Z"":[""M"",""T"",50,null]},[[""A"",""B"",""H2"",10]],""A"",""original"",true]",3,3,PASS,VALID,original,eventos,1.0,sintética MET-01.2-C,REG
+PT-M14,directa,OFF-01 EXP-06 EXP-07 EXP-08 EXP-09,RIM-13,"[{""A"":[""M"",""T"",3,null],""B"":[""M"",""T"",2,null],""C"":[""M"",""T"",1,null],""Z"":[""M"",""T"",50,null]},[[""A"",""B"",""H2"",10]],""A"",""directa"",true]",5,5,PASS,VALID,directa,eventos,1.0,sintética MET-01.2-C,REG
+PT-M15,directa,OFF-01 EXP-06 EXP-07 EXP-08 EXP-09,RIM-13,"[{""A"":[""M"",""T"",3,null],""B"":[""M"",""T"",2,null],""C"":[""M"",""T"",1,null],""Z"":[""M"",""T"",50,null]},[[""A"",""B"",""H2"",10],[""B"",""C"",""H2"",30]],""A"",""directa"",true]",5,5,PASS,VALID,directa,eventos,1.0,sintética MET-01.2-C,REG
+PT-M15,cadena,OFF-01 EXP-06 EXP-07 EXP-08 EXP-09,RIM-13,"[{""A"":[""M"",""T"",3,null],""B"":[""M"",""T"",2,null],""C"":[""M"",""T"",1,null],""Z"":[""M"",""T"",50,null]},[[""A"",""B"",""H2"",10],[""B"",""C"",""H2"",30]],""A"",""cadena"",true]",6,6,PASS,VALID,cadena,eventos,1.0,sintética MET-01.2-C,REG
+PT-M15,ciclo,OFF-01 EXP-06 EXP-07 EXP-08 EXP-09,RIM-13,"[{""A"":[""M"",""T"",3,null],""B"":[""M"",""T"",2,null],""C"":[""M"",""T"",1,null],""Z"":[""M"",""T"",50,null]},[[""A"",""B"",""H2"",10],[""B"",""C"",""H2"",30],[""C"",""A"",""H2"",40]],""A"",""cadena"",true]",INVALID,INVALID,PASS,INVALID,cadena,eventos,1.0,sintética MET-01.2-C,REG
+PT-M15,duplicado,OFF-01 EXP-06 EXP-07 EXP-08 EXP-09,RIM-13,"[{""A"":[""M"",""T"",3,null],""B"":[""M"",""T"",2,null],""C"":[""M"",""T"",1,null],""Z"":[""M"",""T"",50,null]},[[""A"",""B"",""H2"",10],[""A"",""B"",""H2"",10]],""A"",""cadena"",true]",INVALID,INVALID,PASS,INVALID,cadena,eventos,1.0,sintética MET-01.2-C,REG
+PT-M15,tiempo,OFF-01 EXP-06 EXP-07 EXP-08 EXP-09,RIM-13,"[{""A"":[""M"",""T"",3,null],""B"":[""M"",""T"",2,null],""C"":[""M"",""T"",1,null],""Z"":[""M"",""T"",50,null]},[[""A"",""B"",""H2"",10],[""B"",""C"",""H2"",5]],""A"",""cadena"",true]",INVALID,INVALID,PASS,INVALID,cadena,eventos,1.0,sintética MET-01.2-C,REG
+PT-M15,equipo,OFF-01 EXP-06 EXP-07 EXP-08 EXP-09,RIM-13,"[{""A"":[""M"",""T"",3,null],""B"":[""M"",""X"",2,null],""C"":[""M"",""T"",1,null],""Z"":[""M"",""T"",50,null]},[[""A"",""B"",""H2"",10],[""B"",""C"",""H2"",30]],""A"",""cadena"",true]",INCOMPATIBLE,INCOMPATIBLE,PASS,INCOMPATIBLE,cadena,eventos,1.0,sintética MET-01.2-C,REG
+PT-M15,encuentro,OFF-01 EXP-06 EXP-07 EXP-08 EXP-09,RIM-13,"[{""A"":[""M"",""T"",3,null],""B"":[""X"",""T"",2,null],""C"":[""M"",""T"",1,null],""Z"":[""M"",""T"",50,null]},[[""A"",""B"",""H2"",10],[""B"",""C"",""H2"",30]],""A"",""cadena"",true]",INCOMPATIBLE,INCOMPATIBLE,PASS,INCOMPATIBLE,cadena,eventos,1.0,sintética MET-01.2-C,REG
+PT-M16,directa,DIS-04 EXP-06 EXP-07 EXP-08 EXP-09,RIM-13,"[{""A"":[""M"",""T"",18,20],""B"":[""M"",""T"",12,20]},[[""A"",""B"",""H2"",10]],""A"",""directa"",true]","[30,40,""3/4""]","[30,40,""3/4""]",PASS,VALID,directa,fracción,1.0,sintética MET-01.2-C,REG
+EX-M03,sin cobertura,OFF-01 EXP-06 EXP-07 EXP-08 EXP-09,RIM-13,"[{""A"":[""M"",""T"",3,null],""B"":[""M"",""T"",2,null],""C"":[""M"",""T"",1,null],""Z"":[""M"",""T"",50,null]},[[""A"",""B"",""H2"",10]],""A"",""cadena"",false]",INCOMPLETE,INCOMPLETE,PASS,INCOMPLETE,cadena,eventos,1.0,sintética MET-01.2-C,REG
+EX-M03,sin jugador,OFF-01 EXP-06 EXP-07 EXP-08 EXP-09,RIM-13,"[{""A"":[""M"",""T"",3,null],""B"":[""M"",""T"",2,null],""Z"":[""M"",""T"",50,null]},[[""A"",""B"",""H2"",10],[""B"",""C"",""H2"",30]],""A"",""cadena"",true]",INCOMPLETE,INCOMPLETE,PASS,INCOMPLETE,cadena,eventos,1.0,sintética MET-01.2-C,REG
+PT-M18,RIM-01 VALID,OFF-01 OFF-02 OFF-03 OFF-04 OFF-05 OFF-06 OFF-07 OFF-08 OFF-09 OFF-10 DIS-01 DIS-02 DIS-03 DIS-05 DIS-06 DIS-08 DIS-09 DIS-10 DEF-01 DEF-02 DEF-03 DEF-04 DEF-05 DEF-06 DEF-07 DEF-08 DEF-09 DEF-10 DCP-01 DCP-02 DCP-03 DCP-04 DCP-05 DCP-06 DCP-07 DCP-08 GK-01 GK-02 GK-03 GK-04 GK-05 TER-01 TER-02 TER-03 TER-04 TER-05 TER-06 TER-07 TER-08,RIM-01,"[[2],true]",VALID,VALID,PASS,VALID,control,dominio de la regla,1.0,sintética MET-01.2-C,REG
+PT-M18,RIM-01 INVALID,OFF-01 OFF-02 OFF-03 OFF-04 OFF-05 OFF-06 OFF-07 OFF-08 OFF-09 OFF-10 DIS-01 DIS-02 DIS-03 DIS-05 DIS-06 DIS-08 DIS-09 DIS-10 DEF-01 DEF-02 DEF-03 DEF-04 DEF-05 DEF-06 DEF-07 DEF-08 DEF-09 DEF-10 DCP-01 DCP-02 DCP-03 DCP-04 DCP-05 DCP-06 DCP-07 DCP-08 GK-01 GK-02 GK-03 GK-04 GK-05 TER-01 TER-02 TER-03 TER-04 TER-05 TER-06 TER-07 TER-08,RIM-01,"[[-1],true]",INVALID,INVALID,PASS,INVALID,control,dominio de la regla,1.0,sintética MET-01.2-C,REG
+PT-M18,RIM-02 VALID,DIS-04 DIS-07 GK-06,RIM-02,"[[1],true]",VALID,VALID,PASS,VALID,control,dominio de la regla,1.0,sintética MET-01.2-C,REG
+PT-M18,RIM-02 INVALID,DIS-04 DIS-07 GK-06,RIM-02,"[[2],true]",INVALID,INVALID,PASS,INVALID,control,dominio de la regla,1.0,sintética MET-01.2-C,REG
+PT-M18,RIM-03 VALID,EXP-01,RIM-03,"[[0],true]",VALID,VALID,PASS,VALID,control,dominio de la regla,1.0,sintética MET-01.2-C,REG
+PT-M18,RIM-03 INVALID,EXP-01,RIM-03,"[[-1],true]",INVALID,INVALID,PASS,INVALID,control,dominio de la regla,1.0,sintética MET-01.2-C,REG
+PT-M18,RIM-04 VALID,OFF-01 OFF-02 OFF-03 OFF-04 OFF-05 OFF-06 OFF-07 OFF-08 OFF-09 OFF-10 DIS-01 DIS-02 DIS-03 DIS-05 DIS-06 DIS-08 DIS-09 DIS-10 DEF-01 DEF-02 DEF-03 DEF-04 DEF-05 DEF-06 DEF-07 DEF-08 DEF-09 DEF-10 DCP-01 DCP-02 DCP-03 DCP-04 DCP-05 DCP-06 DCP-07 DCP-08 GK-01 GK-02 GK-03 GK-04 GK-05 TER-01 TER-02 TER-03 TER-04 TER-05 TER-06 TER-07 TER-08 EXP-01,RIM-04,"[[3,60],true]",VALID,VALID,PASS,VALID,control,dominio de la regla,1.0,sintética MET-01.2-C,REG
+PT-M18,RIM-04 INVALID,OFF-01 OFF-02 OFF-03 OFF-04 OFF-05 OFF-06 OFF-07 OFF-08 OFF-09 OFF-10 DIS-01 DIS-02 DIS-03 DIS-05 DIS-06 DIS-08 DIS-09 DIS-10 DEF-01 DEF-02 DEF-03 DEF-04 DEF-05 DEF-06 DEF-07 DEF-08 DEF-09 DEF-10 DCP-01 DCP-02 DCP-03 DCP-04 DCP-05 DCP-06 DCP-07 DCP-08 GK-01 GK-02 GK-03 GK-04 GK-05 TER-01 TER-02 TER-03 TER-04 TER-05 TER-06 TER-07 TER-08 EXP-01,RIM-04,"[[3,0],true]",INVALID,INVALID,PASS,INVALID,control,dominio de la regla,1.0,sintética MET-01.2-C,REG
+PT-M18,RIM-05 VALID,DIS-04 DIS-07 GK-06,RIM-05,"[[1,2],true]",VALID,VALID,PASS,VALID,control,dominio de la regla,1.0,sintética MET-01.2-C,REG
+PT-M18,RIM-05 INVALID,DIS-04 DIS-07 GK-06,RIM-05,"[[1,0],true]",INVALID,INVALID,PASS,INVALID,control,dominio de la regla,1.0,sintética MET-01.2-C,REG
+PT-M18,RIM-06 VALID,OFF-01 OFF-02,RIM-06,"[[6,16],true]",VALID,VALID,PASS,VALID,control,dominio de la regla,1.0,sintética MET-01.2-C,REG
+PT-M18,RIM-06 INVALID,OFF-01 OFF-02,RIM-06,"[[17,16],true]",INVALID,INVALID,PASS,INVALID,control,dominio de la regla,1.0,sintética MET-01.2-C,REG
+PT-M18,RIM-06 UNVERIFIED,OFF-01 OFF-02,RIM-06,"[[17,16],false]",UNVERIFIED,UNVERIFIED,PASS,UNVERIFIED,control,dominio de la regla,1.0,sintética MET-01.2-C,REG
+PT-M18,RIM-07 VALID,DIS-01 DIS-02 DIS-03 DIS-04,RIM-07,"[[48,60],true]",VALID,VALID,PASS,VALID,control,dominio de la regla,1.0,sintética MET-01.2-C,REG
+PT-M18,RIM-07 INVALID,DIS-01 DIS-02 DIS-03 DIS-04,RIM-07,"[[61,60],true]",INVALID,INVALID,PASS,INVALID,control,dominio de la regla,1.0,sintética MET-01.2-C,REG
+PT-M18,RIM-07 UNVERIFIED,DIS-01 DIS-02 DIS-03 DIS-04,RIM-07,"[[61,60],false]",UNVERIFIED,UNVERIFIED,PASS,UNVERIFIED,control,dominio de la regla,1.0,sintética MET-01.2-C,REG
+PT-M18,RIM-08 VALID,DEF-07 DEF-08 DEF-09 DEF-10,RIM-08,"[[4,6],true]",VALID,VALID,PASS,VALID,control,dominio de la regla,1.0,sintética MET-01.2-C,REG
+PT-M18,RIM-08 INVALID,DEF-07 DEF-08 DEF-09 DEF-10,RIM-08,"[[7,6],true]",INVALID,INVALID,PASS,INVALID,control,dominio de la regla,1.0,sintética MET-01.2-C,REG
+PT-M18,RIM-08 UNVERIFIED,DEF-07 DEF-08 DEF-09 DEF-10,RIM-08,"[[7,6],false]",UNVERIFIED,UNVERIFIED,PASS,UNVERIFIED,control,dominio de la regla,1.0,sintética MET-01.2-C,REG
+PT-M18,RIM-09 VALID,OFF-01 OFF-02 OFF-03 OFF-04,RIM-09,"[[16,6,7,3],true]",VALID,VALID,PASS,VALID,control,dominio de la regla,1.0,sintética MET-01.2-C,REG
+PT-M18,RIM-09 INVALID,OFF-01 OFF-02 OFF-03 OFF-04,RIM-09,"[[15,6,7,3],true]",INVALID,INVALID,PASS,INVALID,control,dominio de la regla,1.0,sintética MET-01.2-C,REG
+PT-M18,RIM-09 UNVERIFIED,OFF-01 OFF-02 OFF-03 OFF-04,RIM-09,"[[15,6,7,3],false]",UNVERIFIED,UNVERIFIED,PASS,UNVERIFIED,control,dominio de la regla,1.0,sintética MET-01.2-C,REG
+PT-M18,RIM-10 VALID,OFF-01 OFF-02 OFF-03 OFF-04 OFF-05 OFF-06 OFF-07 OFF-08 OFF-09 OFF-10 DIS-01 DIS-02 DIS-03 DIS-05 DIS-06 DIS-08 DIS-09 DIS-10 DEF-01 DEF-02 DEF-03 DEF-04 DEF-05 DEF-06 DEF-07 DEF-08 DEF-09 DEF-10 DCP-01 DCP-02 DCP-03 DCP-04 DCP-05 DCP-06 DCP-07 DCP-08 GK-01 GK-02 GK-03 GK-04 GK-05 TER-01 TER-02 TER-03 TER-04 TER-05 TER-06 TER-07 TER-08,RIM-10,"[[13,6,7],true]",VALID,VALID,PASS,VALID,control,dominio de la regla,1.0,sintética MET-01.2-C,REG
+PT-M18,RIM-10 INVALID,OFF-01 OFF-02 OFF-03 OFF-04 OFF-05 OFF-06 OFF-07 OFF-08 OFF-09 OFF-10 DIS-01 DIS-02 DIS-03 DIS-05 DIS-06 DIS-08 DIS-09 DIS-10 DEF-01 DEF-02 DEF-03 DEF-04 DEF-05 DEF-06 DEF-07 DEF-08 DEF-09 DEF-10 DCP-01 DCP-02 DCP-03 DCP-04 DCP-05 DCP-06 DCP-07 DCP-08 GK-01 GK-02 GK-03 GK-04 GK-05 TER-01 TER-02 TER-03 TER-04 TER-05 TER-06 TER-07 TER-08,RIM-10,"[[14,6,7],true]",INVALID,INVALID,PASS,INVALID,control,dominio de la regla,1.0,sintética MET-01.2-C,REG
+PT-M18,RIM-10 UNVERIFIED,OFF-01 OFF-02 OFF-03 OFF-04 OFF-05 OFF-06 OFF-07 OFF-08 OFF-09 OFF-10 DIS-01 DIS-02 DIS-03 DIS-05 DIS-06 DIS-08 DIS-09 DIS-10 DEF-01 DEF-02 DEF-03 DEF-04 DEF-05 DEF-06 DEF-07 DEF-08 DEF-09 DEF-10 DCP-01 DCP-02 DCP-03 DCP-04 DCP-05 DCP-06 DCP-07 DCP-08 GK-01 GK-02 GK-03 GK-04 GK-05 TER-01 TER-02 TER-03 TER-04 TER-05 TER-06 TER-07 TER-08,RIM-10,"[[14,6,7],false]",UNVERIFIED,UNVERIFIED,PASS,UNVERIFIED,control,dominio de la regla,1.0,sintética MET-01.2-C,REG
+PT-M18,RIM-11 VALID,OFF-01 OFF-02 OFF-03 OFF-04 OFF-05 OFF-06 OFF-07 OFF-08 OFF-09 OFF-10 DIS-01 DIS-02 DIS-03 DIS-05 DIS-06 DIS-08 DIS-09 DIS-10 DEF-01 DEF-02 DEF-03 DEF-04 DEF-05 DEF-06 DEF-07 DEF-08 DEF-09 DEF-10 DCP-01 DCP-02 DCP-03 DCP-04 DCP-05 DCP-06 DCP-07 DCP-08 GK-01 GK-02 GK-03 GK-04 GK-05 TER-01 TER-02 TER-03 TER-04 TER-05 TER-06 TER-07 TER-08,RIM-11,"[[13,10,10,13],true]",VALID,VALID,PASS,VALID,control,dominio de la regla,1.0,sintética MET-01.2-C,REG
+PT-M18,RIM-11 INVALID,OFF-01 OFF-02 OFF-03 OFF-04 OFF-05 OFF-06 OFF-07 OFF-08 OFF-09 OFF-10 DIS-01 DIS-02 DIS-03 DIS-05 DIS-06 DIS-08 DIS-09 DIS-10 DEF-01 DEF-02 DEF-03 DEF-04 DEF-05 DEF-06 DEF-07 DEF-08 DEF-09 DEF-10 DCP-01 DCP-02 DCP-03 DCP-04 DCP-05 DCP-06 DCP-07 DCP-08 GK-01 GK-02 GK-03 GK-04 GK-05 TER-01 TER-02 TER-03 TER-04 TER-05 TER-06 TER-07 TER-08,RIM-11,"[[13,10,10,12],true]",INVALID,INVALID,PASS,INVALID,control,dominio de la regla,1.0,sintética MET-01.2-C,REG
+PT-M18,RIM-11 UNVERIFIED,OFF-01 OFF-02 OFF-03 OFF-04 OFF-05 OFF-06 OFF-07 OFF-08 OFF-09 OFF-10 DIS-01 DIS-02 DIS-03 DIS-05 DIS-06 DIS-08 DIS-09 DIS-10 DEF-01 DEF-02 DEF-03 DEF-04 DEF-05 DEF-06 DEF-07 DEF-08 DEF-09 DEF-10 DCP-01 DCP-02 DCP-03 DCP-04 DCP-05 DCP-06 DCP-07 DCP-08 GK-01 GK-02 GK-03 GK-04 GK-05 TER-01 TER-02 TER-03 TER-04 TER-05 TER-06 TER-07 TER-08,RIM-11,"[[13,10,10,12],false]",UNVERIFIED,UNVERIFIED,PASS,UNVERIFIED,control,dominio de la regla,1.0,sintética MET-01.2-C,REG
+PT-M18,RIM-12 VALID,OFF-01 OFF-02 OFF-03 OFF-04 OFF-05 OFF-06 OFF-07 OFF-08 OFF-09 OFF-10 DIS-01 DIS-02 DIS-03 DIS-05 DIS-06 DIS-08 DIS-09 DIS-10 DEF-01 DEF-02 DEF-03 DEF-04 DEF-05 DEF-06 DEF-07 DEF-08 DEF-09 DEF-10 DCP-01 DCP-02 DCP-03 DCP-04 DCP-05 DCP-06 DCP-07 DCP-08 GK-01 GK-02 GK-03 GK-04 GK-05 TER-01 TER-02 TER-03 TER-04 TER-05 TER-06 TER-07 TER-08,RIM-12,"[[6,3,2,1],true]",VALID,VALID,PASS,VALID,control,dominio de la regla,1.0,sintética MET-01.2-C,REG
+PT-M18,RIM-12 INVALID,OFF-01 OFF-02 OFF-03 OFF-04 OFF-05 OFF-06 OFF-07 OFF-08 OFF-09 OFF-10 DIS-01 DIS-02 DIS-03 DIS-05 DIS-06 DIS-08 DIS-09 DIS-10 DEF-01 DEF-02 DEF-03 DEF-04 DEF-05 DEF-06 DEF-07 DEF-08 DEF-09 DEF-10 DCP-01 DCP-02 DCP-03 DCP-04 DCP-05 DCP-06 DCP-07 DCP-08 GK-01 GK-02 GK-03 GK-04 GK-05 TER-01 TER-02 TER-03 TER-04 TER-05 TER-06 TER-07 TER-08,RIM-12,"[[7,3,2,1],true]",INVALID,INVALID,PASS,INVALID,control,dominio de la regla,1.0,sintética MET-01.2-C,REG
+PT-M18,RIM-12 UNVERIFIED,OFF-01 OFF-02 OFF-03 OFF-04 OFF-05 OFF-06 OFF-07 OFF-08 OFF-09 OFF-10 DIS-01 DIS-02 DIS-03 DIS-05 DIS-06 DIS-08 DIS-09 DIS-10 DEF-01 DEF-02 DEF-03 DEF-04 DEF-05 DEF-06 DEF-07 DEF-08 DEF-09 DEF-10 DCP-01 DCP-02 DCP-03 DCP-04 DCP-05 DCP-06 DCP-07 DCP-08 GK-01 GK-02 GK-03 GK-04 GK-05 TER-01 TER-02 TER-03 TER-04 TER-05 TER-06 TER-07 TER-08,RIM-12,"[[7,3,2,1],false]",UNVERIFIED,UNVERIFIED,PASS,UNVERIFIED,control,dominio de la regla,1.0,sintética MET-01.2-C,REG
+PT-M18,RIM-13 VALID,EXP-06 EXP-07 EXP-08 EXP-09,RIM-13,"[[{""A"":[""M"",""T"",3,null],""B"":[""M"",""T"",2,null],""C"":[""M"",""T"",1,null],""Z"":[""M"",""T"",50,null]},[[""A"",""B"",""H2"",10],[""B"",""C"",""H2"",30]],""A"",""cadena"",true],true]",VALID,VALID,PASS,VALID,control,dominio de la regla,1.0,sintética MET-01.2-C,REG
+PT-M18,RIM-13 INVALID,EXP-06 EXP-07 EXP-08 EXP-09,RIM-13,"[[{""A"":[""M"",""T"",3,null],""B"":[""M"",""T"",2,null],""C"":[""M"",""T"",1,null],""Z"":[""M"",""T"",50,null]},[[""A"",""B"",""H2"",10],[""B"",""C"",""H2"",5]],""A"",""cadena"",true],true]",INVALID,INVALID,PASS,INVALID,control,dominio de la regla,1.0,sintética MET-01.2-C,REG
+PT-M18,RIM-13 UNVERIFIED,EXP-06 EXP-07 EXP-08 EXP-09,RIM-13,"[[{""A"":[""M"",""T"",3,null],""B"":[""M"",""T"",2,null],""C"":[""M"",""T"",1,null],""Z"":[""M"",""T"",50,null]},[[""A"",""B"",""H2"",10],[""B"",""C"",""H2"",5]],""A"",""cadena"",true],false]",UNVERIFIED,UNVERIFIED,PASS,UNVERIFIED,control,dominio de la regla,1.0,sintética MET-01.2-C,REG
+PT-M18,RIM-14 VALID,GK-01 GK-02 GK-03,RIM-14,"[[7,2,5],true]",VALID,VALID,PASS,VALID,control,dominio de la regla,1.0,sintética MET-01.2-C,REG
+PT-M18,RIM-14 DIAGNOSTIC,GK-01 GK-02 GK-03,RIM-14,"[[8,2,5],true]",DIAGNOSTIC,DIAGNOSTIC,PASS,DIAGNOSTIC,control,dominio de la regla,1.0,sintética MET-01.2-C,REG
+PT-M18,RIM-15 VALID,DCP-01 DCP-02,RIM-15,"[[8,8],true]",VALID,VALID,PASS,VALID,control,dominio de la regla,1.0,sintética MET-01.2-C,REG
+PT-M18,RIM-15 DIAGNOSTIC,DCP-01 DCP-02,RIM-15,"[[8,7],true]",DIAGNOSTIC,DIAGNOSTIC,PASS,DIAGNOSTIC,control,dominio de la regla,1.0,sintética MET-01.2-C,REG
+PT-M17,contenido,OFF-01 DIS-04 EXP-08 EXP-09,,,"[{""A"":[""M"",""T"",3,null],""B"":[""M"",""T"",2,null],""C"":[""M"",""T"",1,null],""Z"":[""M"",""T"",50,null]},{""A"":[""M"",""T"",18,20],""B"":[""M"",""T"",12,20]},[[""A"",""B"",""H2"",10],[""B"",""C"",""H2"",30]]]","[{""A"":[""M"",""T"",3,null],""B"":[""M"",""T"",2,null],""C"":[""M"",""T"",1,null],""Z"":[""M"",""T"",50,null]},{""A"":[""M"",""T"",18,20],""B"":[""M"",""T"",12,20]},[[""A"",""B"",""H2"",10],[""B"",""C"",""H2"",30]]]",PASS,VALID,original,eventos,1.0,sintética MET-01.2-C,REG
+PT-M17,SHA-256,OFF-01 DIS-04 EXP-08 EXP-09,,,a94658211202761b21d6713e0ba336c13eba2abde03efd64a2bd425b962ae970,a94658211202761b21d6713e0ba336c13eba2abde03efd64a2bd425b962ae970,PASS,VALID,original,SHA-256,1.0,sintética MET-01.2-C,REG
+PT-M19,identificadores,todos,,,"[""DCP-01"",""DCP-02"",""DCP-03"",""DCP-04"",""DCP-05"",""DCP-06"",""DCP-07"",""DCP-08"",""DEF-01"",""DEF-02"",""DEF-03"",""DEF-04"",""DEF-05"",""DEF-06"",""DEF-07"",""DEF-08"",""DEF-09"",""DEF-10"",""DIS-01"",""DIS-02"",""DIS-03"",""DIS-04"",""DIS-05"",""DIS-06"",""DIS-07"",""DIS-08"",""DIS-09"",""DIS-10"",""EXP-01"",""EXP-02"",""EXP-03"",""EXP-04"",""EXP-05"",""EXP-06"",""EXP-07"",""EXP-08"",""EXP-09"",""EXP-10"",""GK-01"",""GK-02"",""GK-03"",""GK-04"",""GK-05"",""GK-06"",""OFF-01"",""OFF-02"",""OFF-03"",""OFF-04"",""OFF-05"",""OFF-06"",""OFF-07"",""OFF-08"",""OFF-09"",""OFF-10"",""OFF-11"",""OFF-12"",""TER-01"",""TER-02"",""TER-03"",""TER-04"",""TER-05"",""TER-06"",""TER-07"",""TER-08""]","[""DCP-01"",""DCP-02"",""DCP-03"",""DCP-04"",""DCP-05"",""DCP-06"",""DCP-07"",""DCP-08"",""DEF-01"",""DEF-02"",""DEF-03"",""DEF-04"",""DEF-05"",""DEF-06"",""DEF-07"",""DEF-08"",""DEF-09"",""DEF-10"",""DIS-01"",""DIS-02"",""DIS-03"",""DIS-04"",""DIS-05"",""DIS-06"",""DIS-07"",""DIS-08"",""DIS-09"",""DIS-10"",""EXP-01"",""EXP-02"",""EXP-03"",""EXP-04"",""EXP-05"",""EXP-06"",""EXP-07"",""EXP-08"",""EXP-09"",""EXP-10"",""GK-01"",""GK-02"",""GK-03"",""GK-04"",""GK-05"",""GK-06"",""OFF-01"",""OFF-02"",""OFF-03"",""OFF-04"",""OFF-05"",""OFF-06"",""OFF-07"",""OFF-08"",""OFF-09"",""OFF-10"",""OFF-11"",""OFF-12"",""TER-01"",""TER-02"",""TER-03"",""TER-04"",""TER-05"",""TER-06"",""TER-07"",""TER-08""]",PASS,VALID,original,eventos,1.0,sintética MET-01.2-C,REG
+PT-M19,OFF-01,OFF-01,,OFF-01,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,OFF-02,OFF-02,,OFF-02,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,OFF-03,OFF-03,,OFF-03,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,OFF-04,OFF-04,,OFF-04,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,OFF-05,OFF-05,,OFF-05,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,OFF-06,OFF-06,,OFF-06,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,OFF-07,OFF-07,,OFF-07,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,OFF-08,OFF-08,,OFF-08,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,OFF-09,OFF-09,,OFF-09,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,OFF-10,OFF-10,,OFF-10,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,OFF-11,OFF-11,,OFF-11,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,OFF-12,OFF-12,,OFF-12,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,DIS-01,DIS-01,,DIS-01,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,DIS-02,DIS-02,,DIS-02,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,DIS-03,DIS-03,,DIS-03,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,DIS-04,DIS-04,,DIS-04,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,DIS-05,DIS-05,,DIS-05,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,DIS-06,DIS-06,,DIS-06,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,DIS-07,DIS-07,,DIS-07,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,DIS-08,DIS-08,,DIS-08,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,DIS-09,DIS-09,,DIS-09,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,DIS-10,DIS-10,,DIS-10,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,DEF-01,DEF-01,,DEF-01,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,DEF-02,DEF-02,,DEF-02,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,DEF-03,DEF-03,,DEF-03,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,DEF-04,DEF-04,,DEF-04,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,DEF-05,DEF-05,,DEF-05,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,DEF-06,DEF-06,,DEF-06,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,DEF-07,DEF-07,,DEF-07,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,DEF-08,DEF-08,,DEF-08,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,DEF-09,DEF-09,,DEF-09,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,DEF-10,DEF-10,,DEF-10,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,DCP-01,DCP-01,,DCP-01,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,DCP-02,DCP-02,,DCP-02,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,DCP-03,DCP-03,,DCP-03,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,DCP-04,DCP-04,,DCP-04,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,DCP-05,DCP-05,,DCP-05,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,DCP-06,DCP-06,,DCP-06,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,DCP-07,DCP-07,,DCP-07,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,DCP-08,DCP-08,,DCP-08,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,GK-01,GK-01,,GK-01,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,GK-02,GK-02,,GK-02,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,GK-03,GK-03,,GK-03,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,GK-04,GK-04,,GK-04,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,GK-05,GK-05,,GK-05,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,GK-06,GK-06,,GK-06,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,TER-01,TER-01,,TER-01,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,TER-02,TER-02,,TER-02,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,TER-03,TER-03,,TER-03,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,TER-04,TER-04,,TER-04,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,TER-05,TER-05,,TER-05,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,TER-06,TER-06,,TER-06,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,TER-07,TER-07,,TER-07,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,TER-08,TER-08,,TER-08,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,EXP-01,EXP-01,,EXP-01,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,EXP-02,EXP-02,,EXP-02,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,EXP-03,EXP-03,,EXP-03,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,EXP-04,EXP-04,,EXP-04,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,EXP-05,EXP-05,,EXP-05,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,EXP-06,EXP-06,,EXP-06,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,EXP-07,EXP-07,,EXP-07,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,EXP-08,EXP-08,,EXP-08,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,EXP-09,EXP-09,,EXP-09,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,EXP-10,EXP-10,,EXP-10,True,True,PASS,VALID,estructura,contrato,1.0,sintética MET-01.2-C,REG
+PT-M19,duplicado,OFF-01,,,INVALID,INVALID,PASS,INVALID,original,eventos,1.0,sintética MET-01.2-C,REG
+PT-M19,versiones,OFF-01,,,"[""VALID"",{""agregacion"":""suma disjunta con igual definición, unidad y modalidad"",""comercial"":""UNVERIFIED"",""componentes"":""no aplica"",""derivadas"":[""absoluta"",""tasa con exposición compatible"",""acumulada disjunta""],""dominio"":""entero >= 0"",""exposicion"":""EXP-01 para intensidad individual"",""familia"":""Producción ofensiva"",""fuente"":""MET-01.2-C §4, compatibilidad sintética"",""homologacion"":""UNVERIFIED"",""id"":""OFF-01"",""integridad"":[""dominio"",""contexto"",""RIM-01"",""RIM-04"",""RIM-06"",""RIM-09"",""RIM-10"",""RIM-11"",""RIM-12""],""naturaleza"":""conteo"",""nombre"":""Remates totales"",""observacion"":[""equipo-encuentro"",""jugador-encuentro"",""encuentro""],""origen"":""original"",""periodos"":[""H1+añadido"",""H2+añadido"",""REG""],""relaciones"":[""EXP-01"",""OFF-02"",""OFF-03"",""OFF-04""],""soporte_candidato"":""discreto no negativo"",""tecnico"":""off_01"",""unidad"":""eventos"",""version"":""1.0"",""version_mapa"":""1.0""},{""agregacion"":""suma disjunta con igual definición, unidad y modalidad"",""comercial"":""UNVERIFIED"",""componentes"":""no aplica"",""derivadas"":[""absoluta"",""tasa con exposición compatible"",""acumulada disjunta""],""dominio"":""entero >= 0"",""exposicion"":""EXP-01 para intensidad individual"",""familia"":""Producción ofensiva"",""fuente"":""MET-01.2-C §4, compatibilidad sintética"",""homologacion"":""UNVERIFIED"",""id"":""OFF-01"",""integridad"":[""dominio"",""contexto"",""RIM-01"",""RIM-04"",""RIM-06"",""RIM-09"",""RIM-10"",""RIM-11"",""RIM-12""],""naturaleza"":""conteo"",""nombre"":""Remates sintéticos revisados"",""observacion"":[""equipo-encuentro"",""jugador-encuentro"",""encuentro""],""origen"":""original"",""periodos"":[""H1+añadido"",""H2+añadido"",""REG""],""relaciones"":[""EXP-01"",""OFF-02"",""OFF-03"",""OFF-04""],""soporte_candidato"":""discreto no negativo"",""tecnico"":""off_01"",""unidad"":""eventos"",""version"":""2.0"",""version_mapa"":""1.0""}]","[""VALID"",{""agregacion"":""suma disjunta con igual definición, unidad y modalidad"",""comercial"":""UNVERIFIED"",""componentes"":""no aplica"",""derivadas"":[""absoluta"",""tasa con exposición compatible"",""acumulada disjunta""],""dominio"":""entero >= 0"",""exposicion"":""EXP-01 para intensidad individual"",""familia"":""Producción ofensiva"",""fuente"":""MET-01.2-C §4, compatibilidad sintética"",""homologacion"":""UNVERIFIED"",""id"":""OFF-01"",""integridad"":[""dominio"",""contexto"",""RIM-01"",""RIM-04"",""RIM-06"",""RIM-09"",""RIM-10"",""RIM-11"",""RIM-12""],""naturaleza"":""conteo"",""nombre"":""Remates totales"",""observacion"":[""equipo-encuentro"",""jugador-encuentro"",""encuentro""],""origen"":""original"",""periodos"":[""H1+añadido"",""H2+añadido"",""REG""],""relaciones"":[""EXP-01"",""OFF-02"",""OFF-03"",""OFF-04""],""soporte_candidato"":""discreto no negativo"",""tecnico"":""off_01"",""unidad"":""eventos"",""version"":""1.0"",""version_mapa"":""1.0""},{""agregacion"":""suma disjunta con igual definición, unidad y modalidad"",""comercial"":""UNVERIFIED"",""componentes"":""no aplica"",""derivadas"":[""absoluta"",""tasa con exposición compatible"",""acumulada disjunta""],""dominio"":""entero >= 0"",""exposicion"":""EXP-01 para intensidad individual"",""familia"":""Producción ofensiva"",""fuente"":""MET-01.2-C §4, compatibilidad sintética"",""homologacion"":""UNVERIFIED"",""id"":""OFF-01"",""integridad"":[""dominio"",""contexto"",""RIM-01"",""RIM-04"",""RIM-06"",""RIM-09"",""RIM-10"",""RIM-11"",""RIM-12""],""naturaleza"":""conteo"",""nombre"":""Remates sintéticos revisados"",""observacion"":[""equipo-encuentro"",""jugador-encuentro"",""encuentro""],""origen"":""original"",""periodos"":[""H1+añadido"",""H2+añadido"",""REG""],""relaciones"":[""EXP-01"",""OFF-02"",""OFF-03"",""OFF-04""],""soporte_candidato"":""discreto no negativo"",""tecnico"":""off_01"",""unidad"":""eventos"",""version"":""2.0"",""version_mapa"":""1.0""}]",PASS,VALID,original,eventos,1.0,sintética MET-01.2-C,REG
+PT-M19,texto,OFF-01,,,UNVERIFIED,UNVERIFIED,PASS,UNVERIFIED,original,eventos,1.0,sintética MET-01.2-C,REG
+PT-M19,mapa obsoleto,OFF-01,,"{""campo"":""Remates totales"",""definicion"":""1.0"",""evidencia"":""fixture"",""id"":""OFF-01"",""proveedor"":""sintético"",""version"":""2.0""}",INCOMPATIBLE,INCOMPATIBLE,PASS,INCOMPATIBLE,original,eventos,1.0,sintética MET-01.2-C,REG
+PT-M19,OFF-110.4,OFF-11,,0.4,True,True,PASS,VALID,dominio,modelo,1.0,sintética MET-01.2-C,REG
+PT-M19,OFF-12inf,OFF-12,,inf,False,False,PASS,VALID,dominio,modelo,1.0,sintética MET-01.2-C,REG
+PT-M19,OFF-11-1,OFF-11,,-1,False,False,PASS,VALID,dominio,modelo,1.0,sintética MET-01.2-C,REG
+PT-M19,EXP-04'lateral',EXP-04,,lateral,True,True,PASS,VALID,dominio,categoría,1.0,sintética MET-01.2-C,REG
+PT-M19,EXP-022,EXP-02,,2,False,False,PASS,VALID,dominio,binaria,1.0,sintética MET-01.2-C,REG
+PT-M19,"EXP-06{'periodo': 'H1', 'minuto': 4}",EXP-06,,"{""minuto"":4,""periodo"":""H1""}",False,False,PASS,VALID,dominio,instante,1.0,sintética MET-01.2-C,REG
+PT-M19,"EXP-07{'periodo': 'H2', 'minuto': 95, 'reloj': 'absoluto'}",EXP-07,,"{""minuto"":95,""periodo"":""H2"",""reloj"":""absoluto""}",True,True,PASS,VALID,dominio,instante,1.0,sintética MET-01.2-C,REG
+EX-M04,segundos,EXP-01,,"[[""EXP-01"",""1.0"",""jugador-encuentro"",""minutos"",""original"",""REG"",60],[""EXP-01"",""1.0"",""jugador-encuentro"",""segundos"",""original"",""REG"",60]]",INCOMPATIBLE,INCOMPATIBLE,PASS,INCOMPATIBLE,suma,minutos,1.0,sintética MET-01.2-C,REG
+EX-M04,equipo-encuentro,EXP-01,,"[[""EXP-01"",""1.0"",""jugador-encuentro"",""minutos"",""original"",""REG"",60],[""EXP-01"",""1.0"",""equipo-encuentro"",""minutos"",""original"",""REG"",60]]",INCOMPATIBLE,INCOMPATIBLE,PASS,INCOMPATIBLE,suma,minutos,1.0,sintética MET-01.2-C,REG
+EX-M05,ajustada,EXP-01,,"[[""EXP-01"",""1.0"",""jugador-encuentro"",""minutos"",""original"",""REG"",60],[""EXP-01"",""1.0"",""jugador-encuentro"",""minutos"",""ajustada"",""REG"",60]]",INCOMPATIBLE,INCOMPATIBLE,PASS,INCOMPATIBLE,suma,minutos,1.0,sintética MET-01.2-C,REG
+EX-M04,compatible,EXP-01,,"[[""EXP-01"",""1.0"",""jugador-encuentro"",""minutos"",""original"",""REG"",60],[""EXP-01"",""1.0"",""jugador-encuentro"",""minutos"",""original"",""REG"",60]]",120,120,PASS,VALID,suma,minutos,1.0,sintética MET-01.2-C,REG
+EX-M06,ausente,OFF-01,,"{""mutante"":""ZERO""}","[""ABSENT"",true]","[""ABSENT"",true]",PASS,VALID,mutación,control,1.0,sintética MET-01.2-C,REG
+EX-M06,media,DIS-04,,"{""mutante"":""4/5""}","[""79/110"",true]","[""79/110"",true]",PASS,VALID,mutación,control,1.0,sintética MET-01.2-C,REG
+EX-M06,prórroga,OFF-01,,"{""mutante"":[48,95,95]}","[[48,95],true]","[[48,95],true]",PASS,VALID,mutación,control,1.0,sintética MET-01.2-C,REG
+EX-M06,original,OFF-01,,"{""mutante"":false}","[true,true]","[true,true]",PASS,VALID,mutación,control,1.0,sintética MET-01.2-C,REG
+EX-M06,negativo,OFF-01,,"{""mutante"":true}","[false,true]","[false,true]",PASS,VALID,mutación,control,1.0,sintética MET-01.2-C,REG
+PT-M20,PID distinto,todos,,A y B,True,True,PASS,VALID,reproducción,control,1.0,procesos locales,REG
+PT-M20,contenido,todos,,A y B,True,True,PASS,VALID,reproducción,control,1.0,procesos locales,REG
+PT-M20,SHA-256,todos,,A y B,548b0665208369f3ff830241a4df9779fde011f4e16afb78ac28e1c34b64177d,548b0665208369f3ff830241a4df9779fde011f4e16afb78ac28e1c34b64177d,PASS,VALID,reproducción,control,1.0,procesos locales,REG

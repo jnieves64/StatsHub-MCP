@@ -1,0 +1,49 @@
+--- version_A.txt
++++ individual.py
+@@ -69,7 +69,8 @@
+   av=row.get('available');require(av,I)
+   if m.utc(av)>m.utc(o['cut']): # FUTURE
+    future+=1;continue
+-  require(row.get('end'),I);require(row.get('id')!=o['game'])
++  require(row.get('id')!=o['game'])
++  require(row.get('end'),I)
+   if m.utc(row['end'])>=m.utc(o['cut']):future+=1;continue
+   require(row['id'] in frame and type(row.get('revision'))==int and row['revision']>=1)
+   for k in ('player','team','league','season','var','period','mode','contract','unit'):
+@@ -140,6 +141,7 @@
+  for r in rows:
+   x,y=r['x'],r.get('total');i=r[key]
+   if r.get('partition') is not True or y==None:bad[i]=I
++  elif any(key in r.get('total_scope',{}) and r['total_scope'][key]!=r[key] for key in ('id','team','var','contract','period','role','z')):bad[i]=B
+   elif type(y)!=int or x>y:bad[i]=B
+   elif y==0:bad[i]=N
+   else:pairs.append((i,frac(r['w']),x,y))
+@@ -233,6 +235,7 @@
+  for r in parts:
+   if r.get('team')!=o['team'] or not number(r.get('value')):return B
+   if any(k in r and r[k]!=q[k] for k in ('var','period','scale','scenario','game')):return B
++  if 'available' in r and when(r['available'],o['cut']):return when(r['available'],o['cut'])
+  delta=frac(q['total'])-sum(frac(r['value']) for r in parts)
+  return B if delta<0 else delta
+ def safe(fn,*args):
+@@ -315,6 +318,7 @@
+  sc=safe(scenarios,o,ctx.get('scenarios'),d,prop)
+  for key,x in zip(('scenario','appearance','conditional','minutes','scenario_spread'),sc if isinstance(sc,list) else [sc]*5):v[key]=x
+  return v
++LABELS={'history':'media condicionada a aparición y rol','joint':'proporción conjunta','rate':'ES-06 ponderada','pooled':'ES-05 agrupada','simple':'ES-04 media de tasas','projection':'volumen condicionado a minutos','share':'cuota de producción por régimen','contribution':'volumen condicionado al régimen colectivo','collective':'referencia de equipo','residual':'residual sin asignar','adjusted':'media de aparición ajustada','regularized':'media de aparición regularizada','blend':'media de aparición combinada','spread':'dispersión entre estimaciones','scenario':'media incondicional hipotética','appearance':'masa de aparición sintética','minutes':'minutos hipotéticos','conditional':'media de escenarios con aparición','scenario_spread':'dispersión entre medias de escenarios'}
+ def estimate_individual(objective,sample,exposure,context,policy=None):
+  data=canon(dict(objective=objective,sample=sample,exposure=exposure,context=context,policy=policy))
+  o=objective;d=dict(excluded={},ids=[],mass=0,ess=N)
+@@ -333,10 +337,11 @@
+   n=len(d['ids'])
+   if field in ('rate','pooled','simple','projection'):n=len(d.get('exposure',{}).get('pairs',[]))
+   if field in ('share','contribution'):n=len(d.get('valid_pairs',[]))
++  if field=='collective':n=d.get('reference',{}).get('output',{}).get('n',0)
+   reason=rf.emit(x,o,n,minimum)
+   if number(x) and ((field=='regularized' and d.get('pure')) or (field in ('rate','pooled','simple','projection') and B in d.get('exposure',{}).get('diagnostic',{}).values())):reason=['ABSTAIN','referencia pura o conflicto de exposición']
+   if number(x) and field in ('contribution','collective') and d.get('reference',{}).get('output',{}).get('decision',['ABSTAIN'])[0]!='EMIT':reason=['ABSTAIN','referencia no emitible']
+-  results[field]=dict(model_id=f'MI-{j:02}',version=L0,estimand_id=field,state=rf.state(x),value=str(frac(x)) if number(x) else None,decision=reason[0],cause=reason[1],unit=unit,scale='jugador-encuentro' if field not in ('collective','residual') else 'equipo-encuentro',n=n)
++  results[field]=dict(estimand=LABELS[field],model_id=f'MI-{j:02}',version=L0,estimand_id=field,state=rf.state(x),value=str(frac(x)) if number(x) else None,decision=reason[0],cause=reason[1],unit=unit,scale='jugador-encuentro' if field not in ('collective','residual') else 'equipo-encuentro',n=n)
+  out=clean(dict(version=L0,objective=o,config_id=uid(data),results=results,diagnostic=d,dependencies=dict(context=context,exposure=exposure,policy=policy),limits=['sintético','sin calibración ni independencia inferida']))
+  out['materialization_id']=uid(out)
+  return out

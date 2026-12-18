@@ -1,0 +1,86 @@
+import ajuste
+def clean(x):
+ if type(x)==float and not isfinite(x):return {'nonfinite':str(x)}
+ if isinstance(x,dict):return {k:clean(v) for k,v in x.items()}
+ if isinstance(x,(list,tuple)):return [clean(v) for v in x]
+ return x
+def gate(o,q):
+ c=cat[o['var']]
+ if c['naturaleza']=='conteo':return None
+ if not q or not all(q.get(k) for k in ('id','time','source','version','scale')) or m.utc(q['time'])>m.utc(o['cut']):return I
+ if q['version']!='v1' or q['scale']!=c['unidad']:return B
+ if c['naturaleza']=='proporción':
+  if not q.get('base') or q.get('eligible') is None:return I
+  if q['eligible'] is not True or q['base']!={'DIS-04':'intentos','DIS-07':'tiempo','GK-06':'tiros'}[o['var']]:return B
+def direct(o,branches,alpha=F(1,2),minimum=None,tags=(),via=False,cfg=None):
+ status=validate(o)
+ if status!='VALID':return status
+ cfg=cfg or {};q=cfg.get('proof');k=o['var'];contract=cat[k]
+ branches=deepcopy(branches)
+ for item in branches.values():item['rows'].sort(key=lambda x:dump(clean(x)))
+ sig={s:signal(o,side=s,via=via,**branches[s]) if s in branches else I for s in ('P','C','b')}
+ conf=clean(dict(objective=o,alpha=alpha,minimum=minimum,tags=tags,settings=cfg,branches=branches,version='1.0.0'))
+ overlaps={}
+ for l,r in [('P','C'),('P','b'),('C','b')]:
+  if isinstance(sig[l],dict) and isinstance(sig[r],dict):overlaps[l+r]=[overlap(sig[l],sig[r],f) for f in ('events','valid_events')]
+ data={s:v['value'] if type(v)==dict else v for s,v in sig.items()}
+ p,c,b=[data[s] for s in ('P','C','b')]
+ counts={s:v['n'] if type(v)==dict else 0 for s,v in sig.items()}
+ results=[];block=gate(o,q);detail={}
+ def resolve(active,calc):
+  vals=[data[s] for s in active]
+  if B in vals:return B
+  if I in vals:return I
+  if N in vals:return N
+  return calc()
+ def register(j,v,active,n=None):
+  mid=f'CM-{j:02}'
+  if classify(k,j)['estado']==N:v=N
+  elif block:v=block
+  if v is None:v=I
+  if v not in (B,I,N) and (not valid(v) or contract['naturaleza']=='proporción' and v>1):v=B
+  if n is None:n=min([counts[s] for s in active],default=0)
+  dec=emit(v,o,n,minimum)
+  if j==5 and cfg.get('mass')==0:dec=['ABSTAIN','referencia pura']
+  results.append(dict(model_id=mid,version=o['contract'],state=state(v),value=v if valid(v) else None,dependencies=active,inactive={s:state(data[s]) for s in data if s not in active},decision=dec,cause=state(v) if not valid(v) else dec[1],n=n,unit=contract['unidad'],scale=o['scale'],estimand='media por equipo-encuentro',config_id=uid(conf)))
+  data[mid]=v;counts[mid]=n
+ if cfg.get('pairs') is not None:
+  pairs=proportions(k,cfg['pairs']);detail['pairs']=pairs
+  p=data['P']=pairs['means'][1] if isinstance(pairs,dict) else pairs
+ register(1,p,['P'])
+ active=['P'] if alpha==1 else ['C'] if alpha==0 else ['P','C']
+ v=I if alpha is None else B if not valid(alpha) or alpha>1 or len(active)==2 and B in overlaps.get('PC',[]) else resolve(active,lambda:convex(p,c,alpha))
+ register(2,v,active)
+ active=['P','C','b']
+ register(3,B if any(B in x for x in overlaps.values()) else resolve(active,lambda:normalized(p,c,b,k)),active)
+ q=q or {}
+ coef=ajuste.coefficient(k,cfg.get('eta'),q.get('source'),q.get('time'),cfg.get('e'),o['cut'],proof=q)
+ detail['method']='parámetros externos'
+ register(4,coef,['eta','exposure','source'],int(valid(coef)))
+ mass,z=cfg.get('mass'),cfg.get('k')
+ active=(['CM-01'] if mass else [])+(['b'] if z else [])
+ if None in (mass,z):v=I
+ elif not valid(mass) or not valid(z):v=B
+ else:v=resolve(active,lambda:shrink(data['CM-01'],b,mass,z,cfg.get('authorization'),o['cut']))
+ register(5,v,active)
+ w=cfg.get('weights');ids=['CM-02','CM-03']
+ if w is None:mix=I
+ elif not isinstance(w,list) or len(w)!=2 or cfg.get('component_scale',o['scale'])!=o['scale']:mix=B
+ else:mix=weighted([data[s] for s in ids],w,cfg.get('graph'))
+ detail['dispersion']=mix[1] if isinstance(mix,list) else None
+ register(6,mix[0] if isinstance(mix,list) else mix,[s for s,x in zip(ids,w or []) if x])
+ aux=None
+ if 'values' in cfg:aux=scenario(dict(enumerate(cfg['values'])),w,q,o['cut'])
+ if 'tags' in cfg:aux=adjust(cfg['x'],cfg['tags'],'home',cfg['factor'])
+ if 'transfer' in cfg:aux=transfer(cfg['x'],cfg['transfer'],o)
+ if cfg.get('operation')=='subset':aux=subset(cfg['x'],cfg['y'])
+ if cfg.get('operation')=='total':
+  other=o|dict(team=o['rival'],rival=o['team'],home=not o['home'])|cfg.get('other',{})
+  aux=total(o,other,cfg['x'],cfg['y'],cfg.get('frame'))
+ out=dict(objective_id=uid(o),config_id=uid(conf),configuration=conf,signals=sig,overlap=overlaps,results=results,detail=detail,aux=aux)
+ if aux is not None:
+  val=aux
+  if isinstance(aux,list):val=(aux[0] if aux[0] in (B,I) else aux[1]) if cfg.get('operation')=='subset' else aux[0]
+  out['auxiliary']=dict(state=state(val),value=val if valid(val) else None,decision=emit(val,o,1,minimum),dependencies=['componentes','contexto'],inactive={})
+ out['materialization_id']=uid(out)
+ return out

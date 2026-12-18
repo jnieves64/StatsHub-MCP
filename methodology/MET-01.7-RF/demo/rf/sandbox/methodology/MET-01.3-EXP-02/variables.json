@@ -1,0 +1,2862 @@
+[
+  {
+    "id": "OFF-01",
+    "tecnico": "off_01",
+    "nombre": "Remates totales",
+    "version": "1.0",
+    "familia": "Producción ofensiva",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "EXP-01",
+      "OFF-02",
+      "OFF-03",
+      "OFF-04"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-06",
+      "RIM-09",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "OFF-02",
+    "tecnico": "off_02",
+    "nombre": "Tiros a puerta",
+    "version": "1.0",
+    "familia": "Producción ofensiva",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "EXP-01",
+      "OFF-01",
+      "OFF-03",
+      "OFF-04"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-06",
+      "RIM-09",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "OFF-03",
+    "tecnico": "off_03",
+    "nombre": "Remates fuera de puerta",
+    "version": "1.0",
+    "familia": "Producción ofensiva",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "EXP-01",
+      "OFF-01",
+      "OFF-02",
+      "OFF-04"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-09",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "OFF-04",
+    "tecnico": "off_04",
+    "nombre": "Remates bloqueados",
+    "version": "1.0",
+    "familia": "Producción ofensiva",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "EXP-01",
+      "OFF-01",
+      "OFF-02",
+      "OFF-03"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-09",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "OFF-05",
+    "tecnico": "off_05",
+    "nombre": "Remates dentro del área",
+    "version": "1.0",
+    "familia": "Producción ofensiva",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "EXP-01"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "OFF-06",
+    "tecnico": "off_06",
+    "nombre": "Remates fuera del área",
+    "version": "1.0",
+    "familia": "Producción ofensiva",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "EXP-01"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "OFF-07",
+    "tecnico": "off_07",
+    "nombre": "Remates de cabeza",
+    "version": "1.0",
+    "familia": "Producción ofensiva",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "EXP-01"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "OFF-08",
+    "tecnico": "off_08",
+    "nombre": "Goles",
+    "version": "1.0",
+    "familia": "Producción ofensiva",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "EXP-01"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "OFF-09",
+    "tecnico": "off_09",
+    "nombre": "Asistencias",
+    "version": "1.0",
+    "familia": "Producción ofensiva",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "EXP-01"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "OFF-10",
+    "tecnico": "off_10",
+    "nombre": "Pases clave",
+    "version": "1.0",
+    "familia": "Producción ofensiva",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "EXP-01"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "OFF-11",
+    "tecnico": "off_11",
+    "nombre": "Goles esperados",
+    "version": "1.0",
+    "familia": "Producción ofensiva",
+    "naturaleza": "modelo",
+    "dominio": "real finito >= 0",
+    "unidad": "eventos esperados",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "no aplica",
+    "componentes": "no aplica",
+    "agregacion": "bloqueada sin modelo común con igual definición, unidad y modalidad",
+    "origen": "estimación",
+    "derivadas": [],
+    "relaciones": [],
+    "integridad": [
+      "dominio",
+      "contexto"
+    ],
+    "soporte_candidato": "continuo no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "OFF-12",
+    "tecnico": "off_12",
+    "nombre": "Asistencias esperadas",
+    "version": "1.0",
+    "familia": "Producción ofensiva",
+    "naturaleza": "modelo",
+    "dominio": "real finito >= 0",
+    "unidad": "eventos esperados",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "no aplica",
+    "componentes": "no aplica",
+    "agregacion": "bloqueada sin modelo común con igual definición, unidad y modalidad",
+    "origen": "estimación",
+    "derivadas": [],
+    "relaciones": [],
+    "integridad": [
+      "dominio",
+      "contexto"
+    ],
+    "soporte_candidato": "continuo no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "DIS-01",
+    "tecnico": "dis_01",
+    "nombre": "Pases intentados",
+    "version": "1.0",
+    "familia": "Distribución y posesión",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "DIS-02",
+      "DIS-03",
+      "DIS-04",
+      "EXP-01"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-07",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "DIS-02",
+    "tecnico": "dis_02",
+    "nombre": "Pases completados",
+    "version": "1.0",
+    "familia": "Distribución y posesión",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "DIS-01",
+      "DIS-03",
+      "DIS-04",
+      "EXP-01"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-07",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "DIS-03",
+    "tecnico": "dis_03",
+    "nombre": "Pases incompletos",
+    "version": "1.0",
+    "familia": "Distribución y posesión",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "DIS-01",
+      "DIS-02",
+      "DIS-04",
+      "EXP-01"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-07",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "DIS-04",
+    "tecnico": "dis_04",
+    "nombre": "Precisión de pases",
+    "version": "1.0",
+    "familia": "Distribución y posesión",
+    "naturaleza": "proporción",
+    "dominio": "real finito [0,1]",
+    "unidad": "fracción",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "no aplica",
+    "componentes": "DIS-02 / DIS-01",
+    "agregacion": "recomponer componentes compatibles con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "media",
+      "razón agrupada con componentes"
+    ],
+    "relaciones": [
+      "DIS-01",
+      "DIS-02",
+      "DIS-03"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-02",
+      "RIM-05",
+      "RIM-07"
+    ],
+    "soporte_candidato": "acotado",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "DIS-05",
+    "tecnico": "dis_05",
+    "nombre": "Centros intentados",
+    "version": "1.0",
+    "familia": "Distribución y posesión",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "EXP-01"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "DIS-06",
+    "tecnico": "dis_06",
+    "nombre": "Centros completados",
+    "version": "1.0",
+    "familia": "Distribución y posesión",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "EXP-01"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "DIS-07",
+    "tecnico": "dis_07",
+    "nombre": "Posesión del balón",
+    "version": "1.0",
+    "familia": "Distribución y posesión",
+    "naturaleza": "proporción",
+    "dominio": "real finito [0,1]",
+    "unidad": "fracción",
+    "observacion": [
+      "equipo-encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "no aplica",
+    "componentes": "BLOCKED: base de posesión sin definir",
+    "agregacion": "recomponer componentes compatibles con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "media",
+      "razón agrupada con componentes"
+    ],
+    "relaciones": [],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-02",
+      "RIM-05"
+    ],
+    "soporte_candidato": "acotado",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "DIS-08",
+    "tecnico": "dis_08",
+    "nombre": "Toques de balón",
+    "version": "1.0",
+    "familia": "Distribución y posesión",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "EXP-01"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "DIS-09",
+    "tecnico": "dis_09",
+    "nombre": "Regates intentados",
+    "version": "1.0",
+    "familia": "Distribución y posesión",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "EXP-01"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "DIS-10",
+    "tecnico": "dis_10",
+    "nombre": "Regates exitosos",
+    "version": "1.0",
+    "familia": "Distribución y posesión",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "EXP-01"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "DEF-01",
+    "tecnico": "def_01",
+    "nombre": "Entradas totales",
+    "version": "1.0",
+    "familia": "Comportamiento defensivo",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "EXP-01"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "DEF-02",
+    "tecnico": "def_02",
+    "nombre": "Entradas ganadas",
+    "version": "1.0",
+    "familia": "Comportamiento defensivo",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "EXP-01"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "DEF-03",
+    "tecnico": "def_03",
+    "nombre": "Intercepciones",
+    "version": "1.0",
+    "familia": "Comportamiento defensivo",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "EXP-01"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "DEF-04",
+    "tecnico": "def_04",
+    "nombre": "Despejes",
+    "version": "1.0",
+    "familia": "Comportamiento defensivo",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "EXP-01"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "DEF-05",
+    "tecnico": "def_05",
+    "nombre": "Bloqueos defensivos de remates",
+    "version": "1.0",
+    "familia": "Comportamiento defensivo",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "EXP-01"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "DEF-06",
+    "tecnico": "def_06",
+    "nombre": "Recuperaciones",
+    "version": "1.0",
+    "familia": "Comportamiento defensivo",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "EXP-01"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "DEF-07",
+    "tecnico": "def_07",
+    "nombre": "Duelos disputados",
+    "version": "1.0",
+    "familia": "Comportamiento defensivo",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "DEF-08",
+      "DEF-09",
+      "DEF-10",
+      "EXP-01"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-08",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "DEF-08",
+    "tecnico": "def_08",
+    "nombre": "Duelos ganados",
+    "version": "1.0",
+    "familia": "Comportamiento defensivo",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "DEF-07",
+      "DEF-09",
+      "DEF-10",
+      "EXP-01"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-08",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "DEF-09",
+    "tecnico": "def_09",
+    "nombre": "Duelos aéreos disputados",
+    "version": "1.0",
+    "familia": "Comportamiento defensivo",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "DEF-07",
+      "DEF-08",
+      "DEF-10",
+      "EXP-01"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-08",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "DEF-10",
+    "tecnico": "def_10",
+    "nombre": "Duelos aéreos ganados",
+    "version": "1.0",
+    "familia": "Comportamiento defensivo",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "DEF-07",
+      "DEF-08",
+      "DEF-09",
+      "EXP-01"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-08",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "DCP-01",
+    "tecnico": "dcp_01",
+    "nombre": "Faltas cometidas",
+    "version": "1.0",
+    "familia": "Disciplina y arbitraje",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro",
+      "árbitro-encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "DCP-02",
+      "EXP-01"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12",
+      "RIM-15"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "DCP-02",
+    "tecnico": "dcp_02",
+    "nombre": "Faltas recibidas",
+    "version": "1.0",
+    "familia": "Disciplina y arbitraje",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro",
+      "árbitro-encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "DCP-01",
+      "EXP-01"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12",
+      "RIM-15"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "DCP-03",
+    "tecnico": "dcp_03",
+    "nombre": "Primeras tarjetas amarillas",
+    "version": "1.0",
+    "familia": "Disciplina y arbitraje",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro",
+      "árbitro-encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "EXP-01"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "DCP-04",
+    "tecnico": "dcp_04",
+    "nombre": "Segundas tarjetas amarillas",
+    "version": "1.0",
+    "familia": "Disciplina y arbitraje",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro",
+      "árbitro-encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "EXP-01"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "DCP-05",
+    "tecnico": "dcp_05",
+    "nombre": "Tarjetas rojas directas",
+    "version": "1.0",
+    "familia": "Disciplina y arbitraje",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro",
+      "árbitro-encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "EXP-01"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "DCP-06",
+    "tecnico": "dcp_06",
+    "nombre": "Expulsiones",
+    "version": "1.0",
+    "familia": "Disciplina y arbitraje",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro",
+      "árbitro-encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "EXP-01"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "DCP-07",
+    "tecnico": "dcp_07",
+    "nombre": "Penaltis cometidos",
+    "version": "1.0",
+    "familia": "Disciplina y arbitraje",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro",
+      "árbitro-encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "EXP-01"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "DCP-08",
+    "tecnico": "dcp_08",
+    "nombre": "Penaltis recibidos",
+    "version": "1.0",
+    "familia": "Disciplina y arbitraje",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro",
+      "árbitro-encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "EXP-01"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "GK-01",
+    "tecnico": "gk_01",
+    "nombre": "Atajadas",
+    "version": "1.0",
+    "familia": "Portería",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "EXP-01",
+      "GK-02",
+      "GK-03"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12",
+      "RIM-14"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "GK-02",
+    "tecnico": "gk_02",
+    "nombre": "Goles concedidos",
+    "version": "1.0",
+    "familia": "Portería",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "EXP-01",
+      "GK-01",
+      "GK-03"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12",
+      "RIM-14"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "GK-03",
+    "tecnico": "gk_03",
+    "nombre": "Tiros a puerta enfrentados",
+    "version": "1.0",
+    "familia": "Portería",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "EXP-01",
+      "GK-01",
+      "GK-02"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12",
+      "RIM-14"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "GK-04",
+    "tecnico": "gk_04",
+    "nombre": "Penaltis enfrentados",
+    "version": "1.0",
+    "familia": "Portería",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "EXP-01"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "GK-05",
+    "tecnico": "gk_05",
+    "nombre": "Penaltis atajados",
+    "version": "1.0",
+    "familia": "Portería",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "EXP-01"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "GK-06",
+    "tecnico": "gk_06",
+    "nombre": "Proporción de atajadas",
+    "version": "1.0",
+    "familia": "Portería",
+    "naturaleza": "proporción",
+    "dominio": "real finito [0,1]",
+    "unidad": "fracción",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "no aplica",
+    "componentes": "BLOCKED: elegibilidad sin definir",
+    "agregacion": "recomponer componentes compatibles con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "media",
+      "razón agrupada con componentes"
+    ],
+    "relaciones": [],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-02",
+      "RIM-05"
+    ],
+    "soporte_candidato": "acotado",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "TER-01",
+    "tecnico": "ter_01",
+    "nombre": "Corners obtenidos",
+    "version": "1.0",
+    "familia": "Reanudaciones y comportamiento territorial",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "EXP-01"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "TER-02",
+    "tecnico": "ter_02",
+    "nombre": "Corners concedidos",
+    "version": "1.0",
+    "familia": "Reanudaciones y comportamiento territorial",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "no aplica",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "EXP-01"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "TER-03",
+    "tecnico": "ter_03",
+    "nombre": "Corners ejecutados",
+    "version": "1.0",
+    "familia": "Reanudaciones y comportamiento territorial",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "EXP-01"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "TER-04",
+    "tecnico": "ter_04",
+    "nombre": "Fueras de juego",
+    "version": "1.0",
+    "familia": "Reanudaciones y comportamiento territorial",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "EXP-01"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "TER-05",
+    "tecnico": "ter_05",
+    "nombre": "Saques de meta",
+    "version": "1.0",
+    "familia": "Reanudaciones y comportamiento territorial",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "EXP-01"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "TER-06",
+    "tecnico": "ter_06",
+    "nombre": "Saques de banda",
+    "version": "1.0",
+    "familia": "Reanudaciones y comportamiento territorial",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "EXP-01"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "TER-07",
+    "tecnico": "ter_07",
+    "nombre": "Tiros libres obtenidos",
+    "version": "1.0",
+    "familia": "Reanudaciones y comportamiento territorial",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "EXP-01"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "TER-08",
+    "tecnico": "ter_08",
+    "nombre": "Tiros libres ejecutados",
+    "version": "1.0",
+    "familia": "Reanudaciones y comportamiento territorial",
+    "naturaleza": "conteo",
+    "dominio": "entero >= 0",
+    "unidad": "eventos",
+    "observacion": [
+      "equipo-encuentro",
+      "jugador-encuentro",
+      "encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "EXP-01 para intensidad individual",
+    "componentes": "no aplica",
+    "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [
+      "absoluta",
+      "tasa con exposición compatible",
+      "acumulada disjunta"
+    ],
+    "relaciones": [
+      "EXP-01"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-01",
+      "RIM-04",
+      "RIM-10",
+      "RIM-11",
+      "RIM-12"
+    ],
+    "soporte_candidato": "discreto no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "EXP-01",
+    "tecnico": "exp_01",
+    "nombre": "Minutos disputados",
+    "version": "1.0",
+    "familia": "Exposición y participación",
+    "naturaleza": "duración",
+    "dominio": "real finito >= 0",
+    "unidad": "minutos",
+    "observacion": [
+      "jugador-encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "no aplica",
+    "componentes": "no aplica",
+    "agregacion": "suma de intervalos disjuntos del participante con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [],
+    "relaciones": [],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-03",
+      "RIM-04"
+    ],
+    "soporte_candidato": "continuo no negativo",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "EXP-02",
+    "tecnico": "exp_02",
+    "nombre": "Titularidad",
+    "version": "1.0",
+    "familia": "Exposición y participación",
+    "naturaleza": "binaria",
+    "dominio": "entero 0 o 1",
+    "unidad": "indicador",
+    "observacion": [
+      "jugador-encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "no aplica",
+    "componentes": "no aplica",
+    "agregacion": "sin suma con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [],
+    "relaciones": [],
+    "integridad": [
+      "dominio",
+      "contexto"
+    ],
+    "soporte_candidato": "binario",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "EXP-03",
+    "tecnico": "exp_03",
+    "nombre": "Participación efectiva",
+    "version": "1.0",
+    "familia": "Exposición y participación",
+    "naturaleza": "binaria",
+    "dominio": "entero 0 o 1",
+    "unidad": "indicador",
+    "observacion": [
+      "jugador-encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "no aplica",
+    "componentes": "no aplica",
+    "agregacion": "sin suma con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [],
+    "relaciones": [],
+    "integridad": [
+      "dominio",
+      "contexto"
+    ],
+    "soporte_candidato": "binario",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "EXP-04",
+    "tecnico": "exp_04",
+    "nombre": "Posición desempeñada",
+    "version": "1.0",
+    "familia": "Exposición y participación",
+    "naturaleza": "categoría",
+    "dominio": "texto no vacío",
+    "unidad": "etiqueta",
+    "observacion": [
+      "jugador-encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "no aplica",
+    "componentes": "no aplica",
+    "agregacion": "sin suma con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [],
+    "relaciones": [],
+    "integridad": [
+      "dominio",
+      "contexto"
+    ],
+    "soporte_candidato": "nominal",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "EXP-05",
+    "tecnico": "exp_05",
+    "nombre": "Rol táctico",
+    "version": "1.0",
+    "familia": "Exposición y participación",
+    "naturaleza": "categoría",
+    "dominio": "texto no vacío",
+    "unidad": "etiqueta",
+    "observacion": [
+      "jugador-encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "no aplica",
+    "componentes": "no aplica",
+    "agregacion": "sin suma con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [],
+    "relaciones": [],
+    "integridad": [
+      "dominio",
+      "contexto"
+    ],
+    "soporte_candidato": "nominal",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "EXP-06",
+    "tecnico": "exp_06",
+    "nombre": "Instante de entrada",
+    "version": "1.0",
+    "familia": "Exposición y participación",
+    "naturaleza": "instante",
+    "dominio": "periodo, reloj y tiempo no negativo",
+    "unidad": "minuto de reloj declarado",
+    "observacion": [
+      "jugador-encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "no aplica",
+    "componentes": "no aplica",
+    "agregacion": "sin suma con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [],
+    "relaciones": [
+      "EXP-07",
+      "EXP-08",
+      "EXP-09"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-13"
+    ],
+    "soporte_candidato": "temporal",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "EXP-07",
+    "tecnico": "exp_07",
+    "nombre": "Instante de salida",
+    "version": "1.0",
+    "familia": "Exposición y participación",
+    "naturaleza": "instante",
+    "dominio": "periodo, reloj y tiempo no negativo",
+    "unidad": "minuto de reloj declarado",
+    "observacion": [
+      "jugador-encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "no aplica",
+    "componentes": "no aplica",
+    "agregacion": "sin suma con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [],
+    "relaciones": [
+      "EXP-06",
+      "EXP-08",
+      "EXP-09"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-13"
+    ],
+    "soporte_candidato": "temporal",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "EXP-08",
+    "tecnico": "exp_08",
+    "nombre": "Sustitución saliente",
+    "version": "1.0",
+    "familia": "Exposición y participación",
+    "naturaleza": "binaria",
+    "dominio": "entero 0 o 1",
+    "unidad": "indicador",
+    "observacion": [
+      "jugador-encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "no aplica",
+    "componentes": "no aplica",
+    "agregacion": "sin suma con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [],
+    "relaciones": [
+      "EXP-06",
+      "EXP-07",
+      "EXP-09"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-13"
+    ],
+    "soporte_candidato": "binario",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "EXP-09",
+    "tecnico": "exp_09",
+    "nombre": "Sustitución entrante",
+    "version": "1.0",
+    "familia": "Exposición y participación",
+    "naturaleza": "binaria",
+    "dominio": "entero 0 o 1",
+    "unidad": "indicador",
+    "observacion": [
+      "jugador-encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "no aplica",
+    "componentes": "no aplica",
+    "agregacion": "sin suma con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [],
+    "relaciones": [
+      "EXP-06",
+      "EXP-07",
+      "EXP-08"
+    ],
+    "integridad": [
+      "dominio",
+      "contexto",
+      "RIM-13"
+    ],
+    "soporte_candidato": "binario",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  },
+  {
+    "id": "EXP-10",
+    "tecnico": "exp_10",
+    "nombre": "Expulsión",
+    "version": "1.0",
+    "familia": "Exposición y participación",
+    "naturaleza": "binaria",
+    "dominio": "entero 0 o 1",
+    "unidad": "indicador",
+    "observacion": [
+      "jugador-encuentro"
+    ],
+    "periodos": [
+      "H1+añadido",
+      "H2+añadido",
+      "REG"
+    ],
+    "exposicion": "no aplica",
+    "componentes": "no aplica",
+    "agregacion": "sin suma con igual definición, unidad y modalidad",
+    "origen": "original",
+    "derivadas": [],
+    "relaciones": [],
+    "integridad": [
+      "dominio",
+      "contexto"
+    ],
+    "soporte_candidato": "binario",
+    "fuente": "MET-01.2-C §4, compatibilidad sintética",
+    "homologacion": "UNVERIFIED",
+    "version_mapa": "1.0",
+    "comercial": "UNVERIFIED"
+  }
+]

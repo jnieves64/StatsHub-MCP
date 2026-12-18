@@ -1,0 +1,5474 @@
+{
+  "grupos": {
+    "PT-M01": {
+      "estado": "PASS",
+      "total": 11,
+      "aprobados": 11
+    },
+    "PT-M02": {
+      "estado": "PASS",
+      "total": 11,
+      "aprobados": 11
+    },
+    "PT-M03": {
+      "estado": "PASS",
+      "total": 3,
+      "aprobados": 3
+    },
+    "PT-M04": {
+      "estado": "PASS",
+      "total": 4,
+      "aprobados": 4
+    },
+    "PT-M05": {
+      "estado": "PASS",
+      "total": 6,
+      "aprobados": 6
+    },
+    "PT-M06": {
+      "estado": "PASS",
+      "total": 6,
+      "aprobados": 6
+    },
+    "PT-M07": {
+      "estado": "PASS",
+      "total": 2,
+      "aprobados": 2
+    },
+    "PT-M08": {
+      "estado": "PASS",
+      "total": 2,
+      "aprobados": 2
+    },
+    "PT-M09": {
+      "estado": "PASS",
+      "total": 2,
+      "aprobados": 2
+    },
+    "PT-M10": {
+      "estado": "PASS",
+      "total": 2,
+      "aprobados": 2
+    },
+    "PT-M11": {
+      "estado": "PASS",
+      "total": 3,
+      "aprobados": 3
+    },
+    "PT-M12": {
+      "estado": "PASS",
+      "total": 2,
+      "aprobados": 2
+    },
+    "PT-M13": {
+      "estado": "PASS",
+      "total": 1,
+      "aprobados": 1
+    },
+    "PT-M14": {
+      "estado": "PASS",
+      "total": 2,
+      "aprobados": 2
+    },
+    "PT-M15": {
+      "estado": "PASS",
+      "total": 7,
+      "aprobados": 7
+    },
+    "PT-M16": {
+      "estado": "PASS",
+      "total": 1,
+      "aprobados": 1
+    },
+    "PT-M17": {
+      "estado": "PASS",
+      "total": 2,
+      "aprobados": 2
+    },
+    "PT-M18": {
+      "estado": "PASS",
+      "total": 38,
+      "aprobados": 38
+    },
+    "PT-M19": {
+      "estado": "PASS",
+      "total": 76,
+      "aprobados": 76
+    },
+    "PT-M20": {
+      "estado": "PASS",
+      "total": 3,
+      "aprobados": 3
+    },
+    "EX-M01": {
+      "estado": "PASS",
+      "total": 8,
+      "aprobados": 8
+    },
+    "EX-M02": {
+      "estado": "PASS",
+      "total": 2,
+      "aprobados": 2
+    },
+    "EX-M03": {
+      "estado": "PASS",
+      "total": 2,
+      "aprobados": 2
+    },
+    "EX-M04": {
+      "estado": "PASS",
+      "total": 3,
+      "aprobados": 3
+    },
+    "EX-M05": {
+      "estado": "PASS",
+      "total": 1,
+      "aprobados": 1
+    },
+    "EX-M06": {
+      "estado": "PASS",
+      "total": 5,
+      "aprobados": 5
+    }
+  },
+  "criterios": {
+    "CA-E01": {
+      "estado": "PASS",
+      "base": "20 principales"
+    },
+    "CA-E02": {
+      "estado": "PASS",
+      "base": "6 complementarios"
+    },
+    "CA-E03": {
+      "estado": "PASS",
+      "base": "Revisión del guion §§12–13 y matriz por caso"
+    },
+    "CA-E04": {
+      "estado": "PASS",
+      "base": "PT-M19 y catálogo"
+    },
+    "CA-E05": {
+      "estado": "PASS",
+      "base": "principios_matematicos.csv"
+    },
+    "CA-E06": {
+      "estado": "PASS",
+      "base": "PT-M18 y reglas_integridad.csv"
+    },
+    "CA-E07": {
+      "estado": "PASS",
+      "base": "PT-M04, M05 y EX-M03"
+    },
+    "CA-E08": {
+      "estado": "PASS",
+      "base": "PT-M17, contenido y huella"
+    },
+    "CA-E09": {
+      "estado": "PASS",
+      "base": "Comparaciones exactas"
+    },
+    "CA-E10": {
+      "estado": "PASS",
+      "base": "PT-M20 y A/B"
+    },
+    "CA-E11": {
+      "estado": "PASS",
+      "base": "Revisión manual de código y comandos locales, sin telemetría de red"
+    },
+    "CA-E12": {
+      "estado": "PASS",
+      "base": "antes.csv y despues.csv"
+    },
+    "CA-E13": {
+      "estado": "PASS",
+      "base": "EX-M06"
+    },
+    "CA-E14": {
+      "estado": "PASS",
+      "base": "Inventario y verificador"
+    }
+  },
+  "subcasos": [
+    {
+      "prueba": "PT-M01",
+      "subcaso": "0",
+      "variables": "OFF-01",
+      "regla": "RIM-01",
+      "entrada": 0,
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "original",
+      "unidad": "eventos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M01",
+      "subcaso": "1",
+      "variables": "OFF-01",
+      "regla": "RIM-01",
+      "entrada": 1,
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "original",
+      "unidad": "eventos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M01",
+      "subcaso": "25",
+      "variables": "OFF-01",
+      "regla": "RIM-01",
+      "entrada": 25,
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "original",
+      "unidad": "eventos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M01",
+      "subcaso": "-1",
+      "variables": "OFF-01",
+      "regla": "RIM-01",
+      "entrada": -1,
+      "esperado": false,
+      "obtenido": false,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "original",
+      "unidad": "eventos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M01",
+      "subcaso": "2.5",
+      "variables": "OFF-01",
+      "regla": "RIM-01",
+      "entrada": 2.5,
+      "esperado": false,
+      "obtenido": false,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "original",
+      "unidad": "eventos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M01",
+      "subcaso": "True",
+      "variables": "OFF-01",
+      "regla": "RIM-01",
+      "entrada": true,
+      "esperado": false,
+      "obtenido": false,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "original",
+      "unidad": "eventos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M01",
+      "subcaso": "False",
+      "variables": "OFF-01",
+      "regla": "RIM-01",
+      "entrada": false,
+      "esperado": false,
+      "obtenido": false,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "original",
+      "unidad": "eventos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M01",
+      "subcaso": "'1'",
+      "variables": "OFF-01",
+      "regla": "RIM-01",
+      "entrada": "1",
+      "esperado": false,
+      "obtenido": false,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "original",
+      "unidad": "eventos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M01",
+      "subcaso": "nan",
+      "variables": "OFF-01",
+      "regla": "RIM-01",
+      "entrada": "nan",
+      "esperado": false,
+      "obtenido": false,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "original",
+      "unidad": "eventos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M01",
+      "subcaso": "inf",
+      "variables": "OFF-01",
+      "regla": "RIM-01",
+      "entrada": "inf",
+      "esperado": false,
+      "obtenido": false,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "original",
+      "unidad": "eventos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M01",
+      "subcaso": "-inf",
+      "variables": "OFF-01",
+      "regla": "RIM-01",
+      "entrada": "-inf",
+      "esperado": false,
+      "obtenido": false,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "original",
+      "unidad": "eventos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M02",
+      "subcaso": "0",
+      "variables": "DIS-04",
+      "regla": "RIM-02",
+      "entrada": 0,
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "original",
+      "unidad": "fracción",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M02",
+      "subcaso": "0.5",
+      "variables": "DIS-04",
+      "regla": "RIM-02",
+      "entrada": 0.5,
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "original",
+      "unidad": "fracción",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M02",
+      "subcaso": "1",
+      "variables": "DIS-04",
+      "regla": "RIM-02",
+      "entrada": 1,
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "original",
+      "unidad": "fracción",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M02",
+      "subcaso": "-0.01",
+      "variables": "DIS-04",
+      "regla": "RIM-02",
+      "entrada": -0.01,
+      "esperado": false,
+      "obtenido": false,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "original",
+      "unidad": "fracción",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M02",
+      "subcaso": "1.01",
+      "variables": "DIS-04",
+      "regla": "RIM-02",
+      "entrada": 1.01,
+      "esperado": false,
+      "obtenido": false,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "original",
+      "unidad": "fracción",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M02",
+      "subcaso": "True",
+      "variables": "DIS-04",
+      "regla": "RIM-02",
+      "entrada": true,
+      "esperado": false,
+      "obtenido": false,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "original",
+      "unidad": "fracción",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M02",
+      "subcaso": "False",
+      "variables": "DIS-04",
+      "regla": "RIM-02",
+      "entrada": false,
+      "esperado": false,
+      "obtenido": false,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "original",
+      "unidad": "fracción",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M02",
+      "subcaso": "'1'",
+      "variables": "DIS-04",
+      "regla": "RIM-02",
+      "entrada": "1",
+      "esperado": false,
+      "obtenido": false,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "original",
+      "unidad": "fracción",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M02",
+      "subcaso": "nan",
+      "variables": "DIS-04",
+      "regla": "RIM-02",
+      "entrada": "nan",
+      "esperado": false,
+      "obtenido": false,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "original",
+      "unidad": "fracción",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M02",
+      "subcaso": "inf",
+      "variables": "DIS-04",
+      "regla": "RIM-02",
+      "entrada": "inf",
+      "esperado": false,
+      "obtenido": false,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "original",
+      "unidad": "fracción",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M02",
+      "subcaso": "-inf",
+      "variables": "DIS-04",
+      "regla": "RIM-02",
+      "entrada": "-inf",
+      "esperado": false,
+      "obtenido": false,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "original",
+      "unidad": "fracción",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M03",
+      "subcaso": "3/60 x1",
+      "variables": "OFF-01 EXP-01",
+      "regla": "RIM-04",
+      "entrada": [
+        3,
+        60,
+        1
+      ],
+      "esperado": "1/20",
+      "obtenido": "1/20",
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "intensidad",
+      "unidad": "eventos/1 min",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M03",
+      "subcaso": "3/60 x90",
+      "variables": "OFF-01 EXP-01",
+      "regla": "RIM-04",
+      "entrada": [
+        3,
+        60,
+        90
+      ],
+      "esperado": "9/2",
+      "obtenido": "9/2",
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "intensidad",
+      "unidad": "eventos/90 min",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M03",
+      "subcaso": "3/-1 x1",
+      "variables": "OFF-01 EXP-01",
+      "regla": "RIM-04",
+      "entrada": [
+        3,
+        -1,
+        1
+      ],
+      "esperado": "INVALID",
+      "obtenido": "INVALID",
+      "resultado": "PASS",
+      "estado": "INVALID",
+      "modalidad": "intensidad",
+      "unidad": "eventos/1 min",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M04",
+      "subcaso": "0/0 x90",
+      "variables": "OFF-01 EXP-01",
+      "regla": "RIM-04",
+      "entrada": [
+        0,
+        0,
+        90
+      ],
+      "esperado": "NOT_APPLICABLE",
+      "obtenido": "NOT_APPLICABLE",
+      "resultado": "PASS",
+      "estado": "NOT_APPLICABLE",
+      "modalidad": "intensidad",
+      "unidad": "eventos/90 min",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M04",
+      "subcaso": "3/0 x90",
+      "variables": "OFF-01 EXP-01",
+      "regla": "RIM-04",
+      "entrada": [
+        3,
+        0,
+        90
+      ],
+      "esperado": "INVALID",
+      "obtenido": "INVALID",
+      "resultado": "PASS",
+      "estado": "INVALID",
+      "modalidad": "intensidad",
+      "unidad": "eventos/90 min",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M09",
+      "subcaso": "3/65 x90",
+      "variables": "OFF-01 EXP-01",
+      "regla": "RIM-04",
+      "entrada": [
+        3,
+        65,
+        90
+      ],
+      "esperado": "54/13",
+      "obtenido": "54/13",
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "intensidad",
+      "unidad": "eventos/90 min",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M09",
+      "subcaso": "0/65 x90",
+      "variables": "OFF-01 EXP-01",
+      "regla": "RIM-04",
+      "entrada": [
+        0,
+        65,
+        90
+      ],
+      "esperado": 0,
+      "obtenido": 0,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "intensidad",
+      "unidad": "eventos/90 min",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M04",
+      "subcaso": "proporción 0",
+      "variables": "DIS-04",
+      "regla": "RIM-05",
+      "entrada": [
+        0,
+        0
+      ],
+      "esperado": "NOT_APPLICABLE",
+      "obtenido": "NOT_APPLICABLE",
+      "resultado": "PASS",
+      "estado": "NOT_APPLICABLE",
+      "modalidad": "proporción",
+      "unidad": "fracción",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M04",
+      "subcaso": "proporción 3",
+      "variables": "DIS-04",
+      "regla": "RIM-05",
+      "entrada": [
+        3,
+        0
+      ],
+      "esperado": "INVALID",
+      "obtenido": "INVALID",
+      "resultado": "PASS",
+      "estado": "INVALID",
+      "modalidad": "proporción",
+      "unidad": "fracción",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M05",
+      "subcaso": "OBSERVED",
+      "variables": "OFF-01",
+      "regla": "",
+      "entrada": {
+        "valor": 4
+      },
+      "esperado": [
+        {
+          "valor": 4
+        },
+        "OBSERVED",
+        "OBSERVED"
+      ],
+      "obtenido": [
+        {
+          "valor": 4
+        },
+        "OBSERVED",
+        "OBSERVED"
+      ],
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "original",
+      "unidad": "eventos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M05",
+      "subcaso": "ZERO",
+      "variables": "OFF-01",
+      "regla": "",
+      "entrada": {
+        "valor": 0
+      },
+      "esperado": [
+        {
+          "valor": 0
+        },
+        "ZERO",
+        "ZERO"
+      ],
+      "obtenido": [
+        {
+          "valor": 0
+        },
+        "ZERO",
+        "ZERO"
+      ],
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "original",
+      "unidad": "eventos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M05",
+      "subcaso": "NULL",
+      "variables": "OFF-01",
+      "regla": "",
+      "entrada": {
+        "valor": null
+      },
+      "esperado": [
+        {
+          "valor": null
+        },
+        "NULL",
+        "NULL"
+      ],
+      "obtenido": [
+        {
+          "valor": null
+        },
+        "NULL",
+        "NULL"
+      ],
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "original",
+      "unidad": "eventos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M05",
+      "subcaso": "ABSENT",
+      "variables": "OFF-01",
+      "regla": "",
+      "entrada": {},
+      "esperado": [
+        {},
+        "ABSENT",
+        "ABSENT"
+      ],
+      "obtenido": [
+        {},
+        "ABSENT",
+        "ABSENT"
+      ],
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "original",
+      "unidad": "eventos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M05",
+      "subcaso": "NOT_APPLICABLE",
+      "variables": "OFF-01",
+      "regla": "",
+      "entrada": {
+        "valor": "NOT_APPLICABLE"
+      },
+      "esperado": [
+        {
+          "valor": "NOT_APPLICABLE"
+        },
+        "NOT_APPLICABLE",
+        "NOT_APPLICABLE"
+      ],
+      "obtenido": [
+        {
+          "valor": "NOT_APPLICABLE"
+        },
+        "NOT_APPLICABLE",
+        "NOT_APPLICABLE"
+      ],
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "original",
+      "unidad": "eventos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M05",
+      "subcaso": "INVALID",
+      "variables": "OFF-01",
+      "regla": "",
+      "entrada": {
+        "valor": -1
+      },
+      "esperado": [
+        {
+          "valor": -1
+        },
+        "INVALID",
+        "INVALID"
+      ],
+      "obtenido": [
+        {
+          "valor": -1
+        },
+        "INVALID",
+        "INVALID"
+      ],
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "original",
+      "unidad": "eventos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M06",
+      "subcaso": "(16, True)",
+      "variables": "OFF-01 OFF-02 OFF-03 OFF-04",
+      "regla": "RIM-09",
+      "entrada": [
+        [
+          16,
+          6,
+          7,
+          3
+        ],
+        true
+      ],
+      "esperado": "VALID",
+      "obtenido": "VALID",
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "original",
+      "unidad": "eventos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M06",
+      "subcaso": "(15, True)",
+      "variables": "OFF-01 OFF-02 OFF-03 OFF-04",
+      "regla": "RIM-09",
+      "entrada": [
+        [
+          15,
+          6,
+          7,
+          3
+        ],
+        true
+      ],
+      "esperado": "INVALID",
+      "obtenido": "INVALID",
+      "resultado": "PASS",
+      "estado": "INVALID",
+      "modalidad": "original",
+      "unidad": "eventos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M06",
+      "subcaso": "(15, False)",
+      "variables": "OFF-01 OFF-02 OFF-03 OFF-04",
+      "regla": "RIM-09",
+      "entrada": [
+        [
+          15,
+          6,
+          7,
+          3
+        ],
+        false
+      ],
+      "esperado": "UNVERIFIED",
+      "obtenido": "UNVERIFIED",
+      "resultado": "PASS",
+      "estado": "UNVERIFIED",
+      "modalidad": "original",
+      "unidad": "eventos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M06",
+      "subcaso": "[15, 5, 4, 0, False]",
+      "variables": "OFF-01 OFF-02 OFF-04",
+      "regla": "RIM-05",
+      "entrada": [
+        15,
+        5,
+        4,
+        0,
+        false
+      ],
+      "esperado": [
+        "1/3",
+        "5/11"
+      ],
+      "obtenido": [
+        "1/3",
+        "5/11"
+      ],
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "SOT_INTERNA SOT_REF_OPTA",
+      "unidad": "fracción",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M06",
+      "subcaso": "[15, 5, 4, 1, False]",
+      "variables": "OFF-01 OFF-02 OFF-04",
+      "regla": "RIM-05",
+      "entrada": [
+        15,
+        5,
+        4,
+        1,
+        false
+      ],
+      "esperado": [
+        "1/3",
+        "5/11"
+      ],
+      "obtenido": [
+        "1/3",
+        "5/11"
+      ],
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "SOT_INTERNA SOT_REF_OPTA",
+      "unidad": "fracción",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M06",
+      "subcaso": "[15, 5, 4, 1, True]",
+      "variables": "OFF-01 OFF-02 OFF-04",
+      "regla": "RIM-05",
+      "entrada": [
+        15,
+        5,
+        4,
+        1,
+        true
+      ],
+      "esperado": [
+        "1/3",
+        "1/2"
+      ],
+      "obtenido": [
+        "1/3",
+        "1/2"
+      ],
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "SOT_INTERNA SOT_REF_OPTA",
+      "unidad": "fracción",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M07",
+      "subcaso": "48",
+      "variables": "DIS-01 DIS-02 DIS-03 DIS-04",
+      "regla": "RIM-07",
+      "entrada": [
+        60,
+        48
+      ],
+      "esperado": [
+        12,
+        "4/5"
+      ],
+      "obtenido": [
+        12,
+        "4/5"
+      ],
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "diferencia y precisión",
+      "unidad": "eventos y fracción",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M07",
+      "subcaso": "61",
+      "variables": "DIS-01 DIS-02 DIS-03 DIS-04",
+      "regla": "RIM-07",
+      "entrada": [
+        60,
+        61
+      ],
+      "esperado": "INVALID",
+      "obtenido": "INVALID",
+      "resultado": "PASS",
+      "estado": "INVALID",
+      "modalidad": "diferencia y precisión",
+      "unidad": "eventos y fracción",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M08",
+      "subcaso": "media",
+      "variables": "DIS-01 DIS-02 DIS-04",
+      "regla": "RIM-05",
+      "entrada": [
+        [
+          9,
+          10
+        ],
+        [
+          70,
+          100
+        ]
+      ],
+      "esperado": [
+        79,
+        110,
+        "4/5"
+      ],
+      "obtenido": [
+        79,
+        110,
+        "4/5"
+      ],
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "media",
+      "unidad": "fracción",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M08",
+      "subcaso": "acumulada",
+      "variables": "DIS-01 DIS-02 DIS-04",
+      "regla": "RIM-05",
+      "entrada": [
+        [
+          9,
+          10
+        ],
+        [
+          70,
+          100
+        ]
+      ],
+      "esperado": [
+        79,
+        110,
+        "79/110"
+      ],
+      "obtenido": [
+        79,
+        110,
+        "79/110"
+      ],
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "acumulada",
+      "unidad": "fracción",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "EX-M01",
+      "subcaso": "((9, 10), (70, 100))",
+      "variables": "DIS-01 DIS-02 DIS-04",
+      "regla": "",
+      "entrada": [
+        [
+          9,
+          10
+        ],
+        [
+          70,
+          100
+        ]
+      ],
+      "esperado": [
+        79,
+        110,
+        "79/110"
+      ],
+      "obtenido": [
+        79,
+        110,
+        "79/110"
+      ],
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "acumulada",
+      "unidad": "fracción",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "EX-M01",
+      "subcaso": "((70, 100), (9, 10))",
+      "variables": "DIS-01 DIS-02 DIS-04",
+      "regla": "",
+      "entrada": [
+        [
+          70,
+          100
+        ],
+        [
+          9,
+          10
+        ]
+      ],
+      "esperado": [
+        79,
+        110,
+        "79/110"
+      ],
+      "obtenido": [
+        79,
+        110,
+        "79/110"
+      ],
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "acumulada",
+      "unidad": "fracción",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "EX-M02",
+      "subcaso": "08",
+      "variables": "DIS-01 DIS-02 DIS-04",
+      "regla": "",
+      "entrada": [
+        [
+          9,
+          10
+        ],
+        [
+          70,
+          100
+        ]
+      ],
+      "esperado": [
+        79,
+        110,
+        "79/110"
+      ],
+      "obtenido": [
+        79,
+        110,
+        "79/110"
+      ],
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "recompuesta",
+      "unidad": "fracción",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M10",
+      "subcaso": "media",
+      "variables": "OFF-01 EXP-01",
+      "regla": "RIM-04",
+      "entrada": [
+        [
+          4,
+          90
+        ],
+        [
+          3,
+          45
+        ],
+        [
+          2,
+          15
+        ]
+      ],
+      "esperado": [
+        9,
+        150,
+        "22/3"
+      ],
+      "obtenido": [
+        9,
+        150,
+        "22/3"
+      ],
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "media",
+      "unidad": "eventos/90 min",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M10",
+      "subcaso": "acumulada",
+      "variables": "OFF-01 EXP-01",
+      "regla": "RIM-04",
+      "entrada": [
+        [
+          4,
+          90
+        ],
+        [
+          3,
+          45
+        ],
+        [
+          2,
+          15
+        ]
+      ],
+      "esperado": [
+        9,
+        150,
+        "27/5"
+      ],
+      "obtenido": [
+        9,
+        150,
+        "27/5"
+      ],
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "acumulada",
+      "unidad": "eventos/90 min",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "EX-M01",
+      "subcaso": "((4, 90), (3, 45), (2, 15))",
+      "variables": "OFF-01 EXP-01",
+      "regla": "",
+      "entrada": [
+        [
+          4,
+          90
+        ],
+        [
+          3,
+          45
+        ],
+        [
+          2,
+          15
+        ]
+      ],
+      "esperado": [
+        9,
+        150,
+        "27/5"
+      ],
+      "obtenido": [
+        9,
+        150,
+        "27/5"
+      ],
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "acumulada",
+      "unidad": "eventos/90 min",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "EX-M01",
+      "subcaso": "((4, 90), (2, 15), (3, 45))",
+      "variables": "OFF-01 EXP-01",
+      "regla": "",
+      "entrada": [
+        [
+          4,
+          90
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          3,
+          45
+        ]
+      ],
+      "esperado": [
+        9,
+        150,
+        "27/5"
+      ],
+      "obtenido": [
+        9,
+        150,
+        "27/5"
+      ],
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "acumulada",
+      "unidad": "eventos/90 min",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "EX-M01",
+      "subcaso": "((3, 45), (4, 90), (2, 15))",
+      "variables": "OFF-01 EXP-01",
+      "regla": "",
+      "entrada": [
+        [
+          3,
+          45
+        ],
+        [
+          4,
+          90
+        ],
+        [
+          2,
+          15
+        ]
+      ],
+      "esperado": [
+        9,
+        150,
+        "27/5"
+      ],
+      "obtenido": [
+        9,
+        150,
+        "27/5"
+      ],
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "acumulada",
+      "unidad": "eventos/90 min",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "EX-M01",
+      "subcaso": "((3, 45), (2, 15), (4, 90))",
+      "variables": "OFF-01 EXP-01",
+      "regla": "",
+      "entrada": [
+        [
+          3,
+          45
+        ],
+        [
+          2,
+          15
+        ],
+        [
+          4,
+          90
+        ]
+      ],
+      "esperado": [
+        9,
+        150,
+        "27/5"
+      ],
+      "obtenido": [
+        9,
+        150,
+        "27/5"
+      ],
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "acumulada",
+      "unidad": "eventos/90 min",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "EX-M01",
+      "subcaso": "((2, 15), (4, 90), (3, 45))",
+      "variables": "OFF-01 EXP-01",
+      "regla": "",
+      "entrada": [
+        [
+          2,
+          15
+        ],
+        [
+          4,
+          90
+        ],
+        [
+          3,
+          45
+        ]
+      ],
+      "esperado": [
+        9,
+        150,
+        "27/5"
+      ],
+      "obtenido": [
+        9,
+        150,
+        "27/5"
+      ],
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "acumulada",
+      "unidad": "eventos/90 min",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "EX-M01",
+      "subcaso": "((2, 15), (3, 45), (4, 90))",
+      "variables": "OFF-01 EXP-01",
+      "regla": "",
+      "entrada": [
+        [
+          2,
+          15
+        ],
+        [
+          3,
+          45
+        ],
+        [
+          4,
+          90
+        ]
+      ],
+      "esperado": [
+        9,
+        150,
+        "27/5"
+      ],
+      "obtenido": [
+        9,
+        150,
+        "27/5"
+      ],
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "acumulada",
+      "unidad": "eventos/90 min",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "EX-M02",
+      "subcaso": "10",
+      "variables": "OFF-01 EXP-01",
+      "regla": "",
+      "entrada": [
+        [
+          4,
+          90
+        ],
+        [
+          5,
+          60
+        ]
+      ],
+      "esperado": [
+        9,
+        150,
+        "27/5"
+      ],
+      "obtenido": [
+        9,
+        150,
+        "27/5"
+      ],
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "recompuesta",
+      "unidad": "eventos/90 min",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M11",
+      "subcaso": "[('H1', 0, 48, 6), ('H2', 48, 98, 7)]",
+      "variables": "OFF-01",
+      "regla": "RIM-10",
+      "entrada": [
+        [
+          "H1",
+          0,
+          48,
+          6
+        ],
+        [
+          "H2",
+          48,
+          98,
+          7
+        ]
+      ],
+      "esperado": 13,
+      "obtenido": 13,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "suma",
+      "unidad": "eventos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "ver entrada"
+    },
+    {
+      "prueba": "PT-M11",
+      "subcaso": "[('H1', 0, 48, 6)]",
+      "variables": "OFF-01",
+      "regla": "RIM-10",
+      "entrada": [
+        [
+          "H1",
+          0,
+          48,
+          6
+        ]
+      ],
+      "esperado": "INCOMPLETE",
+      "obtenido": "INCOMPLETE",
+      "resultado": "PASS",
+      "estado": "INCOMPLETE",
+      "modalidad": "suma",
+      "unidad": "eventos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "ver entrada"
+    },
+    {
+      "prueba": "PT-M11",
+      "subcaso": "[('H1', 0, 48, 6), ('H2', 47, 98, 7)]",
+      "variables": "OFF-01",
+      "regla": "RIM-10",
+      "entrada": [
+        [
+          "H1",
+          0,
+          48,
+          6
+        ],
+        [
+          "H2",
+          47,
+          98,
+          7
+        ]
+      ],
+      "esperado": "INVALID",
+      "obtenido": "INVALID",
+      "resultado": "PASS",
+      "estado": "INVALID",
+      "modalidad": "suma",
+      "unidad": "eventos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "ver entrada"
+    },
+    {
+      "prueba": "PT-M12",
+      "subcaso": "[('H1', 48), ('H2', 95), ('ET', 95), ('PEN', 121)]",
+      "variables": "OFF-01",
+      "regla": "RIM-10",
+      "entrada": [
+        [
+          "H1",
+          48
+        ],
+        [
+          "H2",
+          95
+        ],
+        [
+          "ET",
+          95
+        ],
+        [
+          "PEN",
+          121
+        ]
+      ],
+      "esperado": [
+        48,
+        95
+      ],
+      "obtenido": [
+        48,
+        95
+      ],
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "selección",
+      "unidad": "minuto absoluto",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "ver entrada"
+    },
+    {
+      "prueba": "PT-M12",
+      "subcaso": "[('mixto', 95)]",
+      "variables": "OFF-01",
+      "regla": "RIM-10",
+      "entrada": [
+        [
+          "mixto",
+          95
+        ]
+      ],
+      "esperado": "UNVERIFIED",
+      "obtenido": "UNVERIFIED",
+      "resultado": "PASS",
+      "estado": "UNVERIFIED",
+      "modalidad": "selección",
+      "unidad": "minuto absoluto",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "ver entrada"
+    },
+    {
+      "prueba": "PT-M13",
+      "subcaso": "dos perspectivas",
+      "variables": "OFF-01",
+      "regla": "RIM-11",
+      "entrada": [
+        13,
+        10
+      ],
+      "esperado": {
+        "A": [
+          13,
+          10
+        ],
+        "B": [
+          10,
+          13
+        ],
+        "total": 23
+      },
+      "obtenido": {
+        "A": [
+          13,
+          10
+        ],
+        "B": [
+          10,
+          13
+        ],
+        "total": 23
+      },
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "colectiva",
+      "unidad": "eventos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M14",
+      "subcaso": "original",
+      "variables": "OFF-01 EXP-06 EXP-07 EXP-08 EXP-09",
+      "regla": "RIM-13",
+      "entrada": [
+        {
+          "A": [
+            "M",
+            "T",
+            3,
+            null
+          ],
+          "B": [
+            "M",
+            "T",
+            2,
+            null
+          ],
+          "C": [
+            "M",
+            "T",
+            1,
+            null
+          ],
+          "Z": [
+            "M",
+            "T",
+            50,
+            null
+          ]
+        },
+        [
+          [
+            "A",
+            "B",
+            "H2",
+            10
+          ]
+        ],
+        "A",
+        "original",
+        true
+      ],
+      "esperado": 3,
+      "obtenido": 3,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "original",
+      "unidad": "eventos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M14",
+      "subcaso": "directa",
+      "variables": "OFF-01 EXP-06 EXP-07 EXP-08 EXP-09",
+      "regla": "RIM-13",
+      "entrada": [
+        {
+          "A": [
+            "M",
+            "T",
+            3,
+            null
+          ],
+          "B": [
+            "M",
+            "T",
+            2,
+            null
+          ],
+          "C": [
+            "M",
+            "T",
+            1,
+            null
+          ],
+          "Z": [
+            "M",
+            "T",
+            50,
+            null
+          ]
+        },
+        [
+          [
+            "A",
+            "B",
+            "H2",
+            10
+          ]
+        ],
+        "A",
+        "directa",
+        true
+      ],
+      "esperado": 5,
+      "obtenido": 5,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "directa",
+      "unidad": "eventos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M15",
+      "subcaso": "directa",
+      "variables": "OFF-01 EXP-06 EXP-07 EXP-08 EXP-09",
+      "regla": "RIM-13",
+      "entrada": [
+        {
+          "A": [
+            "M",
+            "T",
+            3,
+            null
+          ],
+          "B": [
+            "M",
+            "T",
+            2,
+            null
+          ],
+          "C": [
+            "M",
+            "T",
+            1,
+            null
+          ],
+          "Z": [
+            "M",
+            "T",
+            50,
+            null
+          ]
+        },
+        [
+          [
+            "A",
+            "B",
+            "H2",
+            10
+          ],
+          [
+            "B",
+            "C",
+            "H2",
+            30
+          ]
+        ],
+        "A",
+        "directa",
+        true
+      ],
+      "esperado": 5,
+      "obtenido": 5,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "directa",
+      "unidad": "eventos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M15",
+      "subcaso": "cadena",
+      "variables": "OFF-01 EXP-06 EXP-07 EXP-08 EXP-09",
+      "regla": "RIM-13",
+      "entrada": [
+        {
+          "A": [
+            "M",
+            "T",
+            3,
+            null
+          ],
+          "B": [
+            "M",
+            "T",
+            2,
+            null
+          ],
+          "C": [
+            "M",
+            "T",
+            1,
+            null
+          ],
+          "Z": [
+            "M",
+            "T",
+            50,
+            null
+          ]
+        },
+        [
+          [
+            "A",
+            "B",
+            "H2",
+            10
+          ],
+          [
+            "B",
+            "C",
+            "H2",
+            30
+          ]
+        ],
+        "A",
+        "cadena",
+        true
+      ],
+      "esperado": 6,
+      "obtenido": 6,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "cadena",
+      "unidad": "eventos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M15",
+      "subcaso": "ciclo",
+      "variables": "OFF-01 EXP-06 EXP-07 EXP-08 EXP-09",
+      "regla": "RIM-13",
+      "entrada": [
+        {
+          "A": [
+            "M",
+            "T",
+            3,
+            null
+          ],
+          "B": [
+            "M",
+            "T",
+            2,
+            null
+          ],
+          "C": [
+            "M",
+            "T",
+            1,
+            null
+          ],
+          "Z": [
+            "M",
+            "T",
+            50,
+            null
+          ]
+        },
+        [
+          [
+            "A",
+            "B",
+            "H2",
+            10
+          ],
+          [
+            "B",
+            "C",
+            "H2",
+            30
+          ],
+          [
+            "C",
+            "A",
+            "H2",
+            40
+          ]
+        ],
+        "A",
+        "cadena",
+        true
+      ],
+      "esperado": "INVALID",
+      "obtenido": "INVALID",
+      "resultado": "PASS",
+      "estado": "INVALID",
+      "modalidad": "cadena",
+      "unidad": "eventos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M15",
+      "subcaso": "duplicado",
+      "variables": "OFF-01 EXP-06 EXP-07 EXP-08 EXP-09",
+      "regla": "RIM-13",
+      "entrada": [
+        {
+          "A": [
+            "M",
+            "T",
+            3,
+            null
+          ],
+          "B": [
+            "M",
+            "T",
+            2,
+            null
+          ],
+          "C": [
+            "M",
+            "T",
+            1,
+            null
+          ],
+          "Z": [
+            "M",
+            "T",
+            50,
+            null
+          ]
+        },
+        [
+          [
+            "A",
+            "B",
+            "H2",
+            10
+          ],
+          [
+            "A",
+            "B",
+            "H2",
+            10
+          ]
+        ],
+        "A",
+        "cadena",
+        true
+      ],
+      "esperado": "INVALID",
+      "obtenido": "INVALID",
+      "resultado": "PASS",
+      "estado": "INVALID",
+      "modalidad": "cadena",
+      "unidad": "eventos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M15",
+      "subcaso": "tiempo",
+      "variables": "OFF-01 EXP-06 EXP-07 EXP-08 EXP-09",
+      "regla": "RIM-13",
+      "entrada": [
+        {
+          "A": [
+            "M",
+            "T",
+            3,
+            null
+          ],
+          "B": [
+            "M",
+            "T",
+            2,
+            null
+          ],
+          "C": [
+            "M",
+            "T",
+            1,
+            null
+          ],
+          "Z": [
+            "M",
+            "T",
+            50,
+            null
+          ]
+        },
+        [
+          [
+            "A",
+            "B",
+            "H2",
+            10
+          ],
+          [
+            "B",
+            "C",
+            "H2",
+            5
+          ]
+        ],
+        "A",
+        "cadena",
+        true
+      ],
+      "esperado": "INVALID",
+      "obtenido": "INVALID",
+      "resultado": "PASS",
+      "estado": "INVALID",
+      "modalidad": "cadena",
+      "unidad": "eventos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M15",
+      "subcaso": "equipo",
+      "variables": "OFF-01 EXP-06 EXP-07 EXP-08 EXP-09",
+      "regla": "RIM-13",
+      "entrada": [
+        {
+          "A": [
+            "M",
+            "T",
+            3,
+            null
+          ],
+          "B": [
+            "M",
+            "X",
+            2,
+            null
+          ],
+          "C": [
+            "M",
+            "T",
+            1,
+            null
+          ],
+          "Z": [
+            "M",
+            "T",
+            50,
+            null
+          ]
+        },
+        [
+          [
+            "A",
+            "B",
+            "H2",
+            10
+          ],
+          [
+            "B",
+            "C",
+            "H2",
+            30
+          ]
+        ],
+        "A",
+        "cadena",
+        true
+      ],
+      "esperado": "INCOMPATIBLE",
+      "obtenido": "INCOMPATIBLE",
+      "resultado": "PASS",
+      "estado": "INCOMPATIBLE",
+      "modalidad": "cadena",
+      "unidad": "eventos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M15",
+      "subcaso": "encuentro",
+      "variables": "OFF-01 EXP-06 EXP-07 EXP-08 EXP-09",
+      "regla": "RIM-13",
+      "entrada": [
+        {
+          "A": [
+            "M",
+            "T",
+            3,
+            null
+          ],
+          "B": [
+            "X",
+            "T",
+            2,
+            null
+          ],
+          "C": [
+            "M",
+            "T",
+            1,
+            null
+          ],
+          "Z": [
+            "M",
+            "T",
+            50,
+            null
+          ]
+        },
+        [
+          [
+            "A",
+            "B",
+            "H2",
+            10
+          ],
+          [
+            "B",
+            "C",
+            "H2",
+            30
+          ]
+        ],
+        "A",
+        "cadena",
+        true
+      ],
+      "esperado": "INCOMPATIBLE",
+      "obtenido": "INCOMPATIBLE",
+      "resultado": "PASS",
+      "estado": "INCOMPATIBLE",
+      "modalidad": "cadena",
+      "unidad": "eventos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M16",
+      "subcaso": "directa",
+      "variables": "DIS-04 EXP-06 EXP-07 EXP-08 EXP-09",
+      "regla": "RIM-13",
+      "entrada": [
+        {
+          "A": [
+            "M",
+            "T",
+            18,
+            20
+          ],
+          "B": [
+            "M",
+            "T",
+            12,
+            20
+          ]
+        },
+        [
+          [
+            "A",
+            "B",
+            "H2",
+            10
+          ]
+        ],
+        "A",
+        "directa",
+        true
+      ],
+      "esperado": [
+        30,
+        40,
+        "3/4"
+      ],
+      "obtenido": [
+        30,
+        40,
+        "3/4"
+      ],
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "directa",
+      "unidad": "fracción",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "EX-M03",
+      "subcaso": "sin cobertura",
+      "variables": "OFF-01 EXP-06 EXP-07 EXP-08 EXP-09",
+      "regla": "RIM-13",
+      "entrada": [
+        {
+          "A": [
+            "M",
+            "T",
+            3,
+            null
+          ],
+          "B": [
+            "M",
+            "T",
+            2,
+            null
+          ],
+          "C": [
+            "M",
+            "T",
+            1,
+            null
+          ],
+          "Z": [
+            "M",
+            "T",
+            50,
+            null
+          ]
+        },
+        [
+          [
+            "A",
+            "B",
+            "H2",
+            10
+          ]
+        ],
+        "A",
+        "cadena",
+        false
+      ],
+      "esperado": "INCOMPLETE",
+      "obtenido": "INCOMPLETE",
+      "resultado": "PASS",
+      "estado": "INCOMPLETE",
+      "modalidad": "cadena",
+      "unidad": "eventos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "EX-M03",
+      "subcaso": "sin jugador",
+      "variables": "OFF-01 EXP-06 EXP-07 EXP-08 EXP-09",
+      "regla": "RIM-13",
+      "entrada": [
+        {
+          "A": [
+            "M",
+            "T",
+            3,
+            null
+          ],
+          "B": [
+            "M",
+            "T",
+            2,
+            null
+          ],
+          "Z": [
+            "M",
+            "T",
+            50,
+            null
+          ]
+        },
+        [
+          [
+            "A",
+            "B",
+            "H2",
+            10
+          ],
+          [
+            "B",
+            "C",
+            "H2",
+            30
+          ]
+        ],
+        "A",
+        "cadena",
+        true
+      ],
+      "esperado": "INCOMPLETE",
+      "obtenido": "INCOMPLETE",
+      "resultado": "PASS",
+      "estado": "INCOMPLETE",
+      "modalidad": "cadena",
+      "unidad": "eventos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M18",
+      "subcaso": "RIM-01 VALID",
+      "variables": "OFF-01 OFF-02 OFF-03 OFF-04 OFF-05 OFF-06 OFF-07 OFF-08 OFF-09 OFF-10 DIS-01 DIS-02 DIS-03 DIS-05 DIS-06 DIS-08 DIS-09 DIS-10 DEF-01 DEF-02 DEF-03 DEF-04 DEF-05 DEF-06 DEF-07 DEF-08 DEF-09 DEF-10 DCP-01 DCP-02 DCP-03 DCP-04 DCP-05 DCP-06 DCP-07 DCP-08 GK-01 GK-02 GK-03 GK-04 GK-05 TER-01 TER-02 TER-03 TER-04 TER-05 TER-06 TER-07 TER-08",
+      "regla": "RIM-01",
+      "entrada": [
+        [
+          2
+        ],
+        true
+      ],
+      "esperado": "VALID",
+      "obtenido": "VALID",
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "control",
+      "unidad": "dominio de la regla",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M18",
+      "subcaso": "RIM-01 INVALID",
+      "variables": "OFF-01 OFF-02 OFF-03 OFF-04 OFF-05 OFF-06 OFF-07 OFF-08 OFF-09 OFF-10 DIS-01 DIS-02 DIS-03 DIS-05 DIS-06 DIS-08 DIS-09 DIS-10 DEF-01 DEF-02 DEF-03 DEF-04 DEF-05 DEF-06 DEF-07 DEF-08 DEF-09 DEF-10 DCP-01 DCP-02 DCP-03 DCP-04 DCP-05 DCP-06 DCP-07 DCP-08 GK-01 GK-02 GK-03 GK-04 GK-05 TER-01 TER-02 TER-03 TER-04 TER-05 TER-06 TER-07 TER-08",
+      "regla": "RIM-01",
+      "entrada": [
+        [
+          -1
+        ],
+        true
+      ],
+      "esperado": "INVALID",
+      "obtenido": "INVALID",
+      "resultado": "PASS",
+      "estado": "INVALID",
+      "modalidad": "control",
+      "unidad": "dominio de la regla",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M18",
+      "subcaso": "RIM-02 VALID",
+      "variables": "DIS-04 DIS-07 GK-06",
+      "regla": "RIM-02",
+      "entrada": [
+        [
+          1
+        ],
+        true
+      ],
+      "esperado": "VALID",
+      "obtenido": "VALID",
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "control",
+      "unidad": "dominio de la regla",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M18",
+      "subcaso": "RIM-02 INVALID",
+      "variables": "DIS-04 DIS-07 GK-06",
+      "regla": "RIM-02",
+      "entrada": [
+        [
+          2
+        ],
+        true
+      ],
+      "esperado": "INVALID",
+      "obtenido": "INVALID",
+      "resultado": "PASS",
+      "estado": "INVALID",
+      "modalidad": "control",
+      "unidad": "dominio de la regla",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M18",
+      "subcaso": "RIM-03 VALID",
+      "variables": "EXP-01",
+      "regla": "RIM-03",
+      "entrada": [
+        [
+          0
+        ],
+        true
+      ],
+      "esperado": "VALID",
+      "obtenido": "VALID",
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "control",
+      "unidad": "dominio de la regla",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M18",
+      "subcaso": "RIM-03 INVALID",
+      "variables": "EXP-01",
+      "regla": "RIM-03",
+      "entrada": [
+        [
+          -1
+        ],
+        true
+      ],
+      "esperado": "INVALID",
+      "obtenido": "INVALID",
+      "resultado": "PASS",
+      "estado": "INVALID",
+      "modalidad": "control",
+      "unidad": "dominio de la regla",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M18",
+      "subcaso": "RIM-04 VALID",
+      "variables": "OFF-01 OFF-02 OFF-03 OFF-04 OFF-05 OFF-06 OFF-07 OFF-08 OFF-09 OFF-10 DIS-01 DIS-02 DIS-03 DIS-05 DIS-06 DIS-08 DIS-09 DIS-10 DEF-01 DEF-02 DEF-03 DEF-04 DEF-05 DEF-06 DEF-07 DEF-08 DEF-09 DEF-10 DCP-01 DCP-02 DCP-03 DCP-04 DCP-05 DCP-06 DCP-07 DCP-08 GK-01 GK-02 GK-03 GK-04 GK-05 TER-01 TER-02 TER-03 TER-04 TER-05 TER-06 TER-07 TER-08 EXP-01",
+      "regla": "RIM-04",
+      "entrada": [
+        [
+          3,
+          60
+        ],
+        true
+      ],
+      "esperado": "VALID",
+      "obtenido": "VALID",
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "control",
+      "unidad": "dominio de la regla",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M18",
+      "subcaso": "RIM-04 INVALID",
+      "variables": "OFF-01 OFF-02 OFF-03 OFF-04 OFF-05 OFF-06 OFF-07 OFF-08 OFF-09 OFF-10 DIS-01 DIS-02 DIS-03 DIS-05 DIS-06 DIS-08 DIS-09 DIS-10 DEF-01 DEF-02 DEF-03 DEF-04 DEF-05 DEF-06 DEF-07 DEF-08 DEF-09 DEF-10 DCP-01 DCP-02 DCP-03 DCP-04 DCP-05 DCP-06 DCP-07 DCP-08 GK-01 GK-02 GK-03 GK-04 GK-05 TER-01 TER-02 TER-03 TER-04 TER-05 TER-06 TER-07 TER-08 EXP-01",
+      "regla": "RIM-04",
+      "entrada": [
+        [
+          3,
+          0
+        ],
+        true
+      ],
+      "esperado": "INVALID",
+      "obtenido": "INVALID",
+      "resultado": "PASS",
+      "estado": "INVALID",
+      "modalidad": "control",
+      "unidad": "dominio de la regla",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M18",
+      "subcaso": "RIM-05 VALID",
+      "variables": "DIS-04 DIS-07 GK-06",
+      "regla": "RIM-05",
+      "entrada": [
+        [
+          1,
+          2
+        ],
+        true
+      ],
+      "esperado": "VALID",
+      "obtenido": "VALID",
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "control",
+      "unidad": "dominio de la regla",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M18",
+      "subcaso": "RIM-05 INVALID",
+      "variables": "DIS-04 DIS-07 GK-06",
+      "regla": "RIM-05",
+      "entrada": [
+        [
+          1,
+          0
+        ],
+        true
+      ],
+      "esperado": "INVALID",
+      "obtenido": "INVALID",
+      "resultado": "PASS",
+      "estado": "INVALID",
+      "modalidad": "control",
+      "unidad": "dominio de la regla",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M18",
+      "subcaso": "RIM-06 VALID",
+      "variables": "OFF-01 OFF-02",
+      "regla": "RIM-06",
+      "entrada": [
+        [
+          6,
+          16
+        ],
+        true
+      ],
+      "esperado": "VALID",
+      "obtenido": "VALID",
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "control",
+      "unidad": "dominio de la regla",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M18",
+      "subcaso": "RIM-06 INVALID",
+      "variables": "OFF-01 OFF-02",
+      "regla": "RIM-06",
+      "entrada": [
+        [
+          17,
+          16
+        ],
+        true
+      ],
+      "esperado": "INVALID",
+      "obtenido": "INVALID",
+      "resultado": "PASS",
+      "estado": "INVALID",
+      "modalidad": "control",
+      "unidad": "dominio de la regla",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M18",
+      "subcaso": "RIM-06 UNVERIFIED",
+      "variables": "OFF-01 OFF-02",
+      "regla": "RIM-06",
+      "entrada": [
+        [
+          17,
+          16
+        ],
+        false
+      ],
+      "esperado": "UNVERIFIED",
+      "obtenido": "UNVERIFIED",
+      "resultado": "PASS",
+      "estado": "UNVERIFIED",
+      "modalidad": "control",
+      "unidad": "dominio de la regla",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M18",
+      "subcaso": "RIM-07 VALID",
+      "variables": "DIS-01 DIS-02 DIS-03 DIS-04",
+      "regla": "RIM-07",
+      "entrada": [
+        [
+          48,
+          60
+        ],
+        true
+      ],
+      "esperado": "VALID",
+      "obtenido": "VALID",
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "control",
+      "unidad": "dominio de la regla",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M18",
+      "subcaso": "RIM-07 INVALID",
+      "variables": "DIS-01 DIS-02 DIS-03 DIS-04",
+      "regla": "RIM-07",
+      "entrada": [
+        [
+          61,
+          60
+        ],
+        true
+      ],
+      "esperado": "INVALID",
+      "obtenido": "INVALID",
+      "resultado": "PASS",
+      "estado": "INVALID",
+      "modalidad": "control",
+      "unidad": "dominio de la regla",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M18",
+      "subcaso": "RIM-07 UNVERIFIED",
+      "variables": "DIS-01 DIS-02 DIS-03 DIS-04",
+      "regla": "RIM-07",
+      "entrada": [
+        [
+          61,
+          60
+        ],
+        false
+      ],
+      "esperado": "UNVERIFIED",
+      "obtenido": "UNVERIFIED",
+      "resultado": "PASS",
+      "estado": "UNVERIFIED",
+      "modalidad": "control",
+      "unidad": "dominio de la regla",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M18",
+      "subcaso": "RIM-08 VALID",
+      "variables": "DEF-07 DEF-08 DEF-09 DEF-10",
+      "regla": "RIM-08",
+      "entrada": [
+        [
+          4,
+          6
+        ],
+        true
+      ],
+      "esperado": "VALID",
+      "obtenido": "VALID",
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "control",
+      "unidad": "dominio de la regla",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M18",
+      "subcaso": "RIM-08 INVALID",
+      "variables": "DEF-07 DEF-08 DEF-09 DEF-10",
+      "regla": "RIM-08",
+      "entrada": [
+        [
+          7,
+          6
+        ],
+        true
+      ],
+      "esperado": "INVALID",
+      "obtenido": "INVALID",
+      "resultado": "PASS",
+      "estado": "INVALID",
+      "modalidad": "control",
+      "unidad": "dominio de la regla",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M18",
+      "subcaso": "RIM-08 UNVERIFIED",
+      "variables": "DEF-07 DEF-08 DEF-09 DEF-10",
+      "regla": "RIM-08",
+      "entrada": [
+        [
+          7,
+          6
+        ],
+        false
+      ],
+      "esperado": "UNVERIFIED",
+      "obtenido": "UNVERIFIED",
+      "resultado": "PASS",
+      "estado": "UNVERIFIED",
+      "modalidad": "control",
+      "unidad": "dominio de la regla",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M18",
+      "subcaso": "RIM-09 VALID",
+      "variables": "OFF-01 OFF-02 OFF-03 OFF-04",
+      "regla": "RIM-09",
+      "entrada": [
+        [
+          16,
+          6,
+          7,
+          3
+        ],
+        true
+      ],
+      "esperado": "VALID",
+      "obtenido": "VALID",
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "control",
+      "unidad": "dominio de la regla",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M18",
+      "subcaso": "RIM-09 INVALID",
+      "variables": "OFF-01 OFF-02 OFF-03 OFF-04",
+      "regla": "RIM-09",
+      "entrada": [
+        [
+          15,
+          6,
+          7,
+          3
+        ],
+        true
+      ],
+      "esperado": "INVALID",
+      "obtenido": "INVALID",
+      "resultado": "PASS",
+      "estado": "INVALID",
+      "modalidad": "control",
+      "unidad": "dominio de la regla",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M18",
+      "subcaso": "RIM-09 UNVERIFIED",
+      "variables": "OFF-01 OFF-02 OFF-03 OFF-04",
+      "regla": "RIM-09",
+      "entrada": [
+        [
+          15,
+          6,
+          7,
+          3
+        ],
+        false
+      ],
+      "esperado": "UNVERIFIED",
+      "obtenido": "UNVERIFIED",
+      "resultado": "PASS",
+      "estado": "UNVERIFIED",
+      "modalidad": "control",
+      "unidad": "dominio de la regla",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M18",
+      "subcaso": "RIM-10 VALID",
+      "variables": "OFF-01 OFF-02 OFF-03 OFF-04 OFF-05 OFF-06 OFF-07 OFF-08 OFF-09 OFF-10 DIS-01 DIS-02 DIS-03 DIS-05 DIS-06 DIS-08 DIS-09 DIS-10 DEF-01 DEF-02 DEF-03 DEF-04 DEF-05 DEF-06 DEF-07 DEF-08 DEF-09 DEF-10 DCP-01 DCP-02 DCP-03 DCP-04 DCP-05 DCP-06 DCP-07 DCP-08 GK-01 GK-02 GK-03 GK-04 GK-05 TER-01 TER-02 TER-03 TER-04 TER-05 TER-06 TER-07 TER-08",
+      "regla": "RIM-10",
+      "entrada": [
+        [
+          13,
+          6,
+          7
+        ],
+        true
+      ],
+      "esperado": "VALID",
+      "obtenido": "VALID",
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "control",
+      "unidad": "dominio de la regla",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M18",
+      "subcaso": "RIM-10 INVALID",
+      "variables": "OFF-01 OFF-02 OFF-03 OFF-04 OFF-05 OFF-06 OFF-07 OFF-08 OFF-09 OFF-10 DIS-01 DIS-02 DIS-03 DIS-05 DIS-06 DIS-08 DIS-09 DIS-10 DEF-01 DEF-02 DEF-03 DEF-04 DEF-05 DEF-06 DEF-07 DEF-08 DEF-09 DEF-10 DCP-01 DCP-02 DCP-03 DCP-04 DCP-05 DCP-06 DCP-07 DCP-08 GK-01 GK-02 GK-03 GK-04 GK-05 TER-01 TER-02 TER-03 TER-04 TER-05 TER-06 TER-07 TER-08",
+      "regla": "RIM-10",
+      "entrada": [
+        [
+          14,
+          6,
+          7
+        ],
+        true
+      ],
+      "esperado": "INVALID",
+      "obtenido": "INVALID",
+      "resultado": "PASS",
+      "estado": "INVALID",
+      "modalidad": "control",
+      "unidad": "dominio de la regla",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M18",
+      "subcaso": "RIM-10 UNVERIFIED",
+      "variables": "OFF-01 OFF-02 OFF-03 OFF-04 OFF-05 OFF-06 OFF-07 OFF-08 OFF-09 OFF-10 DIS-01 DIS-02 DIS-03 DIS-05 DIS-06 DIS-08 DIS-09 DIS-10 DEF-01 DEF-02 DEF-03 DEF-04 DEF-05 DEF-06 DEF-07 DEF-08 DEF-09 DEF-10 DCP-01 DCP-02 DCP-03 DCP-04 DCP-05 DCP-06 DCP-07 DCP-08 GK-01 GK-02 GK-03 GK-04 GK-05 TER-01 TER-02 TER-03 TER-04 TER-05 TER-06 TER-07 TER-08",
+      "regla": "RIM-10",
+      "entrada": [
+        [
+          14,
+          6,
+          7
+        ],
+        false
+      ],
+      "esperado": "UNVERIFIED",
+      "obtenido": "UNVERIFIED",
+      "resultado": "PASS",
+      "estado": "UNVERIFIED",
+      "modalidad": "control",
+      "unidad": "dominio de la regla",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M18",
+      "subcaso": "RIM-11 VALID",
+      "variables": "OFF-01 OFF-02 OFF-03 OFF-04 OFF-05 OFF-06 OFF-07 OFF-08 OFF-09 OFF-10 DIS-01 DIS-02 DIS-03 DIS-05 DIS-06 DIS-08 DIS-09 DIS-10 DEF-01 DEF-02 DEF-03 DEF-04 DEF-05 DEF-06 DEF-07 DEF-08 DEF-09 DEF-10 DCP-01 DCP-02 DCP-03 DCP-04 DCP-05 DCP-06 DCP-07 DCP-08 GK-01 GK-02 GK-03 GK-04 GK-05 TER-01 TER-02 TER-03 TER-04 TER-05 TER-06 TER-07 TER-08",
+      "regla": "RIM-11",
+      "entrada": [
+        [
+          13,
+          10,
+          10,
+          13
+        ],
+        true
+      ],
+      "esperado": "VALID",
+      "obtenido": "VALID",
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "control",
+      "unidad": "dominio de la regla",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M18",
+      "subcaso": "RIM-11 INVALID",
+      "variables": "OFF-01 OFF-02 OFF-03 OFF-04 OFF-05 OFF-06 OFF-07 OFF-08 OFF-09 OFF-10 DIS-01 DIS-02 DIS-03 DIS-05 DIS-06 DIS-08 DIS-09 DIS-10 DEF-01 DEF-02 DEF-03 DEF-04 DEF-05 DEF-06 DEF-07 DEF-08 DEF-09 DEF-10 DCP-01 DCP-02 DCP-03 DCP-04 DCP-05 DCP-06 DCP-07 DCP-08 GK-01 GK-02 GK-03 GK-04 GK-05 TER-01 TER-02 TER-03 TER-04 TER-05 TER-06 TER-07 TER-08",
+      "regla": "RIM-11",
+      "entrada": [
+        [
+          13,
+          10,
+          10,
+          12
+        ],
+        true
+      ],
+      "esperado": "INVALID",
+      "obtenido": "INVALID",
+      "resultado": "PASS",
+      "estado": "INVALID",
+      "modalidad": "control",
+      "unidad": "dominio de la regla",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M18",
+      "subcaso": "RIM-11 UNVERIFIED",
+      "variables": "OFF-01 OFF-02 OFF-03 OFF-04 OFF-05 OFF-06 OFF-07 OFF-08 OFF-09 OFF-10 DIS-01 DIS-02 DIS-03 DIS-05 DIS-06 DIS-08 DIS-09 DIS-10 DEF-01 DEF-02 DEF-03 DEF-04 DEF-05 DEF-06 DEF-07 DEF-08 DEF-09 DEF-10 DCP-01 DCP-02 DCP-03 DCP-04 DCP-05 DCP-06 DCP-07 DCP-08 GK-01 GK-02 GK-03 GK-04 GK-05 TER-01 TER-02 TER-03 TER-04 TER-05 TER-06 TER-07 TER-08",
+      "regla": "RIM-11",
+      "entrada": [
+        [
+          13,
+          10,
+          10,
+          12
+        ],
+        false
+      ],
+      "esperado": "UNVERIFIED",
+      "obtenido": "UNVERIFIED",
+      "resultado": "PASS",
+      "estado": "UNVERIFIED",
+      "modalidad": "control",
+      "unidad": "dominio de la regla",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M18",
+      "subcaso": "RIM-12 VALID",
+      "variables": "OFF-01 OFF-02 OFF-03 OFF-04 OFF-05 OFF-06 OFF-07 OFF-08 OFF-09 OFF-10 DIS-01 DIS-02 DIS-03 DIS-05 DIS-06 DIS-08 DIS-09 DIS-10 DEF-01 DEF-02 DEF-03 DEF-04 DEF-05 DEF-06 DEF-07 DEF-08 DEF-09 DEF-10 DCP-01 DCP-02 DCP-03 DCP-04 DCP-05 DCP-06 DCP-07 DCP-08 GK-01 GK-02 GK-03 GK-04 GK-05 TER-01 TER-02 TER-03 TER-04 TER-05 TER-06 TER-07 TER-08",
+      "regla": "RIM-12",
+      "entrada": [
+        [
+          6,
+          3,
+          2,
+          1
+        ],
+        true
+      ],
+      "esperado": "VALID",
+      "obtenido": "VALID",
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "control",
+      "unidad": "dominio de la regla",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M18",
+      "subcaso": "RIM-12 INVALID",
+      "variables": "OFF-01 OFF-02 OFF-03 OFF-04 OFF-05 OFF-06 OFF-07 OFF-08 OFF-09 OFF-10 DIS-01 DIS-02 DIS-03 DIS-05 DIS-06 DIS-08 DIS-09 DIS-10 DEF-01 DEF-02 DEF-03 DEF-04 DEF-05 DEF-06 DEF-07 DEF-08 DEF-09 DEF-10 DCP-01 DCP-02 DCP-03 DCP-04 DCP-05 DCP-06 DCP-07 DCP-08 GK-01 GK-02 GK-03 GK-04 GK-05 TER-01 TER-02 TER-03 TER-04 TER-05 TER-06 TER-07 TER-08",
+      "regla": "RIM-12",
+      "entrada": [
+        [
+          7,
+          3,
+          2,
+          1
+        ],
+        true
+      ],
+      "esperado": "INVALID",
+      "obtenido": "INVALID",
+      "resultado": "PASS",
+      "estado": "INVALID",
+      "modalidad": "control",
+      "unidad": "dominio de la regla",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M18",
+      "subcaso": "RIM-12 UNVERIFIED",
+      "variables": "OFF-01 OFF-02 OFF-03 OFF-04 OFF-05 OFF-06 OFF-07 OFF-08 OFF-09 OFF-10 DIS-01 DIS-02 DIS-03 DIS-05 DIS-06 DIS-08 DIS-09 DIS-10 DEF-01 DEF-02 DEF-03 DEF-04 DEF-05 DEF-06 DEF-07 DEF-08 DEF-09 DEF-10 DCP-01 DCP-02 DCP-03 DCP-04 DCP-05 DCP-06 DCP-07 DCP-08 GK-01 GK-02 GK-03 GK-04 GK-05 TER-01 TER-02 TER-03 TER-04 TER-05 TER-06 TER-07 TER-08",
+      "regla": "RIM-12",
+      "entrada": [
+        [
+          7,
+          3,
+          2,
+          1
+        ],
+        false
+      ],
+      "esperado": "UNVERIFIED",
+      "obtenido": "UNVERIFIED",
+      "resultado": "PASS",
+      "estado": "UNVERIFIED",
+      "modalidad": "control",
+      "unidad": "dominio de la regla",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M18",
+      "subcaso": "RIM-13 VALID",
+      "variables": "EXP-06 EXP-07 EXP-08 EXP-09",
+      "regla": "RIM-13",
+      "entrada": [
+        [
+          {
+            "A": [
+              "M",
+              "T",
+              3,
+              null
+            ],
+            "B": [
+              "M",
+              "T",
+              2,
+              null
+            ],
+            "C": [
+              "M",
+              "T",
+              1,
+              null
+            ],
+            "Z": [
+              "M",
+              "T",
+              50,
+              null
+            ]
+          },
+          [
+            [
+              "A",
+              "B",
+              "H2",
+              10
+            ],
+            [
+              "B",
+              "C",
+              "H2",
+              30
+            ]
+          ],
+          "A",
+          "cadena",
+          true
+        ],
+        true
+      ],
+      "esperado": "VALID",
+      "obtenido": "VALID",
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "control",
+      "unidad": "dominio de la regla",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M18",
+      "subcaso": "RIM-13 INVALID",
+      "variables": "EXP-06 EXP-07 EXP-08 EXP-09",
+      "regla": "RIM-13",
+      "entrada": [
+        [
+          {
+            "A": [
+              "M",
+              "T",
+              3,
+              null
+            ],
+            "B": [
+              "M",
+              "T",
+              2,
+              null
+            ],
+            "C": [
+              "M",
+              "T",
+              1,
+              null
+            ],
+            "Z": [
+              "M",
+              "T",
+              50,
+              null
+            ]
+          },
+          [
+            [
+              "A",
+              "B",
+              "H2",
+              10
+            ],
+            [
+              "B",
+              "C",
+              "H2",
+              5
+            ]
+          ],
+          "A",
+          "cadena",
+          true
+        ],
+        true
+      ],
+      "esperado": "INVALID",
+      "obtenido": "INVALID",
+      "resultado": "PASS",
+      "estado": "INVALID",
+      "modalidad": "control",
+      "unidad": "dominio de la regla",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M18",
+      "subcaso": "RIM-13 UNVERIFIED",
+      "variables": "EXP-06 EXP-07 EXP-08 EXP-09",
+      "regla": "RIM-13",
+      "entrada": [
+        [
+          {
+            "A": [
+              "M",
+              "T",
+              3,
+              null
+            ],
+            "B": [
+              "M",
+              "T",
+              2,
+              null
+            ],
+            "C": [
+              "M",
+              "T",
+              1,
+              null
+            ],
+            "Z": [
+              "M",
+              "T",
+              50,
+              null
+            ]
+          },
+          [
+            [
+              "A",
+              "B",
+              "H2",
+              10
+            ],
+            [
+              "B",
+              "C",
+              "H2",
+              5
+            ]
+          ],
+          "A",
+          "cadena",
+          true
+        ],
+        false
+      ],
+      "esperado": "UNVERIFIED",
+      "obtenido": "UNVERIFIED",
+      "resultado": "PASS",
+      "estado": "UNVERIFIED",
+      "modalidad": "control",
+      "unidad": "dominio de la regla",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M18",
+      "subcaso": "RIM-14 VALID",
+      "variables": "GK-01 GK-02 GK-03",
+      "regla": "RIM-14",
+      "entrada": [
+        [
+          7,
+          2,
+          5
+        ],
+        true
+      ],
+      "esperado": "VALID",
+      "obtenido": "VALID",
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "control",
+      "unidad": "dominio de la regla",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M18",
+      "subcaso": "RIM-14 DIAGNOSTIC",
+      "variables": "GK-01 GK-02 GK-03",
+      "regla": "RIM-14",
+      "entrada": [
+        [
+          8,
+          2,
+          5
+        ],
+        true
+      ],
+      "esperado": "DIAGNOSTIC",
+      "obtenido": "DIAGNOSTIC",
+      "resultado": "PASS",
+      "estado": "DIAGNOSTIC",
+      "modalidad": "control",
+      "unidad": "dominio de la regla",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M18",
+      "subcaso": "RIM-15 VALID",
+      "variables": "DCP-01 DCP-02",
+      "regla": "RIM-15",
+      "entrada": [
+        [
+          8,
+          8
+        ],
+        true
+      ],
+      "esperado": "VALID",
+      "obtenido": "VALID",
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "control",
+      "unidad": "dominio de la regla",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M18",
+      "subcaso": "RIM-15 DIAGNOSTIC",
+      "variables": "DCP-01 DCP-02",
+      "regla": "RIM-15",
+      "entrada": [
+        [
+          8,
+          7
+        ],
+        true
+      ],
+      "esperado": "DIAGNOSTIC",
+      "obtenido": "DIAGNOSTIC",
+      "resultado": "PASS",
+      "estado": "DIAGNOSTIC",
+      "modalidad": "control",
+      "unidad": "dominio de la regla",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M17",
+      "subcaso": "contenido",
+      "variables": "OFF-01 DIS-04 EXP-08 EXP-09",
+      "regla": "",
+      "entrada": null,
+      "esperado": [
+        {
+          "A": [
+            "M",
+            "T",
+            3,
+            null
+          ],
+          "B": [
+            "M",
+            "T",
+            2,
+            null
+          ],
+          "C": [
+            "M",
+            "T",
+            1,
+            null
+          ],
+          "Z": [
+            "M",
+            "T",
+            50,
+            null
+          ]
+        },
+        {
+          "A": [
+            "M",
+            "T",
+            18,
+            20
+          ],
+          "B": [
+            "M",
+            "T",
+            12,
+            20
+          ]
+        },
+        [
+          [
+            "A",
+            "B",
+            "H2",
+            10
+          ],
+          [
+            "B",
+            "C",
+            "H2",
+            30
+          ]
+        ]
+      ],
+      "obtenido": [
+        {
+          "A": [
+            "M",
+            "T",
+            3,
+            null
+          ],
+          "B": [
+            "M",
+            "T",
+            2,
+            null
+          ],
+          "C": [
+            "M",
+            "T",
+            1,
+            null
+          ],
+          "Z": [
+            "M",
+            "T",
+            50,
+            null
+          ]
+        },
+        {
+          "A": [
+            "M",
+            "T",
+            18,
+            20
+          ],
+          "B": [
+            "M",
+            "T",
+            12,
+            20
+          ]
+        },
+        [
+          [
+            "A",
+            "B",
+            "H2",
+            10
+          ],
+          [
+            "B",
+            "C",
+            "H2",
+            30
+          ]
+        ]
+      ],
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "original",
+      "unidad": "eventos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M17",
+      "subcaso": "SHA-256",
+      "variables": "OFF-01 DIS-04 EXP-08 EXP-09",
+      "regla": "",
+      "entrada": null,
+      "esperado": "a94658211202761b21d6713e0ba336c13eba2abde03efd64a2bd425b962ae970",
+      "obtenido": "a94658211202761b21d6713e0ba336c13eba2abde03efd64a2bd425b962ae970",
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "original",
+      "unidad": "SHA-256",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "identificadores",
+      "variables": "todos",
+      "regla": "",
+      "entrada": null,
+      "esperado": [
+        "DCP-01",
+        "DCP-02",
+        "DCP-03",
+        "DCP-04",
+        "DCP-05",
+        "DCP-06",
+        "DCP-07",
+        "DCP-08",
+        "DEF-01",
+        "DEF-02",
+        "DEF-03",
+        "DEF-04",
+        "DEF-05",
+        "DEF-06",
+        "DEF-07",
+        "DEF-08",
+        "DEF-09",
+        "DEF-10",
+        "DIS-01",
+        "DIS-02",
+        "DIS-03",
+        "DIS-04",
+        "DIS-05",
+        "DIS-06",
+        "DIS-07",
+        "DIS-08",
+        "DIS-09",
+        "DIS-10",
+        "EXP-01",
+        "EXP-02",
+        "EXP-03",
+        "EXP-04",
+        "EXP-05",
+        "EXP-06",
+        "EXP-07",
+        "EXP-08",
+        "EXP-09",
+        "EXP-10",
+        "GK-01",
+        "GK-02",
+        "GK-03",
+        "GK-04",
+        "GK-05",
+        "GK-06",
+        "OFF-01",
+        "OFF-02",
+        "OFF-03",
+        "OFF-04",
+        "OFF-05",
+        "OFF-06",
+        "OFF-07",
+        "OFF-08",
+        "OFF-09",
+        "OFF-10",
+        "OFF-11",
+        "OFF-12",
+        "TER-01",
+        "TER-02",
+        "TER-03",
+        "TER-04",
+        "TER-05",
+        "TER-06",
+        "TER-07",
+        "TER-08"
+      ],
+      "obtenido": [
+        "DCP-01",
+        "DCP-02",
+        "DCP-03",
+        "DCP-04",
+        "DCP-05",
+        "DCP-06",
+        "DCP-07",
+        "DCP-08",
+        "DEF-01",
+        "DEF-02",
+        "DEF-03",
+        "DEF-04",
+        "DEF-05",
+        "DEF-06",
+        "DEF-07",
+        "DEF-08",
+        "DEF-09",
+        "DEF-10",
+        "DIS-01",
+        "DIS-02",
+        "DIS-03",
+        "DIS-04",
+        "DIS-05",
+        "DIS-06",
+        "DIS-07",
+        "DIS-08",
+        "DIS-09",
+        "DIS-10",
+        "EXP-01",
+        "EXP-02",
+        "EXP-03",
+        "EXP-04",
+        "EXP-05",
+        "EXP-06",
+        "EXP-07",
+        "EXP-08",
+        "EXP-09",
+        "EXP-10",
+        "GK-01",
+        "GK-02",
+        "GK-03",
+        "GK-04",
+        "GK-05",
+        "GK-06",
+        "OFF-01",
+        "OFF-02",
+        "OFF-03",
+        "OFF-04",
+        "OFF-05",
+        "OFF-06",
+        "OFF-07",
+        "OFF-08",
+        "OFF-09",
+        "OFF-10",
+        "OFF-11",
+        "OFF-12",
+        "TER-01",
+        "TER-02",
+        "TER-03",
+        "TER-04",
+        "TER-05",
+        "TER-06",
+        "TER-07",
+        "TER-08"
+      ],
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "original",
+      "unidad": "eventos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "OFF-01",
+      "variables": "OFF-01",
+      "regla": "",
+      "entrada": "OFF-01",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "OFF-02",
+      "variables": "OFF-02",
+      "regla": "",
+      "entrada": "OFF-02",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "OFF-03",
+      "variables": "OFF-03",
+      "regla": "",
+      "entrada": "OFF-03",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "OFF-04",
+      "variables": "OFF-04",
+      "regla": "",
+      "entrada": "OFF-04",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "OFF-05",
+      "variables": "OFF-05",
+      "regla": "",
+      "entrada": "OFF-05",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "OFF-06",
+      "variables": "OFF-06",
+      "regla": "",
+      "entrada": "OFF-06",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "OFF-07",
+      "variables": "OFF-07",
+      "regla": "",
+      "entrada": "OFF-07",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "OFF-08",
+      "variables": "OFF-08",
+      "regla": "",
+      "entrada": "OFF-08",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "OFF-09",
+      "variables": "OFF-09",
+      "regla": "",
+      "entrada": "OFF-09",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "OFF-10",
+      "variables": "OFF-10",
+      "regla": "",
+      "entrada": "OFF-10",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "OFF-11",
+      "variables": "OFF-11",
+      "regla": "",
+      "entrada": "OFF-11",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "OFF-12",
+      "variables": "OFF-12",
+      "regla": "",
+      "entrada": "OFF-12",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "DIS-01",
+      "variables": "DIS-01",
+      "regla": "",
+      "entrada": "DIS-01",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "DIS-02",
+      "variables": "DIS-02",
+      "regla": "",
+      "entrada": "DIS-02",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "DIS-03",
+      "variables": "DIS-03",
+      "regla": "",
+      "entrada": "DIS-03",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "DIS-04",
+      "variables": "DIS-04",
+      "regla": "",
+      "entrada": "DIS-04",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "DIS-05",
+      "variables": "DIS-05",
+      "regla": "",
+      "entrada": "DIS-05",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "DIS-06",
+      "variables": "DIS-06",
+      "regla": "",
+      "entrada": "DIS-06",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "DIS-07",
+      "variables": "DIS-07",
+      "regla": "",
+      "entrada": "DIS-07",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "DIS-08",
+      "variables": "DIS-08",
+      "regla": "",
+      "entrada": "DIS-08",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "DIS-09",
+      "variables": "DIS-09",
+      "regla": "",
+      "entrada": "DIS-09",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "DIS-10",
+      "variables": "DIS-10",
+      "regla": "",
+      "entrada": "DIS-10",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "DEF-01",
+      "variables": "DEF-01",
+      "regla": "",
+      "entrada": "DEF-01",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "DEF-02",
+      "variables": "DEF-02",
+      "regla": "",
+      "entrada": "DEF-02",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "DEF-03",
+      "variables": "DEF-03",
+      "regla": "",
+      "entrada": "DEF-03",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "DEF-04",
+      "variables": "DEF-04",
+      "regla": "",
+      "entrada": "DEF-04",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "DEF-05",
+      "variables": "DEF-05",
+      "regla": "",
+      "entrada": "DEF-05",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "DEF-06",
+      "variables": "DEF-06",
+      "regla": "",
+      "entrada": "DEF-06",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "DEF-07",
+      "variables": "DEF-07",
+      "regla": "",
+      "entrada": "DEF-07",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "DEF-08",
+      "variables": "DEF-08",
+      "regla": "",
+      "entrada": "DEF-08",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "DEF-09",
+      "variables": "DEF-09",
+      "regla": "",
+      "entrada": "DEF-09",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "DEF-10",
+      "variables": "DEF-10",
+      "regla": "",
+      "entrada": "DEF-10",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "DCP-01",
+      "variables": "DCP-01",
+      "regla": "",
+      "entrada": "DCP-01",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "DCP-02",
+      "variables": "DCP-02",
+      "regla": "",
+      "entrada": "DCP-02",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "DCP-03",
+      "variables": "DCP-03",
+      "regla": "",
+      "entrada": "DCP-03",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "DCP-04",
+      "variables": "DCP-04",
+      "regla": "",
+      "entrada": "DCP-04",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "DCP-05",
+      "variables": "DCP-05",
+      "regla": "",
+      "entrada": "DCP-05",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "DCP-06",
+      "variables": "DCP-06",
+      "regla": "",
+      "entrada": "DCP-06",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "DCP-07",
+      "variables": "DCP-07",
+      "regla": "",
+      "entrada": "DCP-07",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "DCP-08",
+      "variables": "DCP-08",
+      "regla": "",
+      "entrada": "DCP-08",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "GK-01",
+      "variables": "GK-01",
+      "regla": "",
+      "entrada": "GK-01",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "GK-02",
+      "variables": "GK-02",
+      "regla": "",
+      "entrada": "GK-02",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "GK-03",
+      "variables": "GK-03",
+      "regla": "",
+      "entrada": "GK-03",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "GK-04",
+      "variables": "GK-04",
+      "regla": "",
+      "entrada": "GK-04",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "GK-05",
+      "variables": "GK-05",
+      "regla": "",
+      "entrada": "GK-05",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "GK-06",
+      "variables": "GK-06",
+      "regla": "",
+      "entrada": "GK-06",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "TER-01",
+      "variables": "TER-01",
+      "regla": "",
+      "entrada": "TER-01",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "TER-02",
+      "variables": "TER-02",
+      "regla": "",
+      "entrada": "TER-02",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "TER-03",
+      "variables": "TER-03",
+      "regla": "",
+      "entrada": "TER-03",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "TER-04",
+      "variables": "TER-04",
+      "regla": "",
+      "entrada": "TER-04",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "TER-05",
+      "variables": "TER-05",
+      "regla": "",
+      "entrada": "TER-05",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "TER-06",
+      "variables": "TER-06",
+      "regla": "",
+      "entrada": "TER-06",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "TER-07",
+      "variables": "TER-07",
+      "regla": "",
+      "entrada": "TER-07",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "TER-08",
+      "variables": "TER-08",
+      "regla": "",
+      "entrada": "TER-08",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "EXP-01",
+      "variables": "EXP-01",
+      "regla": "",
+      "entrada": "EXP-01",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "EXP-02",
+      "variables": "EXP-02",
+      "regla": "",
+      "entrada": "EXP-02",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "EXP-03",
+      "variables": "EXP-03",
+      "regla": "",
+      "entrada": "EXP-03",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "EXP-04",
+      "variables": "EXP-04",
+      "regla": "",
+      "entrada": "EXP-04",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "EXP-05",
+      "variables": "EXP-05",
+      "regla": "",
+      "entrada": "EXP-05",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "EXP-06",
+      "variables": "EXP-06",
+      "regla": "",
+      "entrada": "EXP-06",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "EXP-07",
+      "variables": "EXP-07",
+      "regla": "",
+      "entrada": "EXP-07",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "EXP-08",
+      "variables": "EXP-08",
+      "regla": "",
+      "entrada": "EXP-08",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "EXP-09",
+      "variables": "EXP-09",
+      "regla": "",
+      "entrada": "EXP-09",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "EXP-10",
+      "variables": "EXP-10",
+      "regla": "",
+      "entrada": "EXP-10",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "estructura",
+      "unidad": "contrato",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "duplicado",
+      "variables": "OFF-01",
+      "regla": "",
+      "entrada": null,
+      "esperado": "INVALID",
+      "obtenido": "INVALID",
+      "resultado": "PASS",
+      "estado": "INVALID",
+      "modalidad": "original",
+      "unidad": "eventos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "versiones",
+      "variables": "OFF-01",
+      "regla": "",
+      "entrada": null,
+      "esperado": [
+        "VALID",
+        {
+          "id": "OFF-01",
+          "tecnico": "off_01",
+          "nombre": "Remates totales",
+          "version": "1.0",
+          "familia": "Producción ofensiva",
+          "naturaleza": "conteo",
+          "dominio": "entero >= 0",
+          "unidad": "eventos",
+          "observacion": [
+            "equipo-encuentro",
+            "jugador-encuentro",
+            "encuentro"
+          ],
+          "periodos": [
+            "H1+añadido",
+            "H2+añadido",
+            "REG"
+          ],
+          "exposicion": "EXP-01 para intensidad individual",
+          "componentes": "no aplica",
+          "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+          "origen": "original",
+          "derivadas": [
+            "absoluta",
+            "tasa con exposición compatible",
+            "acumulada disjunta"
+          ],
+          "relaciones": [
+            "EXP-01",
+            "OFF-02",
+            "OFF-03",
+            "OFF-04"
+          ],
+          "integridad": [
+            "dominio",
+            "contexto",
+            "RIM-01",
+            "RIM-04",
+            "RIM-06",
+            "RIM-09",
+            "RIM-10",
+            "RIM-11",
+            "RIM-12"
+          ],
+          "soporte_candidato": "discreto no negativo",
+          "fuente": "MET-01.2-C §4, compatibilidad sintética",
+          "homologacion": "UNVERIFIED",
+          "version_mapa": "1.0",
+          "comercial": "UNVERIFIED"
+        },
+        {
+          "id": "OFF-01",
+          "tecnico": "off_01",
+          "nombre": "Remates sintéticos revisados",
+          "version": "2.0",
+          "familia": "Producción ofensiva",
+          "naturaleza": "conteo",
+          "dominio": "entero >= 0",
+          "unidad": "eventos",
+          "observacion": [
+            "equipo-encuentro",
+            "jugador-encuentro",
+            "encuentro"
+          ],
+          "periodos": [
+            "H1+añadido",
+            "H2+añadido",
+            "REG"
+          ],
+          "exposicion": "EXP-01 para intensidad individual",
+          "componentes": "no aplica",
+          "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+          "origen": "original",
+          "derivadas": [
+            "absoluta",
+            "tasa con exposición compatible",
+            "acumulada disjunta"
+          ],
+          "relaciones": [
+            "EXP-01",
+            "OFF-02",
+            "OFF-03",
+            "OFF-04"
+          ],
+          "integridad": [
+            "dominio",
+            "contexto",
+            "RIM-01",
+            "RIM-04",
+            "RIM-06",
+            "RIM-09",
+            "RIM-10",
+            "RIM-11",
+            "RIM-12"
+          ],
+          "soporte_candidato": "discreto no negativo",
+          "fuente": "MET-01.2-C §4, compatibilidad sintética",
+          "homologacion": "UNVERIFIED",
+          "version_mapa": "1.0",
+          "comercial": "UNVERIFIED"
+        }
+      ],
+      "obtenido": [
+        "VALID",
+        {
+          "id": "OFF-01",
+          "tecnico": "off_01",
+          "nombre": "Remates totales",
+          "version": "1.0",
+          "familia": "Producción ofensiva",
+          "naturaleza": "conteo",
+          "dominio": "entero >= 0",
+          "unidad": "eventos",
+          "observacion": [
+            "equipo-encuentro",
+            "jugador-encuentro",
+            "encuentro"
+          ],
+          "periodos": [
+            "H1+añadido",
+            "H2+añadido",
+            "REG"
+          ],
+          "exposicion": "EXP-01 para intensidad individual",
+          "componentes": "no aplica",
+          "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+          "origen": "original",
+          "derivadas": [
+            "absoluta",
+            "tasa con exposición compatible",
+            "acumulada disjunta"
+          ],
+          "relaciones": [
+            "EXP-01",
+            "OFF-02",
+            "OFF-03",
+            "OFF-04"
+          ],
+          "integridad": [
+            "dominio",
+            "contexto",
+            "RIM-01",
+            "RIM-04",
+            "RIM-06",
+            "RIM-09",
+            "RIM-10",
+            "RIM-11",
+            "RIM-12"
+          ],
+          "soporte_candidato": "discreto no negativo",
+          "fuente": "MET-01.2-C §4, compatibilidad sintética",
+          "homologacion": "UNVERIFIED",
+          "version_mapa": "1.0",
+          "comercial": "UNVERIFIED"
+        },
+        {
+          "id": "OFF-01",
+          "tecnico": "off_01",
+          "nombre": "Remates sintéticos revisados",
+          "version": "2.0",
+          "familia": "Producción ofensiva",
+          "naturaleza": "conteo",
+          "dominio": "entero >= 0",
+          "unidad": "eventos",
+          "observacion": [
+            "equipo-encuentro",
+            "jugador-encuentro",
+            "encuentro"
+          ],
+          "periodos": [
+            "H1+añadido",
+            "H2+añadido",
+            "REG"
+          ],
+          "exposicion": "EXP-01 para intensidad individual",
+          "componentes": "no aplica",
+          "agregacion": "suma disjunta con igual definición, unidad y modalidad",
+          "origen": "original",
+          "derivadas": [
+            "absoluta",
+            "tasa con exposición compatible",
+            "acumulada disjunta"
+          ],
+          "relaciones": [
+            "EXP-01",
+            "OFF-02",
+            "OFF-03",
+            "OFF-04"
+          ],
+          "integridad": [
+            "dominio",
+            "contexto",
+            "RIM-01",
+            "RIM-04",
+            "RIM-06",
+            "RIM-09",
+            "RIM-10",
+            "RIM-11",
+            "RIM-12"
+          ],
+          "soporte_candidato": "discreto no negativo",
+          "fuente": "MET-01.2-C §4, compatibilidad sintética",
+          "homologacion": "UNVERIFIED",
+          "version_mapa": "1.0",
+          "comercial": "UNVERIFIED"
+        }
+      ],
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "original",
+      "unidad": "eventos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "texto",
+      "variables": "OFF-01",
+      "regla": "",
+      "entrada": null,
+      "esperado": "UNVERIFIED",
+      "obtenido": "UNVERIFIED",
+      "resultado": "PASS",
+      "estado": "UNVERIFIED",
+      "modalidad": "original",
+      "unidad": "eventos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "mapa obsoleto",
+      "variables": "OFF-01",
+      "regla": "",
+      "entrada": {
+        "proveedor": "sintético",
+        "version": "2.0",
+        "campo": "Remates totales",
+        "id": "OFF-01",
+        "definicion": "1.0",
+        "evidencia": "fixture"
+      },
+      "esperado": "INCOMPATIBLE",
+      "obtenido": "INCOMPATIBLE",
+      "resultado": "PASS",
+      "estado": "INCOMPATIBLE",
+      "modalidad": "original",
+      "unidad": "eventos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "OFF-110.4",
+      "variables": "OFF-11",
+      "regla": "",
+      "entrada": 0.4,
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "dominio",
+      "unidad": "modelo",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "OFF-12inf",
+      "variables": "OFF-12",
+      "regla": "",
+      "entrada": "inf",
+      "esperado": false,
+      "obtenido": false,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "dominio",
+      "unidad": "modelo",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "OFF-11-1",
+      "variables": "OFF-11",
+      "regla": "",
+      "entrada": -1,
+      "esperado": false,
+      "obtenido": false,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "dominio",
+      "unidad": "modelo",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "EXP-04'lateral'",
+      "variables": "EXP-04",
+      "regla": "",
+      "entrada": "lateral",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "dominio",
+      "unidad": "categoría",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "EXP-022",
+      "variables": "EXP-02",
+      "regla": "",
+      "entrada": 2,
+      "esperado": false,
+      "obtenido": false,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "dominio",
+      "unidad": "binaria",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "EXP-06{'periodo': 'H1', 'minuto': 4}",
+      "variables": "EXP-06",
+      "regla": "",
+      "entrada": {
+        "periodo": "H1",
+        "minuto": 4
+      },
+      "esperado": false,
+      "obtenido": false,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "dominio",
+      "unidad": "instante",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M19",
+      "subcaso": "EXP-07{'periodo': 'H2', 'minuto': 95, 'reloj': 'absoluto'}",
+      "variables": "EXP-07",
+      "regla": "",
+      "entrada": {
+        "periodo": "H2",
+        "minuto": 95,
+        "reloj": "absoluto"
+      },
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "dominio",
+      "unidad": "instante",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "EX-M04",
+      "subcaso": "segundos",
+      "variables": "EXP-01",
+      "regla": "",
+      "entrada": [
+        [
+          "EXP-01",
+          "1.0",
+          "jugador-encuentro",
+          "minutos",
+          "original",
+          "REG",
+          60
+        ],
+        [
+          "EXP-01",
+          "1.0",
+          "jugador-encuentro",
+          "segundos",
+          "original",
+          "REG",
+          60
+        ]
+      ],
+      "esperado": "INCOMPATIBLE",
+      "obtenido": "INCOMPATIBLE",
+      "resultado": "PASS",
+      "estado": "INCOMPATIBLE",
+      "modalidad": "suma",
+      "unidad": "minutos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "EX-M04",
+      "subcaso": "equipo-encuentro",
+      "variables": "EXP-01",
+      "regla": "",
+      "entrada": [
+        [
+          "EXP-01",
+          "1.0",
+          "jugador-encuentro",
+          "minutos",
+          "original",
+          "REG",
+          60
+        ],
+        [
+          "EXP-01",
+          "1.0",
+          "equipo-encuentro",
+          "minutos",
+          "original",
+          "REG",
+          60
+        ]
+      ],
+      "esperado": "INCOMPATIBLE",
+      "obtenido": "INCOMPATIBLE",
+      "resultado": "PASS",
+      "estado": "INCOMPATIBLE",
+      "modalidad": "suma",
+      "unidad": "minutos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "EX-M05",
+      "subcaso": "ajustada",
+      "variables": "EXP-01",
+      "regla": "",
+      "entrada": [
+        [
+          "EXP-01",
+          "1.0",
+          "jugador-encuentro",
+          "minutos",
+          "original",
+          "REG",
+          60
+        ],
+        [
+          "EXP-01",
+          "1.0",
+          "jugador-encuentro",
+          "minutos",
+          "ajustada",
+          "REG",
+          60
+        ]
+      ],
+      "esperado": "INCOMPATIBLE",
+      "obtenido": "INCOMPATIBLE",
+      "resultado": "PASS",
+      "estado": "INCOMPATIBLE",
+      "modalidad": "suma",
+      "unidad": "minutos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "EX-M04",
+      "subcaso": "compatible",
+      "variables": "EXP-01",
+      "regla": "",
+      "entrada": [
+        [
+          "EXP-01",
+          "1.0",
+          "jugador-encuentro",
+          "minutos",
+          "original",
+          "REG",
+          60
+        ],
+        [
+          "EXP-01",
+          "1.0",
+          "jugador-encuentro",
+          "minutos",
+          "original",
+          "REG",
+          60
+        ]
+      ],
+      "esperado": 120,
+      "obtenido": 120,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "suma",
+      "unidad": "minutos",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "EX-M06",
+      "subcaso": "ausente",
+      "variables": "OFF-01",
+      "regla": "",
+      "entrada": {
+        "mutante": "ZERO"
+      },
+      "esperado": [
+        "ABSENT",
+        true
+      ],
+      "obtenido": [
+        "ABSENT",
+        true
+      ],
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "mutación",
+      "unidad": "control",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "EX-M06",
+      "subcaso": "media",
+      "variables": "DIS-04",
+      "regla": "",
+      "entrada": {
+        "mutante": "4/5"
+      },
+      "esperado": [
+        "79/110",
+        true
+      ],
+      "obtenido": [
+        "79/110",
+        true
+      ],
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "mutación",
+      "unidad": "control",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "EX-M06",
+      "subcaso": "prórroga",
+      "variables": "OFF-01",
+      "regla": "",
+      "entrada": {
+        "mutante": [
+          48,
+          95,
+          95
+        ]
+      },
+      "esperado": [
+        [
+          48,
+          95
+        ],
+        true
+      ],
+      "obtenido": [
+        [
+          48,
+          95
+        ],
+        true
+      ],
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "mutación",
+      "unidad": "control",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "EX-M06",
+      "subcaso": "original",
+      "variables": "OFF-01",
+      "regla": "",
+      "entrada": {
+        "mutante": false
+      },
+      "esperado": [
+        true,
+        true
+      ],
+      "obtenido": [
+        true,
+        true
+      ],
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "mutación",
+      "unidad": "control",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "EX-M06",
+      "subcaso": "negativo",
+      "variables": "OFF-01",
+      "regla": "",
+      "entrada": {
+        "mutante": true
+      },
+      "esperado": [
+        false,
+        true
+      ],
+      "obtenido": [
+        false,
+        true
+      ],
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "mutación",
+      "unidad": "control",
+      "version": "1.0",
+      "fuente": "sintética MET-01.2-C",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M20",
+      "subcaso": "PID distinto",
+      "variables": "todos",
+      "regla": "",
+      "entrada": "A y B",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "reproducción",
+      "unidad": "control",
+      "version": "1.0",
+      "fuente": "procesos locales",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M20",
+      "subcaso": "contenido",
+      "variables": "todos",
+      "regla": "",
+      "entrada": "A y B",
+      "esperado": true,
+      "obtenido": true,
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "reproducción",
+      "unidad": "control",
+      "version": "1.0",
+      "fuente": "procesos locales",
+      "periodo": "REG"
+    },
+    {
+      "prueba": "PT-M20",
+      "subcaso": "SHA-256",
+      "variables": "todos",
+      "regla": "",
+      "entrada": "A y B",
+      "esperado": "548b0665208369f3ff830241a4df9779fde011f4e16afb78ac28e1c34b64177d",
+      "obtenido": "548b0665208369f3ff830241a4df9779fde011f4e16afb78ac28e1c34b64177d",
+      "resultado": "PASS",
+      "estado": "VALID",
+      "modalidad": "reproducción",
+      "unidad": "control",
+      "version": "1.0",
+      "fuente": "procesos locales",
+      "periodo": "REG"
+    }
+  ],
+  "protegidos": 6973,
+  "diferencias": [],
+  "sha256": [
+    "548b0665208369f3ff830241a4df9779fde011f4e16afb78ac28e1c34b64177d",
+    "548b0665208369f3ff830241a4df9779fde011f4e16afb78ac28e1c34b64177d"
+  ]
+}

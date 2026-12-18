@@ -1,0 +1,1575 @@
+[
+  {
+    "config_id": "f17c0f3e850f5e9a12e29d46419af890f418ffac11e01e774e113dcf81e8fcb3",
+    "dependencies": {
+      "context": {
+        "reference": {
+          "alpha": 0.5,
+          "available": "2026-01-01T00:00:00Z",
+          "branches": {
+            "C": {
+              "frame": [
+                "T2"
+              ],
+              "mirror": true,
+              "rows": [
+                {
+                  "against": "B",
+                  "available": "2026-01-02T18:00:00Z",
+                  "contract": "1.0",
+                  "end": "2026-01-02T18:00:00Z",
+                  "f1": "MATCH",
+                  "id": "T2",
+                  "league": "L",
+                  "meta_time": "2026-01-02T18:00:00Z",
+                  "mode": "original",
+                  "period": "REG",
+                  "producer": "D",
+                  "revision": 1,
+                  "season": "S",
+                  "source": "sintético",
+                  "stat": "eventos",
+                  "state": "OBSERVED",
+                  "unit": "TEAM_MATCH",
+                  "value": 14,
+                  "var": "OFF-01",
+                  "weight": 1
+                }
+              ]
+            },
+            "P": {
+              "frame": [
+                "T1"
+              ],
+              "mirror": false,
+              "rows": [
+                {
+                  "available": "2026-01-01T18:00:00Z",
+                  "contract": "1.0",
+                  "end": "2026-01-01T18:00:00Z",
+                  "f1": "MATCH",
+                  "id": "T1",
+                  "league": "L",
+                  "meta_time": "2026-01-01T18:00:00Z",
+                  "mode": "original",
+                  "period": "REG",
+                  "producer": "A",
+                  "revision": 1,
+                  "season": "S",
+                  "source": "sintético",
+                  "stat": "eventos",
+                  "state": "OBSERVED",
+                  "unit": "TEAM_MATCH",
+                  "value": 16,
+                  "var": "OFF-01",
+                  "weight": 1
+                }
+              ]
+            },
+            "b": {
+              "frame": [
+                "T3"
+              ],
+              "mirror": false,
+              "rows": [
+                {
+                  "available": "2026-01-03T18:00:00Z",
+                  "contract": "1.0",
+                  "end": "2026-01-03T18:00:00Z",
+                  "f1": "MATCH",
+                  "id": "T3",
+                  "league": "L",
+                  "meta_time": "2026-01-03T18:00:00Z",
+                  "mode": "original",
+                  "period": "REG",
+                  "producer": "C",
+                  "revision": 1,
+                  "season": "S",
+                  "source": "sintético",
+                  "stat": "eventos",
+                  "state": "OBSERVED",
+                  "unit": "TEAM_MATCH",
+                  "value": 12,
+                  "var": "OFF-01",
+                  "weight": 1
+                }
+              ]
+            }
+          },
+          "contract": "1.0",
+          "cut": "2026-01-10T12:00:00Z",
+          "game": "M0",
+          "league": "L",
+          "mode": "original",
+          "model": "CM-02",
+          "period": "REG",
+          "regime": "S",
+          "revision": 1,
+          "role": "punta",
+          "scale": "eventos",
+          "season": "S",
+          "source": "synthetic",
+          "team": "A",
+          "var": "OFF-01"
+        },
+        "scenarios": {
+          "available": "2026-01-01T00:00:00Z",
+          "complete": true,
+          "exclusive": true,
+          "horizon": 90,
+          "items": [
+            {
+              "available": "2026-01-01T00:00:00Z",
+              "constant": true,
+              "conv": "nominal",
+              "id": "S",
+              "p": 0.6,
+              "rate": 3.6,
+              "revision": 1,
+              "role": "punta",
+              "source": "synthetic",
+              "t": 75,
+              "unit": "min",
+              "z": "S"
+            },
+            {
+              "available": "2026-01-01T00:00:00Z",
+              "constant": true,
+              "conv": "nominal",
+              "id": "B",
+              "p": 0.3,
+              "rate": 1.8,
+              "revision": 1,
+              "role": "punta",
+              "source": "synthetic",
+              "t": 15,
+              "unit": "min",
+              "z": "B"
+            },
+            {
+              "available": "2026-01-01T00:00:00Z",
+              "constant": true,
+              "conv": "nominal",
+              "id": "U",
+              "p": 0.1,
+              "rate": null,
+              "revision": 1,
+              "role": "punta",
+              "source": "synthetic",
+              "t": 0,
+              "unit": "min",
+              "z": "U"
+            }
+          ],
+          "revision": 1,
+          "source": "synthetic",
+          "structural": true
+        }
+      },
+      "exposure": {
+        "available": "2026-01-01T00:00:00Z",
+        "constant": true,
+        "conv": "nominal",
+        "horizon": 90,
+        "minutes": 60,
+        "period": "REG",
+        "revision": 1,
+        "role": "punta",
+        "source": "synthetic",
+        "unit": "min"
+      },
+      "policy": {
+        "minimum": 1
+      }
+    },
+    "diagnostic": {
+      "coverage": [
+        {
+          "den": 4,
+          "estado": "VALID",
+          "marco": "D/R",
+          "num": 4,
+          "valor": "1"
+        },
+        {
+          "den": 4,
+          "estado": "VALID",
+          "marco": "E/D",
+          "num": 2,
+          "valor": "1/2"
+        },
+        {
+          "den": 4,
+          "estado": "VALID",
+          "marco": "Q/D",
+          "num": 0,
+          "valor": "0"
+        },
+        {
+          "den": 2,
+          "estado": "VALID",
+          "marco": "V/E",
+          "num": 2,
+          "valor": "1"
+        },
+        {
+          "den": 4,
+          "estado": "VALID",
+          "marco": "V/R",
+          "num": 2,
+          "valor": "1/2"
+        },
+        {
+          "den": null,
+          "estado": "NOT_APPLICABLE",
+          "marco": "S/Ns",
+          "num": 2,
+          "valor": null
+        },
+        {
+          "den": null,
+          "estado": "NOT_APPLICABLE",
+          "marco": "VS/Ns",
+          "num": 2,
+          "valor": null
+        },
+        {
+          "den": 2,
+          "estado": "VALID",
+          "marco": "eje esperado",
+          "num": 2,
+          "valor": "1"
+        }
+      ],
+      "ess": "9/5",
+      "excluded": {
+        "M3": "U",
+        "M4": "Q"
+      },
+      "exposure": {
+        "contradictions": [],
+        "coverage": "1",
+        "diagnostic": {
+          "M1": "OBSERVED",
+          "M2": "OBSERVED"
+        },
+        "effective": [
+          "60",
+          "180"
+        ],
+        "es": [
+          6,
+          "3",
+          "3",
+          "7/2",
+          "18/5",
+          "15/4"
+        ],
+        "ess": [
+          "25/13",
+          "9/5",
+          "8/5"
+        ],
+        "excluded_m": 0,
+        "excluded_x": 0,
+        "expected": [
+          "M1",
+          "M2"
+        ],
+        "factor": "SAMPLING",
+        "mass": "240",
+        "minutes": 150,
+        "missing": [],
+        "opportunity_coverage": "1",
+        "originals": {
+          "M1": {
+            "available": "2026-01-01T18:00:00Z",
+            "conv": "nominal",
+            "id": "M1",
+            "period": "REG",
+            "precision": "exact",
+            "revision": 1,
+            "source": "synthetic",
+            "t": 60,
+            "tstate": "OBSERVED",
+            "unit": "min",
+            "w": "1",
+            "x": 2,
+            "xstate": "OBSERVED",
+            "z": "S"
+          },
+          "M2": {
+            "available": "2026-01-02T18:00:00Z",
+            "conv": "nominal",
+            "id": "M2",
+            "period": "REG",
+            "precision": "exact",
+            "revision": 1,
+            "source": "synthetic",
+            "t": 90,
+            "tstate": "OBSERVED",
+            "unit": "min",
+            "w": "2",
+            "x": 4,
+            "xstate": "OBSERVED",
+            "z": "S"
+          }
+        },
+        "pairs": [
+          "M1",
+          "M2"
+        ],
+        "production_coverage": "1",
+        "rates": [
+          "3",
+          "4"
+        ],
+        "states": [
+          "OBSERVED",
+          "OBSERVED",
+          "OBSERVED",
+          "OBSERVED",
+          "OBSERVED",
+          "OBSERVED"
+        ],
+        "structural": [],
+        "valid": [
+          "M1",
+          "M2"
+        ],
+        "warning": "Cobertura y ESS no acreditan suficiencia",
+        "weights": [
+          "1",
+          "2"
+        ]
+      },
+      "future_excluded": 0,
+      "ids": [
+        "M1",
+        "M2"
+      ],
+      "mass": "3",
+      "means": [
+        "3",
+        "3/10",
+        "0"
+      ],
+      "reference": {
+        "config_id": "5f97cc6d0c4cfeaa932f9c490f45a6fddd8ee802e5ad74bc983e07a9559e4759",
+        "materialization_id": "6081dd814e4534e82a077e568acb689b835340f235a917058bf484798325d270",
+        "model": "CM-02",
+        "objective": {
+          "asof": "AS_KNOWN",
+          "available": "2026-01-01T00:00:00Z",
+          "contract": "1.0",
+          "cut": "2026-01-10T12:00:00Z",
+          "game": "M0",
+          "home": true,
+          "league": "L",
+          "mode": "original",
+          "period": "REG",
+          "rival": "B",
+          "scale": "equipo-encuentro",
+          "season": "S",
+          "start": "2026-01-10T18:00:00Z",
+          "team": "A",
+          "unit": "TEAM_MATCH",
+          "var": "OFF-01"
+        },
+        "objective_id": "0e525ff5ef4275c01fde30294fdefc001e79fce2989f3b6a37c272a8f650de29",
+        "origin": "RF",
+        "output": {
+          "cause": "política sintética",
+          "config_id": "5f97cc6d0c4cfeaa932f9c490f45a6fddd8ee802e5ad74bc983e07a9559e4759",
+          "decision": [
+            "EMIT",
+            "política sintética"
+          ],
+          "dependencies": [
+            "P",
+            "C"
+          ],
+          "estimand": "media por equipo-encuentro",
+          "inactive": {
+            "CM-01": "OBSERVED",
+            "b": "OBSERVED"
+          },
+          "model_id": "CM-02",
+          "n": 1,
+          "scale": "equipo-encuentro",
+          "state": "OBSERVED",
+          "unit": "eventos",
+          "value": 15.0,
+          "version": "1.0"
+        },
+        "scope": {
+          "alpha": 0.5,
+          "available": "2026-01-01T00:00:00Z",
+          "contract": "1.0",
+          "cut": "2026-01-10T12:00:00Z",
+          "game": "M0",
+          "league": "L",
+          "mode": "original",
+          "model": "CM-02",
+          "period": "REG",
+          "regime": "S",
+          "revision": 1,
+          "role": "punta",
+          "scale": "eventos",
+          "season": "S",
+          "source": "synthetic",
+          "team": "A",
+          "var": "OFF-01"
+        }
+      },
+      "sample_id": "b04907104d608b28e7c05c285e0cc2255b1ec55f2a096f00f7a32f670a507a63",
+      "sample_pair_coverage": {
+        "denominator": 4,
+        "numerator": 2
+      },
+      "scenario_profile": {
+        "B": {
+          "p": "3/10",
+          "role": "punta",
+          "t": 15,
+          "value": "3/10",
+          "z": "B"
+        },
+        "S": {
+          "p": "3/5",
+          "role": "punta",
+          "t": 75,
+          "value": "3",
+          "z": "S"
+        },
+        "U": {
+          "p": "1/10",
+          "role": "punta",
+          "t": 0,
+          "value": "0",
+          "z": "U"
+        }
+      },
+      "selected": {
+        "M1": {
+          "available": "2026-01-01T18:00:00Z",
+          "contract": "1.0",
+          "conv": "nominal",
+          "end": "2026-01-01T18:00:00Z",
+          "id": "M1",
+          "league": "L",
+          "meta_time": "2026-01-01T18:00:00Z",
+          "mode": "original",
+          "partition": true,
+          "period": "REG",
+          "player": "J1",
+          "precision": "exact",
+          "revision": 1,
+          "role": "punta",
+          "season": "S",
+          "source": "synthetic",
+          "state": "OBSERVED",
+          "t": 60,
+          "team": "A",
+          "time_unit": "min",
+          "total": 10,
+          "unit": "PLAYER_MATCH",
+          "var": "OFF-01",
+          "w": 1,
+          "x": 2,
+          "z": "S"
+        },
+        "M2": {
+          "available": "2026-01-02T18:00:00Z",
+          "contract": "1.0",
+          "conv": "nominal",
+          "end": "2026-01-02T18:00:00Z",
+          "id": "M2",
+          "league": "L",
+          "meta_time": "2026-01-02T18:00:00Z",
+          "mode": "original",
+          "partition": true,
+          "period": "REG",
+          "player": "J1",
+          "precision": "exact",
+          "revision": 1,
+          "role": "punta",
+          "season": "S",
+          "source": "synthetic",
+          "state": "OBSERVED",
+          "t": 90,
+          "team": "A",
+          "time_unit": "min",
+          "total": 20,
+          "unit": "PLAYER_MATCH",
+          "var": "OFF-01",
+          "w": 2,
+          "x": 4,
+          "z": "S"
+        },
+        "M3": {
+          "available": "2026-01-03T18:00:00Z",
+          "contract": "1.0",
+          "conv": "nominal",
+          "end": "2026-01-03T18:00:00Z",
+          "id": "M3",
+          "league": "L",
+          "meta_time": "2026-01-03T18:00:00Z",
+          "mode": "original",
+          "partition": true,
+          "period": "REG",
+          "player": "J1",
+          "precision": "exact",
+          "revision": 1,
+          "role": "punta",
+          "season": "S",
+          "source": "synthetic",
+          "state": "ZERO",
+          "t": 0,
+          "team": "A",
+          "time_unit": "min",
+          "total": 0,
+          "unit": "PLAYER_MATCH",
+          "var": "OFF-01",
+          "w": 1,
+          "x": 0,
+          "z": "U"
+        },
+        "M4": {
+          "available": "2026-01-04T18:00:00Z",
+          "contract": "1.0",
+          "conv": "nominal",
+          "end": "2026-01-04T18:00:00Z",
+          "id": "M4",
+          "league": "L",
+          "meta_time": "2026-01-04T18:00:00Z",
+          "mode": "original",
+          "partition": true,
+          "period": "REG",
+          "player": "J1",
+          "precision": "exact",
+          "revision": 1,
+          "role": "punta",
+          "season": "S",
+          "source": "synthetic",
+          "state": "NULL",
+          "t": null,
+          "team": "A",
+          "time_unit": "min",
+          "total": null,
+          "unit": "PLAYER_MATCH",
+          "var": "OFF-01",
+          "w": 1,
+          "x": null,
+          "z": "Q"
+        }
+      },
+      "sets": {
+        "D": [
+          "M1",
+          "M2",
+          "M3",
+          "M4"
+        ],
+        "E": [
+          "M1",
+          "M2"
+        ],
+        "I": [],
+        "Q": [],
+        "R": [
+          "M1",
+          "M2",
+          "M3",
+          "M4"
+        ],
+        "S": [
+          "M1",
+          "M2"
+        ],
+        "V": [
+          "M1",
+          "M2"
+        ],
+        "VS": [
+          "M1",
+          "M2"
+        ],
+        "X": [
+          "M3",
+          "M4"
+        ]
+      },
+      "share_exclusions": {},
+      "share_sums": [
+        "10",
+        "50"
+      ],
+      "valid_pairs": [
+        "M1",
+        "M2"
+      ]
+    },
+    "limits": [
+      "sintético",
+      "sin calibración ni independencia inferida"
+    ],
+    "materialization_id": "b6edec4e449963d4193513c9fb653739836741b6ff3657feba66e2c05c4e5687",
+    "objective": {
+      "asof": "AS_KNOWN",
+      "contract": "1.0",
+      "cut": "2026-01-10T12:00:00Z",
+      "game": "M0",
+      "home": true,
+      "league": "L",
+      "mode": "original",
+      "period": "REG",
+      "player": "J1",
+      "regime": "S",
+      "rival": "B",
+      "role": "punta",
+      "season": "S",
+      "start": "2026-01-10T18:00:00Z",
+      "team": "A",
+      "unit": "PLAYER_MATCH",
+      "var": "OFF-01"
+    },
+    "results": {
+      "adjusted": {
+        "cause": "INCOMPLETE",
+        "decision": "ABSTAIN",
+        "estimand": "media de aparición ajustada",
+        "estimand_id": "adjusted",
+        "model_id": "MI-04",
+        "n": 2,
+        "scale": "jugador-encuentro",
+        "state": "INCOMPLETE",
+        "unit": "eventos",
+        "value": null,
+        "version": "1.0.0"
+      },
+      "appearance": {
+        "cause": "política sintética",
+        "decision": "EMIT",
+        "estimand": "masa de aparición sintética",
+        "estimand_id": "appearance",
+        "model_id": "MI-05",
+        "n": 2,
+        "scale": "jugador-encuentro",
+        "state": "OBSERVED",
+        "unit": "fracción",
+        "value": "9/10",
+        "version": "1.0.0"
+      },
+      "blend": {
+        "cause": "INCOMPLETE",
+        "decision": "ABSTAIN",
+        "estimand": "media de aparición combinada",
+        "estimand_id": "blend",
+        "model_id": "MI-05",
+        "n": 2,
+        "scale": "jugador-encuentro",
+        "state": "INCOMPLETE",
+        "unit": "eventos",
+        "value": null,
+        "version": "1.0.0"
+      },
+      "collective": {
+        "cause": "política sintética",
+        "decision": "EMIT",
+        "estimand": "referencia de equipo",
+        "estimand_id": "collective",
+        "model_id": "MI-03",
+        "n": 1,
+        "scale": "equipo-encuentro",
+        "state": "OBSERVED",
+        "unit": "eventos",
+        "value": "15",
+        "version": "1.0.0"
+      },
+      "conditional": {
+        "cause": "política sintética",
+        "decision": "EMIT",
+        "estimand": "media de escenarios con aparición",
+        "estimand_id": "conditional",
+        "model_id": "MI-05",
+        "n": 2,
+        "scale": "jugador-encuentro",
+        "state": "OBSERVED",
+        "unit": "eventos",
+        "value": "21/10",
+        "version": "1.0.0"
+      },
+      "contribution": {
+        "cause": "política sintética",
+        "decision": "EMIT",
+        "estimand": "volumen condicionado al régimen colectivo",
+        "estimand_id": "contribution",
+        "model_id": "MI-03",
+        "n": 2,
+        "scale": "jugador-encuentro",
+        "state": "OBSERVED",
+        "unit": "eventos",
+        "value": "3",
+        "version": "1.0.0"
+      },
+      "history": {
+        "cause": "política sintética",
+        "decision": "EMIT",
+        "estimand": "media condicionada a aparición y rol",
+        "estimand_id": "history",
+        "model_id": "MI-01",
+        "n": 2,
+        "scale": "jugador-encuentro",
+        "state": "OBSERVED",
+        "unit": "eventos",
+        "value": "10/3",
+        "version": "1.0.0"
+      },
+      "joint": {
+        "cause": "NOT_APPLICABLE",
+        "decision": "ABSTAIN",
+        "estimand": "proporción conjunta",
+        "estimand_id": "joint",
+        "model_id": "MI-01",
+        "n": 2,
+        "scale": "jugador-encuentro",
+        "state": "NOT_APPLICABLE",
+        "unit": "eventos",
+        "value": null,
+        "version": "1.0.0"
+      },
+      "minutes": {
+        "cause": "política sintética",
+        "decision": "EMIT",
+        "estimand": "minutos hipotéticos",
+        "estimand_id": "minutes",
+        "model_id": "MI-05",
+        "n": 2,
+        "scale": "jugador-encuentro",
+        "state": "OBSERVED",
+        "unit": "min",
+        "value": "99/2",
+        "version": "1.0.0"
+      },
+      "pooled": {
+        "cause": "política sintética",
+        "decision": "EMIT",
+        "estimand": "ES-05 agrupada",
+        "estimand_id": "pooled",
+        "model_id": "MI-02",
+        "n": 2,
+        "scale": "jugador-encuentro",
+        "state": "OBSERVED",
+        "unit": "eventos/90 min",
+        "value": "18/5",
+        "version": "1.0.0"
+      },
+      "projection": {
+        "cause": "política sintética",
+        "decision": "EMIT",
+        "estimand": "volumen condicionado a minutos",
+        "estimand_id": "projection",
+        "model_id": "MI-02",
+        "n": 2,
+        "scale": "jugador-encuentro",
+        "state": "OBSERVED",
+        "unit": "eventos",
+        "value": "5/2",
+        "version": "1.0.0"
+      },
+      "rate": {
+        "cause": "política sintética",
+        "decision": "EMIT",
+        "estimand": "ES-06 ponderada",
+        "estimand_id": "rate",
+        "model_id": "MI-02",
+        "n": 2,
+        "scale": "jugador-encuentro",
+        "state": "OBSERVED",
+        "unit": "eventos/90 min",
+        "value": "15/4",
+        "version": "1.0.0"
+      },
+      "regularized": {
+        "cause": "INCOMPLETE",
+        "decision": "ABSTAIN",
+        "estimand": "media de aparición regularizada",
+        "estimand_id": "regularized",
+        "model_id": "MI-04",
+        "n": 2,
+        "scale": "jugador-encuentro",
+        "state": "INCOMPLETE",
+        "unit": "eventos",
+        "value": null,
+        "version": "1.0.0"
+      },
+      "residual": {
+        "cause": "INCOMPLETE",
+        "decision": "ABSTAIN",
+        "estimand": "residual sin asignar",
+        "estimand_id": "residual",
+        "model_id": "MI-03",
+        "n": 2,
+        "scale": "equipo-encuentro",
+        "state": "INCOMPLETE",
+        "unit": "eventos",
+        "value": null,
+        "version": "1.0.0"
+      },
+      "scenario": {
+        "cause": "política sintética",
+        "decision": "EMIT",
+        "estimand": "media incondicional hipotética",
+        "estimand_id": "scenario",
+        "model_id": "MI-05",
+        "n": 2,
+        "scale": "jugador-encuentro",
+        "state": "OBSERVED",
+        "unit": "eventos",
+        "value": "189/100",
+        "version": "1.0.0"
+      },
+      "scenario_spread": {
+        "cause": "política sintética",
+        "decision": "EMIT",
+        "estimand": "dispersión entre medias de escenarios",
+        "estimand_id": "scenario_spread",
+        "model_id": "MI-05",
+        "n": 2,
+        "scale": "jugador-encuentro",
+        "state": "OBSERVED",
+        "unit": "eventos²",
+        "value": "18549/10000",
+        "version": "1.0.0"
+      },
+      "share": {
+        "cause": "política sintética",
+        "decision": "EMIT",
+        "estimand": "cuota de producción por régimen",
+        "estimand_id": "share",
+        "model_id": "MI-03",
+        "n": 2,
+        "scale": "jugador-encuentro",
+        "state": "OBSERVED",
+        "unit": "fracción",
+        "value": "1/5",
+        "version": "1.0.0"
+      },
+      "simple": {
+        "cause": "política sintética",
+        "decision": "EMIT",
+        "estimand": "ES-04 media de tasas",
+        "estimand_id": "simple",
+        "model_id": "MI-02",
+        "n": 2,
+        "scale": "jugador-encuentro",
+        "state": "OBSERVED",
+        "unit": "eventos/90 min",
+        "value": "7/2",
+        "version": "1.0.0"
+      },
+      "spread": {
+        "cause": "INCOMPLETE",
+        "decision": "ABSTAIN",
+        "estimand": "dispersión entre estimaciones",
+        "estimand_id": "spread",
+        "model_id": "MI-05",
+        "n": 2,
+        "scale": "jugador-encuentro",
+        "state": "INCOMPLETE",
+        "unit": "eventos²",
+        "value": null,
+        "version": "1.0.0"
+      }
+    },
+    "version": "1.0.0"
+  },
+  {
+    "config_id": "ed99a711c70ad3f1e3b3f42f6c1fccea90881d3dfb68a64b5838e308608b6044",
+    "dependencies": {
+      "context": {
+        "scenarios": {
+          "available": "2026-01-01T00:00:00Z",
+          "complete": true,
+          "exclusive": true,
+          "horizon": 90,
+          "items": [
+            {
+              "available": "2026-01-01T00:00:00Z",
+              "constant": true,
+              "conv": "nominal",
+              "id": "B",
+              "p": 0.7,
+              "rate": 1.8,
+              "revision": 1,
+              "role": "lateral",
+              "source": "synthetic",
+              "t": 15,
+              "unit": "min",
+              "z": "B"
+            },
+            {
+              "available": "2026-01-01T00:00:00Z",
+              "constant": true,
+              "conv": "nominal",
+              "id": "U",
+              "p": 0.3,
+              "rate": null,
+              "revision": 1,
+              "role": "lateral",
+              "source": "synthetic",
+              "t": 0,
+              "unit": "min",
+              "z": "U"
+            }
+          ],
+          "revision": 1,
+          "source": "synthetic",
+          "structural": true
+        }
+      },
+      "exposure": {
+        "available": "2026-01-01T00:00:00Z",
+        "constant": true,
+        "conv": "nominal",
+        "horizon": 90,
+        "minutes": 15,
+        "period": "REG",
+        "revision": 1,
+        "role": "lateral",
+        "source": "synthetic",
+        "unit": "min"
+      },
+      "policy": {
+        "minimum": 1
+      }
+    },
+    "diagnostic": {
+      "coverage": [
+        {
+          "den": 4,
+          "estado": "VALID",
+          "marco": "D/R",
+          "num": 4,
+          "valor": "1"
+        },
+        {
+          "den": 4,
+          "estado": "VALID",
+          "marco": "E/D",
+          "num": 2,
+          "valor": "1/2"
+        },
+        {
+          "den": 4,
+          "estado": "VALID",
+          "marco": "Q/D",
+          "num": 0,
+          "valor": "0"
+        },
+        {
+          "den": 2,
+          "estado": "VALID",
+          "marco": "V/E",
+          "num": 2,
+          "valor": "1"
+        },
+        {
+          "den": 4,
+          "estado": "VALID",
+          "marco": "V/R",
+          "num": 2,
+          "valor": "1/2"
+        },
+        {
+          "den": null,
+          "estado": "NOT_APPLICABLE",
+          "marco": "S/Ns",
+          "num": 2,
+          "valor": null
+        },
+        {
+          "den": null,
+          "estado": "NOT_APPLICABLE",
+          "marco": "VS/Ns",
+          "num": 2,
+          "valor": null
+        },
+        {
+          "den": 2,
+          "estado": "VALID",
+          "marco": "eje esperado",
+          "num": 2,
+          "valor": "1"
+        }
+      ],
+      "ess": "9/5",
+      "excluded": {
+        "M3": "U",
+        "M4": "Q"
+      },
+      "exposure": {
+        "contradictions": [],
+        "coverage": "1",
+        "diagnostic": {
+          "M1": "OBSERVED",
+          "M2": "OBSERVED"
+        },
+        "effective": [
+          "60",
+          "180"
+        ],
+        "es": [
+          6,
+          "3",
+          "3",
+          "7/2",
+          "18/5",
+          "15/4"
+        ],
+        "ess": [
+          "25/13",
+          "9/5",
+          "8/5"
+        ],
+        "excluded_m": 0,
+        "excluded_x": 0,
+        "expected": [
+          "M1",
+          "M2"
+        ],
+        "factor": "SAMPLING",
+        "mass": "240",
+        "minutes": 150,
+        "missing": [],
+        "opportunity_coverage": "1",
+        "originals": {
+          "M1": {
+            "available": "2026-01-01T18:00:00Z",
+            "conv": "nominal",
+            "id": "M1",
+            "period": "REG",
+            "precision": "exact",
+            "revision": 1,
+            "source": "synthetic",
+            "t": 60,
+            "tstate": "OBSERVED",
+            "unit": "min",
+            "w": "1",
+            "x": 2,
+            "xstate": "OBSERVED",
+            "z": "B"
+          },
+          "M2": {
+            "available": "2026-01-02T18:00:00Z",
+            "conv": "nominal",
+            "id": "M2",
+            "period": "REG",
+            "precision": "exact",
+            "revision": 1,
+            "source": "synthetic",
+            "t": 90,
+            "tstate": "OBSERVED",
+            "unit": "min",
+            "w": "2",
+            "x": 4,
+            "xstate": "OBSERVED",
+            "z": "B"
+          }
+        },
+        "pairs": [
+          "M1",
+          "M2"
+        ],
+        "production_coverage": "1",
+        "rates": [
+          "3",
+          "4"
+        ],
+        "states": [
+          "OBSERVED",
+          "OBSERVED",
+          "OBSERVED",
+          "OBSERVED",
+          "OBSERVED",
+          "OBSERVED"
+        ],
+        "structural": [],
+        "valid": [
+          "M1",
+          "M2"
+        ],
+        "warning": "Cobertura y ESS no acreditan suficiencia",
+        "weights": [
+          "1",
+          "2"
+        ]
+      },
+      "future_excluded": 0,
+      "ids": [
+        "M1",
+        "M2"
+      ],
+      "mass": "3",
+      "means": [
+        "3/10",
+        "0"
+      ],
+      "sample_id": "7c2ebdf0efb9ccd9aec621432e1c7e17e8b3ff646406df2aec0bd61a55c402e9",
+      "sample_pair_coverage": {
+        "denominator": 4,
+        "numerator": 2
+      },
+      "scenario_profile": {
+        "B": {
+          "p": "7/10",
+          "role": "lateral",
+          "t": 15,
+          "value": "3/10",
+          "z": "B"
+        },
+        "U": {
+          "p": "3/10",
+          "role": "lateral",
+          "t": 0,
+          "value": "0",
+          "z": "U"
+        }
+      },
+      "selected": {
+        "M1": {
+          "available": "2026-01-01T18:00:00Z",
+          "contract": "1.0",
+          "conv": "nominal",
+          "end": "2026-01-01T18:00:00Z",
+          "id": "M1",
+          "league": "L",
+          "meta_time": "2026-01-01T18:00:00Z",
+          "mode": "original",
+          "partition": true,
+          "period": "REG",
+          "player": "J2",
+          "precision": "exact",
+          "revision": 1,
+          "role": "lateral",
+          "season": "S",
+          "source": "synthetic",
+          "state": "OBSERVED",
+          "t": 60,
+          "team": "B",
+          "time_unit": "min",
+          "total": 10,
+          "unit": "PLAYER_MATCH",
+          "var": "DIS-01",
+          "w": 1,
+          "x": 2,
+          "z": "B"
+        },
+        "M2": {
+          "available": "2026-01-02T18:00:00Z",
+          "contract": "1.0",
+          "conv": "nominal",
+          "end": "2026-01-02T18:00:00Z",
+          "id": "M2",
+          "league": "L",
+          "meta_time": "2026-01-02T18:00:00Z",
+          "mode": "original",
+          "partition": true,
+          "period": "REG",
+          "player": "J2",
+          "precision": "exact",
+          "revision": 1,
+          "role": "lateral",
+          "season": "S",
+          "source": "synthetic",
+          "state": "OBSERVED",
+          "t": 90,
+          "team": "B",
+          "time_unit": "min",
+          "total": 20,
+          "unit": "PLAYER_MATCH",
+          "var": "DIS-01",
+          "w": 2,
+          "x": 4,
+          "z": "B"
+        },
+        "M3": {
+          "available": "2026-01-03T18:00:00Z",
+          "contract": "1.0",
+          "conv": "nominal",
+          "end": "2026-01-03T18:00:00Z",
+          "id": "M3",
+          "league": "L",
+          "meta_time": "2026-01-03T18:00:00Z",
+          "mode": "original",
+          "partition": true,
+          "period": "REG",
+          "player": "J2",
+          "precision": "exact",
+          "revision": 1,
+          "role": "lateral",
+          "season": "S",
+          "source": "synthetic",
+          "state": "ZERO",
+          "t": 0,
+          "team": "B",
+          "time_unit": "min",
+          "total": 0,
+          "unit": "PLAYER_MATCH",
+          "var": "DIS-01",
+          "w": 1,
+          "x": 0,
+          "z": "U"
+        },
+        "M4": {
+          "available": "2026-01-04T18:00:00Z",
+          "contract": "1.0",
+          "conv": "nominal",
+          "end": "2026-01-04T18:00:00Z",
+          "id": "M4",
+          "league": "L",
+          "meta_time": "2026-01-04T18:00:00Z",
+          "mode": "original",
+          "partition": true,
+          "period": "REG",
+          "player": "J2",
+          "precision": "exact",
+          "revision": 1,
+          "role": "lateral",
+          "season": "S",
+          "source": "synthetic",
+          "state": "NULL",
+          "t": null,
+          "team": "B",
+          "time_unit": "min",
+          "total": null,
+          "unit": "PLAYER_MATCH",
+          "var": "DIS-01",
+          "w": 1,
+          "x": null,
+          "z": "Q"
+        }
+      },
+      "sets": {
+        "D": [
+          "M1",
+          "M2",
+          "M3",
+          "M4"
+        ],
+        "E": [
+          "M1",
+          "M2"
+        ],
+        "I": [],
+        "Q": [],
+        "R": [
+          "M1",
+          "M2",
+          "M3",
+          "M4"
+        ],
+        "S": [
+          "M1",
+          "M2"
+        ],
+        "V": [
+          "M1",
+          "M2"
+        ],
+        "VS": [
+          "M1",
+          "M2"
+        ],
+        "X": [
+          "M3",
+          "M4"
+        ]
+      },
+      "share_exclusions": {},
+      "share_sums": [
+        "10",
+        "50"
+      ],
+      "valid_pairs": [
+        "M1",
+        "M2"
+      ]
+    },
+    "limits": [
+      "sintético",
+      "sin calibración ni independencia inferida"
+    ],
+    "materialization_id": "9c310176e8b42847a81bd234495d6ca4c9c9ec864ca28fb05842e1d88ff08886",
+    "objective": {
+      "asof": "AS_KNOWN",
+      "contract": "1.0",
+      "cut": "2026-01-10T12:00:00Z",
+      "game": "M0",
+      "home": false,
+      "league": "L",
+      "mode": "original",
+      "period": "REG",
+      "player": "J2",
+      "regime": "B",
+      "rival": "A",
+      "role": "lateral",
+      "season": "S",
+      "start": "2026-01-10T18:00:00Z",
+      "team": "B",
+      "unit": "PLAYER_MATCH",
+      "var": "DIS-01"
+    },
+    "results": {
+      "adjusted": {
+        "cause": "INCOMPLETE",
+        "decision": "ABSTAIN",
+        "estimand": "media de aparición ajustada",
+        "estimand_id": "adjusted",
+        "model_id": "MI-04",
+        "n": 2,
+        "scale": "jugador-encuentro",
+        "state": "INCOMPLETE",
+        "unit": "eventos",
+        "value": null,
+        "version": "1.0.0"
+      },
+      "appearance": {
+        "cause": "política sintética",
+        "decision": "EMIT",
+        "estimand": "masa de aparición sintética",
+        "estimand_id": "appearance",
+        "model_id": "MI-05",
+        "n": 2,
+        "scale": "jugador-encuentro",
+        "state": "OBSERVED",
+        "unit": "fracción",
+        "value": "7/10",
+        "version": "1.0.0"
+      },
+      "blend": {
+        "cause": "INCOMPLETE",
+        "decision": "ABSTAIN",
+        "estimand": "media de aparición combinada",
+        "estimand_id": "blend",
+        "model_id": "MI-05",
+        "n": 2,
+        "scale": "jugador-encuentro",
+        "state": "INCOMPLETE",
+        "unit": "eventos",
+        "value": null,
+        "version": "1.0.0"
+      },
+      "collective": {
+        "cause": "INCOMPLETE",
+        "decision": "ABSTAIN",
+        "estimand": "referencia de equipo",
+        "estimand_id": "collective",
+        "model_id": "MI-03",
+        "n": 0,
+        "scale": "equipo-encuentro",
+        "state": "INCOMPLETE",
+        "unit": "eventos",
+        "value": null,
+        "version": "1.0.0"
+      },
+      "conditional": {
+        "cause": "política sintética",
+        "decision": "EMIT",
+        "estimand": "media de escenarios con aparición",
+        "estimand_id": "conditional",
+        "model_id": "MI-05",
+        "n": 2,
+        "scale": "jugador-encuentro",
+        "state": "OBSERVED",
+        "unit": "eventos",
+        "value": "3/10",
+        "version": "1.0.0"
+      },
+      "contribution": {
+        "cause": "INCOMPLETE",
+        "decision": "ABSTAIN",
+        "estimand": "volumen condicionado al régimen colectivo",
+        "estimand_id": "contribution",
+        "model_id": "MI-03",
+        "n": 2,
+        "scale": "jugador-encuentro",
+        "state": "INCOMPLETE",
+        "unit": "eventos",
+        "value": null,
+        "version": "1.0.0"
+      },
+      "history": {
+        "cause": "política sintética",
+        "decision": "EMIT",
+        "estimand": "media condicionada a aparición y rol",
+        "estimand_id": "history",
+        "model_id": "MI-01",
+        "n": 2,
+        "scale": "jugador-encuentro",
+        "state": "OBSERVED",
+        "unit": "eventos",
+        "value": "10/3",
+        "version": "1.0.0"
+      },
+      "joint": {
+        "cause": "NOT_APPLICABLE",
+        "decision": "ABSTAIN",
+        "estimand": "proporción conjunta",
+        "estimand_id": "joint",
+        "model_id": "MI-01",
+        "n": 2,
+        "scale": "jugador-encuentro",
+        "state": "NOT_APPLICABLE",
+        "unit": "eventos",
+        "value": null,
+        "version": "1.0.0"
+      },
+      "minutes": {
+        "cause": "política sintética",
+        "decision": "EMIT",
+        "estimand": "minutos hipotéticos",
+        "estimand_id": "minutes",
+        "model_id": "MI-05",
+        "n": 2,
+        "scale": "jugador-encuentro",
+        "state": "OBSERVED",
+        "unit": "min",
+        "value": "21/2",
+        "version": "1.0.0"
+      },
+      "pooled": {
+        "cause": "política sintética",
+        "decision": "EMIT",
+        "estimand": "ES-05 agrupada",
+        "estimand_id": "pooled",
+        "model_id": "MI-02",
+        "n": 2,
+        "scale": "jugador-encuentro",
+        "state": "OBSERVED",
+        "unit": "eventos/90 min",
+        "value": "18/5",
+        "version": "1.0.0"
+      },
+      "projection": {
+        "cause": "política sintética",
+        "decision": "EMIT",
+        "estimand": "volumen condicionado a minutos",
+        "estimand_id": "projection",
+        "model_id": "MI-02",
+        "n": 2,
+        "scale": "jugador-encuentro",
+        "state": "OBSERVED",
+        "unit": "eventos",
+        "value": "5/8",
+        "version": "1.0.0"
+      },
+      "rate": {
+        "cause": "política sintética",
+        "decision": "EMIT",
+        "estimand": "ES-06 ponderada",
+        "estimand_id": "rate",
+        "model_id": "MI-02",
+        "n": 2,
+        "scale": "jugador-encuentro",
+        "state": "OBSERVED",
+        "unit": "eventos/90 min",
+        "value": "15/4",
+        "version": "1.0.0"
+      },
+      "regularized": {
+        "cause": "INCOMPLETE",
+        "decision": "ABSTAIN",
+        "estimand": "media de aparición regularizada",
+        "estimand_id": "regularized",
+        "model_id": "MI-04",
+        "n": 2,
+        "scale": "jugador-encuentro",
+        "state": "INCOMPLETE",
+        "unit": "eventos",
+        "value": null,
+        "version": "1.0.0"
+      },
+      "residual": {
+        "cause": "INCOMPLETE",
+        "decision": "ABSTAIN",
+        "estimand": "residual sin asignar",
+        "estimand_id": "residual",
+        "model_id": "MI-03",
+        "n": 2,
+        "scale": "equipo-encuentro",
+        "state": "INCOMPLETE",
+        "unit": "eventos",
+        "value": null,
+        "version": "1.0.0"
+      },
+      "scenario": {
+        "cause": "política sintética",
+        "decision": "EMIT",
+        "estimand": "media incondicional hipotética",
+        "estimand_id": "scenario",
+        "model_id": "MI-05",
+        "n": 2,
+        "scale": "jugador-encuentro",
+        "state": "OBSERVED",
+        "unit": "eventos",
+        "value": "21/100",
+        "version": "1.0.0"
+      },
+      "scenario_spread": {
+        "cause": "política sintética",
+        "decision": "EMIT",
+        "estimand": "dispersión entre medias de escenarios",
+        "estimand_id": "scenario_spread",
+        "model_id": "MI-05",
+        "n": 2,
+        "scale": "jugador-encuentro",
+        "state": "OBSERVED",
+        "unit": "eventos²",
+        "value": "189/10000",
+        "version": "1.0.0"
+      },
+      "share": {
+        "cause": "política sintética",
+        "decision": "EMIT",
+        "estimand": "cuota de producción por régimen",
+        "estimand_id": "share",
+        "model_id": "MI-03",
+        "n": 2,
+        "scale": "jugador-encuentro",
+        "state": "OBSERVED",
+        "unit": "fracción",
+        "value": "1/5",
+        "version": "1.0.0"
+      },
+      "simple": {
+        "cause": "política sintética",
+        "decision": "EMIT",
+        "estimand": "ES-04 media de tasas",
+        "estimand_id": "simple",
+        "model_id": "MI-02",
+        "n": 2,
+        "scale": "jugador-encuentro",
+        "state": "OBSERVED",
+        "unit": "eventos/90 min",
+        "value": "7/2",
+        "version": "1.0.0"
+      },
+      "spread": {
+        "cause": "INCOMPLETE",
+        "decision": "ABSTAIN",
+        "estimand": "dispersión entre estimaciones",
+        "estimand_id": "spread",
+        "model_id": "MI-05",
+        "n": 2,
+        "scale": "jugador-encuentro",
+        "state": "INCOMPLETE",
+        "unit": "eventos²",
+        "value": null,
+        "version": "1.0.0"
+      }
+    },
+    "version": "1.0.0"
+  }
+]

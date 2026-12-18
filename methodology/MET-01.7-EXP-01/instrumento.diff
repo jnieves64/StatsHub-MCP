@@ -1,0 +1,11 @@
+--- ensayo.py
++++ ensayo2.py
+@@ -23,7 +23,7 @@
+  return out
+ if __name__=='__main__':
+  tag=sys.argv[1];cache=api.Facade();out={};errors={}
+- for k,t in read('fixtures.json').items():
++ for k,t in (read('fixtures.json')|read('impacto.json')).items():
+   try:
+    v=evaluate(k,t['input'],cache)
+    out[k]=v

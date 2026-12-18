@@ -1,0 +1,1 @@
+{"cambio": "and True", "control": "[[\"1\"],[\"2\"],\"1\"]", "estado": "PASS", "id": "MC-M05", "obtenido": "[[],[\"1\",\"2\"],null]", "previo": "and value_ok(con['naturaleza'],v)", "prueba": "PC-M14", "sha256": "fa23ecaafb4f3a59626de49108135db2caacab7896a00f92d3f2fc6be91d0a7c"}

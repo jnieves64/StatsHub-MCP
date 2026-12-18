@@ -1,0 +1,321 @@
+variable,version,unit,model,status,reason
+OFF-01,1.0,eventos,MI-01,DIRECT,apariciones válidas
+OFF-01,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+OFF-01,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+OFF-01,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+OFF-01,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+OFF-02,1.0,eventos,MI-01,DIRECT,apariciones válidas
+OFF-02,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+OFF-02,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+OFF-02,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+OFF-02,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+OFF-03,1.0,eventos,MI-01,DIRECT,apariciones válidas
+OFF-03,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+OFF-03,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+OFF-03,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+OFF-03,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+OFF-04,1.0,eventos,MI-01,DIRECT,apariciones válidas
+OFF-04,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+OFF-04,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+OFF-04,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+OFF-04,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+OFF-05,1.0,eventos,MI-01,DIRECT,apariciones válidas
+OFF-05,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+OFF-05,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+OFF-05,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+OFF-05,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+OFF-06,1.0,eventos,MI-01,DIRECT,apariciones válidas
+OFF-06,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+OFF-06,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+OFF-06,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+OFF-06,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+OFF-07,1.0,eventos,MI-01,DIRECT,apariciones válidas
+OFF-07,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+OFF-07,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+OFF-07,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+OFF-07,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+OFF-08,1.0,eventos,MI-01,DIRECT,apariciones válidas
+OFF-08,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+OFF-08,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+OFF-08,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+OFF-08,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+OFF-09,1.0,eventos,MI-01,DIRECT,apariciones válidas
+OFF-09,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+OFF-09,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+OFF-09,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+OFF-09,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+OFF-10,1.0,eventos,MI-01,DIRECT,apariciones válidas
+OFF-10,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+OFF-10,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+OFF-10,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+OFF-10,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+OFF-11,1.0,eventos esperados,MI-01,CONDITIONAL,modelo fuente y escala. Solo histórico habilitado
+OFF-11,1.0,eventos esperados,MI-02,CONDITIONAL,modelo fuente y escala. Solo histórico habilitado
+OFF-11,1.0,eventos esperados,MI-03,NOT_APPLICABLE,sin partición de conteos
+OFF-11,1.0,eventos esperados,MI-04,CONDITIONAL,modelo fuente y escala. Solo histórico habilitado
+OFF-11,1.0,eventos esperados,MI-05,CONDITIONAL,modelo fuente y escala. Solo histórico habilitado
+OFF-12,1.0,eventos esperados,MI-01,CONDITIONAL,modelo fuente y escala. Solo histórico habilitado
+OFF-12,1.0,eventos esperados,MI-02,CONDITIONAL,modelo fuente y escala. Solo histórico habilitado
+OFF-12,1.0,eventos esperados,MI-03,NOT_APPLICABLE,sin partición de conteos
+OFF-12,1.0,eventos esperados,MI-04,CONDITIONAL,modelo fuente y escala. Solo histórico habilitado
+OFF-12,1.0,eventos esperados,MI-05,CONDITIONAL,modelo fuente y escala. Solo histórico habilitado
+DIS-01,1.0,eventos,MI-01,DIRECT,apariciones válidas
+DIS-01,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+DIS-01,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+DIS-01,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+DIS-01,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+DIS-02,1.0,eventos,MI-01,DIRECT,apariciones válidas
+DIS-02,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+DIS-02,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+DIS-02,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+DIS-02,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+DIS-03,1.0,eventos,MI-01,DIRECT,apariciones válidas
+DIS-03,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+DIS-03,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+DIS-03,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+DIS-03,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+DIS-04,1.0,fracción,MI-01,CONDITIONAL,pares DIS-02/DIS-01
+DIS-04,1.0,fracción,MI-02,NOT_APPLICABLE,"sin proyección temporal, cuota ni factor"
+DIS-04,1.0,fracción,MI-03,NOT_APPLICABLE,"sin proyección temporal, cuota ni factor"
+DIS-04,1.0,fracción,MI-04,NOT_APPLICABLE,"sin proyección temporal, cuota ni factor"
+DIS-04,1.0,fracción,MI-05,CONDITIONAL,pares DIS-02/DIS-01
+DIS-05,1.0,eventos,MI-01,DIRECT,apariciones válidas
+DIS-05,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+DIS-05,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+DIS-05,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+DIS-05,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+DIS-06,1.0,eventos,MI-01,DIRECT,apariciones válidas
+DIS-06,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+DIS-06,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+DIS-06,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+DIS-06,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+DIS-07,1.0,fracción,MI-01,NOT_APPLICABLE,unidad exclusivamente colectiva
+DIS-07,1.0,fracción,MI-02,NOT_APPLICABLE,unidad exclusivamente colectiva
+DIS-07,1.0,fracción,MI-03,NOT_APPLICABLE,unidad exclusivamente colectiva
+DIS-07,1.0,fracción,MI-04,NOT_APPLICABLE,unidad exclusivamente colectiva
+DIS-07,1.0,fracción,MI-05,NOT_APPLICABLE,unidad exclusivamente colectiva
+DIS-08,1.0,eventos,MI-01,DIRECT,apariciones válidas
+DIS-08,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+DIS-08,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+DIS-08,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+DIS-08,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+DIS-09,1.0,eventos,MI-01,DIRECT,apariciones válidas
+DIS-09,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+DIS-09,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+DIS-09,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+DIS-09,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+DIS-10,1.0,eventos,MI-01,DIRECT,apariciones válidas
+DIS-10,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+DIS-10,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+DIS-10,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+DIS-10,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+DEF-01,1.0,eventos,MI-01,DIRECT,apariciones válidas
+DEF-01,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+DEF-01,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+DEF-01,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+DEF-01,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+DEF-02,1.0,eventos,MI-01,DIRECT,apariciones válidas
+DEF-02,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+DEF-02,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+DEF-02,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+DEF-02,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+DEF-03,1.0,eventos,MI-01,DIRECT,apariciones válidas
+DEF-03,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+DEF-03,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+DEF-03,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+DEF-03,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+DEF-04,1.0,eventos,MI-01,DIRECT,apariciones válidas
+DEF-04,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+DEF-04,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+DEF-04,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+DEF-04,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+DEF-05,1.0,eventos,MI-01,DIRECT,apariciones válidas
+DEF-05,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+DEF-05,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+DEF-05,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+DEF-05,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+DEF-06,1.0,eventos,MI-01,DIRECT,apariciones válidas
+DEF-06,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+DEF-06,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+DEF-06,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+DEF-06,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+DEF-07,1.0,eventos,MI-01,DIRECT,apariciones válidas
+DEF-07,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+DEF-07,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+DEF-07,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+DEF-07,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+DEF-08,1.0,eventos,MI-01,DIRECT,apariciones válidas
+DEF-08,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+DEF-08,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+DEF-08,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+DEF-08,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+DEF-09,1.0,eventos,MI-01,DIRECT,apariciones válidas
+DEF-09,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+DEF-09,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+DEF-09,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+DEF-09,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+DEF-10,1.0,eventos,MI-01,DIRECT,apariciones válidas
+DEF-10,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+DEF-10,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+DEF-10,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+DEF-10,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+DCP-01,1.0,eventos,MI-01,DIRECT,apariciones válidas
+DCP-01,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+DCP-01,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+DCP-01,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+DCP-01,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+DCP-02,1.0,eventos,MI-01,DIRECT,apariciones válidas
+DCP-02,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+DCP-02,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+DCP-02,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+DCP-02,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+DCP-03,1.0,eventos,MI-01,DIRECT,apariciones válidas
+DCP-03,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+DCP-03,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+DCP-03,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+DCP-03,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+DCP-04,1.0,eventos,MI-01,DIRECT,apariciones válidas
+DCP-04,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+DCP-04,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+DCP-04,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+DCP-04,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+DCP-05,1.0,eventos,MI-01,DIRECT,apariciones válidas
+DCP-05,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+DCP-05,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+DCP-05,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+DCP-05,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+DCP-06,1.0,eventos,MI-01,DIRECT,apariciones válidas
+DCP-06,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+DCP-06,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+DCP-06,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+DCP-06,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+DCP-07,1.0,eventos,MI-01,DIRECT,apariciones válidas
+DCP-07,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+DCP-07,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+DCP-07,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+DCP-07,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+DCP-08,1.0,eventos,MI-01,DIRECT,apariciones válidas
+DCP-08,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+DCP-08,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+DCP-08,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+DCP-08,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+GK-01,1.0,eventos,MI-01,DIRECT,apariciones válidas
+GK-01,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+GK-01,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+GK-01,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+GK-01,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+GK-02,1.0,eventos,MI-01,DIRECT,apariciones válidas
+GK-02,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+GK-02,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+GK-02,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+GK-02,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+GK-03,1.0,eventos,MI-01,DIRECT,apariciones válidas
+GK-03,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+GK-03,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+GK-03,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+GK-03,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+GK-04,1.0,eventos,MI-01,DIRECT,apariciones válidas
+GK-04,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+GK-04,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+GK-04,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+GK-04,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+GK-05,1.0,eventos,MI-01,DIRECT,apariciones válidas
+GK-05,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+GK-05,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+GK-05,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+GK-05,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+GK-06,1.0,fracción,MI-01,CONDITIONAL,elegibilidad y base de portería pendientes
+GK-06,1.0,fracción,MI-02,NOT_APPLICABLE,"sin proyección temporal, cuota ni factor"
+GK-06,1.0,fracción,MI-03,NOT_APPLICABLE,"sin proyección temporal, cuota ni factor"
+GK-06,1.0,fracción,MI-04,NOT_APPLICABLE,"sin proyección temporal, cuota ni factor"
+GK-06,1.0,fracción,MI-05,CONDITIONAL,elegibilidad y base de portería pendientes
+TER-01,1.0,eventos,MI-01,DIRECT,apariciones válidas
+TER-01,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+TER-01,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+TER-01,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+TER-01,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+TER-02,1.0,eventos,MI-01,NOT_APPLICABLE,unidad exclusivamente colectiva
+TER-02,1.0,eventos,MI-02,NOT_APPLICABLE,unidad exclusivamente colectiva
+TER-02,1.0,eventos,MI-03,NOT_APPLICABLE,unidad exclusivamente colectiva
+TER-02,1.0,eventos,MI-04,NOT_APPLICABLE,unidad exclusivamente colectiva
+TER-02,1.0,eventos,MI-05,NOT_APPLICABLE,unidad exclusivamente colectiva
+TER-03,1.0,eventos,MI-01,DIRECT,apariciones válidas
+TER-03,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+TER-03,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+TER-03,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+TER-03,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+TER-04,1.0,eventos,MI-01,DIRECT,apariciones válidas
+TER-04,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+TER-04,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+TER-04,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+TER-04,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+TER-05,1.0,eventos,MI-01,DIRECT,apariciones válidas
+TER-05,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+TER-05,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+TER-05,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+TER-05,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+TER-06,1.0,eventos,MI-01,DIRECT,apariciones válidas
+TER-06,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+TER-06,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+TER-06,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+TER-06,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+TER-07,1.0,eventos,MI-01,DIRECT,apariciones válidas
+TER-07,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+TER-07,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+TER-07,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+TER-07,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+TER-08,1.0,eventos,MI-01,DIRECT,apariciones válidas
+TER-08,1.0,eventos,MI-02,CONDITIONAL,pares exactos y tasa constante
+TER-08,1.0,eventos,MI-03,CONDITIONAL,partición sumable y referencia compatible
+TER-08,1.0,eventos,MI-04,CONDITIONAL,factor o prior acreditado
+TER-08,1.0,eventos,MI-05,CONDITIONAL,pesos y estimando común
+EXP-01,1.0,minutos,MI-01,CONTEXT,"participación, rol o exposición"
+EXP-01,1.0,minutos,MI-02,CONTEXT,"participación, rol o exposición"
+EXP-01,1.0,minutos,MI-03,CONTEXT,"participación, rol o exposición"
+EXP-01,1.0,minutos,MI-04,CONTEXT,"participación, rol o exposición"
+EXP-01,1.0,minutos,MI-05,CONTEXT,"participación, rol o exposición"
+EXP-02,1.0,indicador,MI-01,CONTEXT,"participación, rol o exposición"
+EXP-02,1.0,indicador,MI-02,CONTEXT,"participación, rol o exposición"
+EXP-02,1.0,indicador,MI-03,CONTEXT,"participación, rol o exposición"
+EXP-02,1.0,indicador,MI-04,CONTEXT,"participación, rol o exposición"
+EXP-02,1.0,indicador,MI-05,CONTEXT,"participación, rol o exposición"
+EXP-03,1.0,indicador,MI-01,CONTEXT,"participación, rol o exposición"
+EXP-03,1.0,indicador,MI-02,CONTEXT,"participación, rol o exposición"
+EXP-03,1.0,indicador,MI-03,CONTEXT,"participación, rol o exposición"
+EXP-03,1.0,indicador,MI-04,CONTEXT,"participación, rol o exposición"
+EXP-03,1.0,indicador,MI-05,CONTEXT,"participación, rol o exposición"
+EXP-04,1.0,etiqueta,MI-01,CONTEXT,"participación, rol o exposición"
+EXP-04,1.0,etiqueta,MI-02,CONTEXT,"participación, rol o exposición"
+EXP-04,1.0,etiqueta,MI-03,CONTEXT,"participación, rol o exposición"
+EXP-04,1.0,etiqueta,MI-04,CONTEXT,"participación, rol o exposición"
+EXP-04,1.0,etiqueta,MI-05,CONTEXT,"participación, rol o exposición"
+EXP-05,1.0,etiqueta,MI-01,CONTEXT,"participación, rol o exposición"
+EXP-05,1.0,etiqueta,MI-02,CONTEXT,"participación, rol o exposición"
+EXP-05,1.0,etiqueta,MI-03,CONTEXT,"participación, rol o exposición"
+EXP-05,1.0,etiqueta,MI-04,CONTEXT,"participación, rol o exposición"
+EXP-05,1.0,etiqueta,MI-05,CONTEXT,"participación, rol o exposición"
+EXP-06,1.0,minuto de reloj declarado,MI-01,CONTEXT,"participación, rol o exposición"
+EXP-06,1.0,minuto de reloj declarado,MI-02,CONTEXT,"participación, rol o exposición"
+EXP-06,1.0,minuto de reloj declarado,MI-03,CONTEXT,"participación, rol o exposición"
+EXP-06,1.0,minuto de reloj declarado,MI-04,CONTEXT,"participación, rol o exposición"
+EXP-06,1.0,minuto de reloj declarado,MI-05,CONTEXT,"participación, rol o exposición"
+EXP-07,1.0,minuto de reloj declarado,MI-01,CONTEXT,"participación, rol o exposición"
+EXP-07,1.0,minuto de reloj declarado,MI-02,CONTEXT,"participación, rol o exposición"
+EXP-07,1.0,minuto de reloj declarado,MI-03,CONTEXT,"participación, rol o exposición"
+EXP-07,1.0,minuto de reloj declarado,MI-04,CONTEXT,"participación, rol o exposición"
+EXP-07,1.0,minuto de reloj declarado,MI-05,CONTEXT,"participación, rol o exposición"
+EXP-08,1.0,indicador,MI-01,CONTEXT,"participación, rol o exposición"
+EXP-08,1.0,indicador,MI-02,CONTEXT,"participación, rol o exposición"
+EXP-08,1.0,indicador,MI-03,CONTEXT,"participación, rol o exposición"
+EXP-08,1.0,indicador,MI-04,CONTEXT,"participación, rol o exposición"
+EXP-08,1.0,indicador,MI-05,CONTEXT,"participación, rol o exposición"
+EXP-09,1.0,indicador,MI-01,CONTEXT,"participación, rol o exposición"
+EXP-09,1.0,indicador,MI-02,CONTEXT,"participación, rol o exposición"
+EXP-09,1.0,indicador,MI-03,CONTEXT,"participación, rol o exposición"
+EXP-09,1.0,indicador,MI-04,CONTEXT,"participación, rol o exposición"
+EXP-09,1.0,indicador,MI-05,CONTEXT,"participación, rol o exposición"
+EXP-10,1.0,indicador,MI-01,CONTEXT,"participación, rol o exposición"
+EXP-10,1.0,indicador,MI-02,CONTEXT,"participación, rol o exposición"
+EXP-10,1.0,indicador,MI-03,CONTEXT,"participación, rol o exposición"
+EXP-10,1.0,indicador,MI-04,CONTEXT,"participación, rol o exposición"
+EXP-10,1.0,indicador,MI-05,CONTEXT,"participación, rol o exposición"

@@ -1,0 +1,1 @@
+﻿{"ruta":"methodology/MET-01.3/tmpva8h63pl","antes":[],"despues":[],"metodo":"Dos listados locales autorizados de solo lectura mediante Get-ChildItem -Force -Recurse -ErrorAction Stop fuera del entorno restringido. Código de salida 0 en ambos. Sin entradas."}

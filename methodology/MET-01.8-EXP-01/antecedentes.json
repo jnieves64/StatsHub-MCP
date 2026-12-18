@@ -1,0 +1,13 @@
+{
+  "consolidado": "6e83d78ce51f5f6a169063f839f6a3437fd53c1e691c1c897ef1cd512eb21f82",
+  "method": "documentary contrast only",
+  "states": {
+    "('2', 'PASS')": 205,
+    "('3', 'PASS')": 260,
+    "('3-EXP-02', 'PASS')": 187,
+    "('4-EXP-02', 'PASS')": 70
+  },
+  "total": 722,
+  "unique": 722,
+  "zip": "626364df55cd0c5e1ec6906b112608f69a168c1e86cbe7c57de3cf198d207d36"
+}

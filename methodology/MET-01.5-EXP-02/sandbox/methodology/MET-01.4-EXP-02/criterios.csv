@@ -1,0 +1,11 @@
+﻿id,estado,control
+CA-C01,PASS,"Entradas, CRC, manifiestos, inventarios antes y después"
+CA-C02,PASS,PC01–04 y contraste temporal
+CA-C03,PASS,PC05–08 y anclaje con última inválida
+CA-C04,PASS,"PC09–12. Validación, expansión, caché y revisiones"
+CA-C05,PASS,"PC13–16. Signo aislado, conteos y no finitos"
+CA-C06,PASS,"PC17–20, funcional.csv, contraste_DC.csv y cambios_matriz.csv"
+CA-C07,PASS,20 PC contra sello previo
+CA-C08,PASS,5 MC con aserción y huella del mutante
+CA-C09,PASS,"12 FM, 40 PT, 10 EX, 15 MUT y 652 históricas"
+CA-C10,PASS,"Procesos A y B, integridad y verificador independiente"

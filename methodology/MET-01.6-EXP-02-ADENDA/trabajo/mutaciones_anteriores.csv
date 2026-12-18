@@ -1,0 +1,47 @@
+comparador,detector,diff,esperado,estado,id,mutado,original
+exacto semántico y racional,FC-01,"--- transporte
++++ transporte.mut
+@@ -55,6 +55,7 @@
+  data=[];limit=m.utc(o['cut'])
+  for r in rows:
+   if not r.get('available'):return I
++  if r['period']!=o['period']:return B
+   if m.utc(r['available'])>limit:continue
+   if not r.get('end'):return I
+   if m.utc(r['end'])>=limit:continue
+","[1,4]",PASS,MUT-MC01,"""INVALID""","[1,""4""]"
+exacto semántico y racional,FC-04,"--- colectivo
++++ colectivo.mut
+@@ -31,7 +31,7 @@
+  if None in (p,c,b):return I
+  if not all(map(valid,[p,c,b])):return B
+  if not b:return N
+- return F(p)*c/b
++ return F(p)*c
+ def adjust(v,tags,name,factor):
+  if not valid(v):return B
+  if name in tags:return B
+","[""16"",""15"",""56/3"",""4/3"",""7/6""]",PASS,MUT-MC03,"""224""","[""16"",""15"",""56/3"",""4/3"",""7/6""]"
+exacto semántico y racional,FC-06,"--- colectivo
++++ colectivo.mut
+@@ -34,7 +34,7 @@
+  return F(p)*c/b
+ def adjust(v,tags,name,factor):
+  if not valid(v):return B
+- if name in tags:return B
++ if False:return B
+  if not valid(factor) or not factor:return B
+  return v*factor
+ def emit(v,o,n,minimum):
+","[""INVALID"",true]",PASS,MUT-MC04,"""33/2""","[""INVALID"",true]"
+exacto semántico y racional,FC-11,"--- colectivo
++++ colectivo.mut
+@@ -124,6 +124,7 @@
+ def subset(total,success,compatible=True):
+  if None in (total,success):return [I,total,success,'ABSTAIN']
+  if not valid(total) or not valid(success):return [B,total,success,'ABSTAIN']
++ success=min(success,total)
+  if not compatible or success>total:return [B,total,success,'ABSTAIN']
+  return [state(total-success),total-success]
+ import ajuste
+","[""INVALID"",2,3,""ABSTAIN""]",PASS,MUT-MC08,"[""ZERO"",0]","[""INVALID"",2,3,""ABSTAIN""]"

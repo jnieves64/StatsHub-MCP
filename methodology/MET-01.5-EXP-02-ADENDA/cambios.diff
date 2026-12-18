@@ -1,0 +1,94 @@
+--- EXP-02/adaptar.py
++++ adenda/adaptar.py
+@@ -43,20 +43,36 @@
+  if len(set(expected))!=len(expected):return B
+  data=[];frames=set()
+  for r in rows:
++  # Descartar evidencia fuera del corte antes de validar su marco.
++  if r.get('available') and m.utc(r['available'])>cut:continue
++  if r.get('end') and m.utc(r['end'])>=cut:continue
+   if any(r.get(k)==None for k in ('id','revision','source','available','end','frame_time')):return I
+   if r['id'] not in expected or type(r['revision'])!=int:return B
+   for key,value in dict(player=player,team=team,var=var,period='REG',mode='original',contract='1.0').items():
+    if r.get(key,value)!=value:return B
+   frames.add(m.utc(r['frame_time']))
+   end=m.utc(r['end']);av=m.utc(r['available'])
+-  if end>=cut or av>cut:continue
+   meta={}
+   for field in ('t','tstate','precision','unit','conv','w','z','role'):
+    if field not in r:continue
+    key={'w':'weight','z':'participation','role':'role'}.get(field,'time')
+    stamp=r.get(key+'_available',av)
++   if field in ('unit','conv','precision'):
++    specific=r.get(field+'_available',av)
++    stamp=max(m.utc(stamp),m.utc(specific)) if stamp and specific else None
+    if stamp:meta['minutes' if field=='t' else field]=[r[field],m.utc(stamp)]
+-  data.append(m.obs(r['id'],r['x'],end,avail=av,rev=str(r['revision']),order=r['revision'],source=r['source'],entity=player,var=var,state=r['xstate'],meta=meta))
++  # Conservar la evidencia original de la revisión y separar el perfil operativo.
++  meta['raw_x']=[r['x'],av]
++  meta['raw_state']=[r['xstate'],av]
++  z,when=meta.get('z',(None,None))
++  played=when is not None and m.utc(when)<=cut and z in ('S','B')
++  value=r['x'] if played else None
++  status=r['xstate'] if played else (B if r['x'] not in (None,0) and when and m.utc(when)<=cut and z in ('U','N') else 'NULL')
++  if 'minutes' in meta:
++   meta['raw_duration']=meta.pop('minutes')
++   if played and all(meta.get(k,[None])[0]==v for k,v in [('unit','min'),('conv','nominal')]):
++    meta['minutes']=[r['t'],max(meta[k][1] for k in ('raw_duration','unit','conv','z'))]
++  data.append(m.obs(r['id'],value,end,avail=av,rev=str(r['revision']),order=r['revision'],source=r['source'],entity=player,var=var,state=status,meta=meta))
+  if not data:return I
+  if len(frames)!=1:return B
+  c=m.cfg(entity=player,var=var,axis='MATCH',axis_unit='posición',cut=cut,frame_time=frames.pop())
+@@ -73,10 +89,14 @@
+  selected=[]
+  for i in s['sets']['S']:
+   v=s['selected'][i];a=v['meta']
+-  selected.append(row(i,a.get('z','Q'),v['value'],a.get('minutes'),a.get('w'),a.get('precision','unknown'),a.get('unit','min'),xstate=v['state'],tstate=a.get('tstate','ABSENT'),source=v['source'],revision=v['order'],available=v['avail'],end=v['end'],known=v['known'],role=a.get('role'),conv=a.get('conv','nominal'),period=v['period']))
+- g=estimate(selected,expected,var=var)
++  selected.append(row(i,a.get('z','Q'),a['raw_x'],a.get('raw_duration'),a.get('w'),a.get('precision','unknown'),a.get('unit'),xstate=a['raw_state'],tstate=a.get('tstate','ABSENT'),source=v['source'],revision=v['order'],available=v['avail'],end=v['end'],known=v['known'],role=a.get('role'),conv=a.get('conv'),period=v['period']))
++ g=estimate(selected,expected,var=var,convention='nominal')
+  if not isinstance(g,dict):return g
+- cfg=dict(player=player,team=team,variable=var,period=c['period'],mode=c['mode'],contract=c['contract'],sample_config=s['config_id'],version='1.0.0',convention=sorted(set(r['conv'] for r in selected)),cut=cut)
++ # La convención solicitada pertenece al estimando.
++ g['exposure_issues']={r['id']:{k:('INCOMPLETE' if r[k] is None else 'INVALID') for k,wanted in [('unit','min'),('conv','nominal')] if r[k]!=wanted} for r in selected if r['z'] in ('S','B') and (r['unit']!='min' or r['conv']!='nominal')}
++ if set(s['perfil']['cobertura']['conjuntos'][2])!=set(g['valid']):return B
++ s['perfil']['contradictions']=g['contradictions']
++ cfg=dict(player=player,team=team,variable=var,period=c['period'],mode=c['mode'],contract=c['contract'],sample_config=s['config_id'],version='1.0.0',convention=['nominal'],cut=cut)
+  outputs=[]
+  for i,(value,status) in enumerate(zip(g['es'],g['states']),1):
+   conf=cfg|dict(type=f'ES-{i:02}',scale=90 if i>=4 else 1,unit=['eventos','eventos/aparición','eventos/oportunidad'] [i-1] if i<4 else 'eventos/90 min',denominator=['ninguno','apariciones','oportunidades','tasas','min','min ponderados'][i-1])
+--- EXP-02/motor.py
++++ adenda/motor.py
+@@ -54,10 +54,10 @@
+  if isinstance(f,dict):return f.get('kind')!='COMPOSITE' or not f.get('parts') or any(map(nested,f['parts']))
+  return f not in ('RECENCY','FUNCTIONAL','CONTEXTUAL','SAMPLING')
+ def ess(w):return div(sum(w)**2,sum(v*v for v in w))
+-def estimate(rows,expected,q=90,unit='min',factor='SAMPLING',var='OFF-01',requires=True):
++def estimate(rows,expected,q=90,unit='min',factor='SAMPLING',var='OFF-01',requires=True,convention=None):
+  if var not in cat:return B
+  if cat[var]['naturaleza']!='conteo':return NA
+- if not num(q) or not q or unit not in ('min','s') or len({(r['conv'],r['period']) for r in rows})>1:return B
++ if not num(q) or not q or unit not in ('min','s') or len({(r['conv'] if convention is None else convention,r['period']) for r in rows})>1:return B
+  u={r['id']:r for r in rows}
+  if len(u)!=len(rows) or expected!=None and (len(set(expected))!=len(expected) or not set(u)<=set(expected)):return B
+  a={k:r for k,r in u.items() if r['z'] in ('S','B')}
+@@ -66,7 +66,12 @@
+  contradictions=sorted(k for k in absent if any(u[k][field] not in (0,None) for field in ('x','t')) or B in (u[k]['xstate'],u[k]['tstate']))
+  structural=sorted(absent-set(contradictions))
+  opportunity_coverage=div(len(v)+len(structural),len(expected)) if expected!=None else I
+- st={k:pair(r,unit,requires) for k,r in a.items()}
++ def exposure_status(r):
++  if convention is not None:
++   if r['unit'] not in (unit,None) or r['conv'] not in (convention,None):return B
++   if r['unit'] is None or r['conv'] is None:return I
++  return pair(r,unit,requires)
++ st={k:exposure_status(r) for k,r in a.items()}
+  j=sorted(k for k,s in st.items() if s in ('ZERO','OBSERVED'))
+  x=[v[k] for k in j];t=[a[k]['t'] for k in j];w=[a[k]['w'] for k in j]
+  missed=[] if expected is None else sorted(set(expected)-u.keys())
+@@ -83,4 +88,4 @@
+    sizes=[ess(t),ess(w),ess(eff)]
+    weighted=F(q)*sum(F(i)*y for i,y in zip(w,x))/sum(eff) if sum(eff) else NA
+  es=[total if v else empty,div(total,len(v)) if v else empty,div(total,len(v)+len(structural)) if structural or v else empty,div(sum(rates),len(j)) if j else empty,pool,weighted]
+- return dict(contradictions=contradictions,opportunity_coverage=opportunity_coverage,es=es,states=[state(y) if not isinstance(y,str) else y for y in es],pairs=j,diagnostic=st,missing=missed,rates=rates,coverage=div(len(j),len(expected)) if expected!=None else I,production_coverage=div(len(v),len(a)),minutes=sum(t),excluded_x=total-sum(x),excluded_m=sum(r['t'] for k,r in a.items() if k not in j and num(r['t']) and r['unit']==unit and r['tstate']=='OBSERVED'),structural=structural,ess=sizes,effective=eff,mass=sum(eff),weights=w,factor=factor,originals=u,expected=expected,valid=sorted(v),warning='Cobertura y ESS no acreditan suficiencia')
++ return dict(contradictions=contradictions,opportunity_coverage=opportunity_coverage,es=es,states=[state(y) if not isinstance(y,str) else y for y in es],pairs=j,diagnostic=st,missing=missed,rates=rates,coverage=div(len(j),len(expected)) if expected!=None else I,production_coverage=div(len(v),len(a)),minutes=sum(t),excluded_x=total-sum(x),excluded_m=sum(r['t'] for k,r in a.items() if k not in j and num(r['t']) and r['unit']==unit and (convention is None or r['conv']==convention) and r['tstate']=='OBSERVED'),structural=structural,ess=sizes,effective=eff,mass=sum(eff),weights=w,factor=factor,originals=u,expected=expected,valid=sorted(v),warning='Cobertura y ESS no acreditan suficiencia')

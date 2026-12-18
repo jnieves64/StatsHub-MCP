@@ -1,0 +1,544 @@
+--- EXP-01/motor4.py
++++ EXP-02/motor4.py
+@@ -36,7 +36,7 @@
+  require(type(v) in (int,float,F) and (type(v)!=float or math.isfinite(v)) and v>=0)
+  return F(str(v))
+ def decay(ages,h,unit):
+- require(unit in ('APPEARANCE','DAY'))
++ require(unit in (REAL,ELIG,'DAY'))
+  h=num(h);require(h>0)
+  exp=[num(x)/h for x in ages]
+  if all(i.denominator==1 and i<=4096 for i in exp):return [F(1,2**int(i)) for i in exp]
+@@ -52,18 +52,149 @@
+  if alpha is None:return [math.prod(map(num,col)) for col in zip(*parts)]
+  alpha=list(map(num,alpha));require(sum(alpha)==1 and len(parts)==len(alpha))
+  return [sum(col) for col in zip(*[[a*p for p in norm(w)] for w,a in zip(parts,alpha) if a])]
+-def weights(x,w,line=None):
++REAL='APPEARANCE'
++ELIG='ELIGIBLE_APPEARANCE'
++AXES=(REAL,ELIG,'MATCH','CALENDAR')
++EXTERNAL=('context','role','generic','product','mix')
++def value_ok(kind,x):
++ if kind=='SYN-SIGNED':return type(x) in (int,F) or type(x)==float and math.isfinite(x)
++ return kind in {v['naturaleza'] for v in prior.contracts.values()} and marco.domain(kind,x)
++def statistic(x,kind):
++ require(value_ok(kind,x))
++ return F(str(x))
++def ordered(pos):
++ if pos is None:return
++ require(isinstance(pos,(list,tuple)) and all(v==None or type(v)==int for v in pos))
++ known=[i for i in pos if i!=None]
++ require(all(a<b for a,b in zip(known,known[1:])) and (not known or known[-1]-known[0]<1000000))
++def seal(u):
++ return hid([u['context'],u['frame'],list(u['data']),u['data'],u['reject'],u['tie']])
++def validate(u,c):
++ require(seal(u)==u['fingerprint'])
++ require(context(c)==u['context'],'INCOMPATIBLE')
++ require(c.get('version')=='1.0.1' and c.get('objective') and str(c.get('reason') or '').strip())
++ require(c.get('axis') in AXES and c.get('zone')=='UTC' and c.get('profile') in ('CORE','CUSTOM','FULL'))
++ require(c['axis_unit'] in {REAL:['posición','aparición'],ELIG:['posición','aparición elegible'],'MATCH':['posición','partido'],'CALENDAR':['DAY']}[c['axis']])
++ require('f1' not in c and 'F1' not in c)
++ if c.get('action')!=None:
++  require(c.get('authorization') is True and c.get('parent_id') and c['action'] in (1,2,3,4))
++ if c.get('n')!=None:require(type(c['n'])==int and c['n']>0)
++ if c['window']=='ALL':require(c.get('start') and c['start']<c['cut'])
++ if c['window']=='SEASON':require(c.get('season') and c['start']<c['until'])
++ if c['family']==5:require('jugador-encuentro' in prior.contracts[c['var']]['observacion'])
++ if c['window']=='EXPECTED':require(c['axis']=='MATCH')
++ if c.get('positions')!=None:
++  ordered(c['positions'])
++  require(c['axis']!=ELIG and len(c['positions'])==len(u['frame'] if c['axis']=='MATCH' and u['frame']!=None else u['data']))
++ if c.get('appearance_positions')!=None:
++  ordered(c['appearance_positions']);require(len(c['appearance_positions'])==len(u['data']))
++ wt=c['weight']
++ require(wt in ('uniform','minutes','DAY',REAL,ELIG,*EXTERNAL))
++ if wt in (REAL,ELIG,'DAY'):
++  require(num(c.get('h'))>0)
++  require(c.get('weight_unit',wt)==wt)
++  if wt=='DAY':require(c.get('anchor',c['cut'])<=c['cut'])
++  else:require('anchor' not in c)
++ if wt in (REAL,ELIG):require('jugador-encuentro' in prior.contracts[c['var']]['observacion'])
++ if wt=='minutes':require(prior.contracts[c['var']]['naturaleza']=='conteo' and c['unit']=='PLAYER_MATCH')
++ if wt in EXTERNAL:
++  # También se verifica en una ampliación y antes de leer la caché.
++  limit=c['extract'] if c['asof']=='RETROSPECTIVE' else c['cut']
++  require(c.get('factor_time') and c['factor_time']<=limit,INC)
++  require(c.get('factors') and (wt in ('product','mix') or len(c['factors'])==1))
++  for column in c['factors']:
++   require(type(column)==dict and set(column)<=set(u['data']))
++   for t in column.values():
++    val=num(t)
++    if c.get('similarity'):require(val<=1)
++  if wt=='mix':
++   require(len(c['alpha'])==len(c['factors']) and sum(map(num,c['alpha']))==1)
++ else:require(not c.get('factors'))
++def coordinates(u,c):
++ data=u['data'];frame=u['frame']
++ # Se acredita antes de resolver la elegibilidad. El identificador no es un índice.
++ real={i:r.get('appearance') for i,r in data.items()}
++ supplied=c.get('appearance_positions')
++ if c['axis']==REAL and 'positions' in c:
++  if supplied!=None:require(supplied==c['positions'])
++  supplied=c['positions']
++ if supplied!=None:
++  require(all(real[i] in (None,v) for i,v in zip(data,supplied)))
++  real=dict(zip(data,supplied))
++ ordered(list(real.values()))
++ match={} if frame==None else dict(zip(frame,range(len(frame))))
++ calendar={i:datetime.fromisoformat(r['end']).date().toordinal() for i,r in data.items()}
++ if c['axis'] in ('MATCH','CALENDAR') and c.get('positions')!=None:
++  dest=match if c['axis']=='MATCH' else calendar
++  require(dest and len({v-p for v,p in zip(dest.values(),c['positions']) if p!=None})<=1)
++  dest.update(zip(dest,c['positions']))
++ return {REAL:real,'MATCH':match,'CALENDAR':calendar}
++def temporal(u,c,maps,sets,window,numeric):
++ kind=c['axis'];positions=maps[kind];data=u['data']
++ if u['tie'] or ('positions' in c and c['positions']==None):return dict(estado=INC)
++ frame=window if c['window']=='EXPECTED' else sets['S']
++ if any(positions.get(i) is None for i in frame):return dict(estado=INC)
++ if not frame:return axis(kind,[],[],[])
++ lo,hi=positions[frame[0]],positions[frame[-1]]
++ if hi-lo>=1000000:return dict(estado=INC)
++ observed={};states=[];vals=[]
++ if kind in (REAL,ELIG) and 'jugador-encuentro' not in prior.contracts[c['var']]['observacion']:return dict(estado=NA)
++ for i,p in positions.items():
++  if p==None:
++   if i in data:return dict(estado=INC)
++   continue
++  if lo<=p<=hi:
++   if p in observed:return dict(estado=INC)
++   observed[p]=i
++ for p in range(lo,hi+1):
++  i=observed.get(p);v=None
++  if i not in data:label='GAP'
++  elif i in sets['X']:label='EXCLUDED'
++  elif i in sets['Q']:label=U
++  elif i not in sets['S']:label='EXCLUDED'
++  elif i not in sets['VS']:
++   state=data[i]['state'];label=state if state in ('ABSENT','NULL',NA) else BAD
++  elif not numeric:label='PRESENT'
++  else:
++   v=data[i]['value'];label='HIT' if v>c['line'] else 'MISS'
++  states.append(label);vals.append(v)
++ if not numeric:
++  return dict(estado=NA,posiciones=list(range(lo,hi+1)),estados=states,seleccion={i:positions[i] for i in sets['S']},rachas=None,medias=[None]*len(states),validos=states.count('PRESENT'),cobertura=[F(states[:j].count('PRESENT'),j) for j in range(1,len(states)+1)],motivo='orden estructural sin umbral numérico')
++ out=axis(kind,list(range(lo,hi+1)),states,vals)
++ out['originales']=[positions[i] for i in frame]
++ out['seleccion']={i:positions[i] for i in sets['S']}
++ out['discontinuidad']=any(x not in ('HIT','MISS') for x in states)
++ if out['discontinuidad']:out['acf']=INC
++ return out
++def recency(u,c,maps,S,VS):
++ wt=c['weight']
++ if wt=='DAY':
++  anchor=c.get('anchor',c['cut'])
++  def days(k):
++   delta=datetime.fromisoformat(anchor)-datetime.fromisoformat(u['data'][k]['end'])
++   value=F(delta//timedelta(microseconds=1),86400000000)
++   return int(value) if value.denominator==1 else value
++  ages=[days(i) for i in VS]
++ else:
++  rank=maps[wt]
++  anchor=rank.get(S[-1]) if S else None
++  ages=[anchor-rank[i] if anchor!=None and rank.get(i)!=None else None for i in VS]
++  if u['tie'] or any(rank.get(i)==None for i in S):ages=[None]*len(VS)
++ c['recencia']=dict(eje=wt,unidad=wt,h=c['h'],ancla=anchor,ultima=S[-1] if S else None,distancias=ages)
++ return ages
++def weights(x,w,line=None,kind='conteo'):
+  require(len(x)==len(w))
+  base=dict(n=len(x),raw=w,mean=None,ess=None,uniforme=None,normalizados=[])
+  try:
++  values=[statistic(v,kind) for v in x]
+   p=norm(w)
+   ess=1/sum(i*i for i in p)
+   pos=sum(i>0 for i in p)
+   require(1<=ess<=pos<=len(x))
+-  return base|dict(estado=OK,normalizados=p,ess=ess,positivos=pos,mean=sum(i*num(v) for i,v in zip(p,x)),uniforme=sum(map(num,x))/len(x),frecuencia=sum((i for i,v in zip(p,x) if v>line),F()) if line!=None else None)
++  return base|dict(estado=OK,normalizados=p,ess=ess,positivos=pos,mean=sum(i*v for i,v in zip(p,values)),uniforme=sum(values)/len(x),frecuencia=sum((i for i,v in zip(p,x) if v>line),F()) if line!=None else None)
+  except ValueError as err:return base|dict(estado=str(err),raw=[None if isinstance(t,float) and not math.isfinite(t) else t for t in w])
+ def rates(pairs):
+- x=[num(v) for v,m in pairs];t=[num(m) for v,m in pairs]
++ x=[statistic(v,'conteo') for v,m in pairs];t=[statistic(m,'duración') for v,m in pairs]
+  if not t or not min(t):return dict(estado=NA,limite='HA10')
+  r=[90*v/m for v,m in zip(x,t)]
+  return dict(estado=OK,total=sum(x),minutos=sum(t),result=[sum(x)/len(x),r,sum(r)/len(x),90*sum(x)/sum(t),['eventos','eventos/90 min','eventos/90 min']])
+@@ -98,22 +229,36 @@
+  return state
+ def axis(kind,pos,seq,values=None,policy='break'):
+  if kind is None or pos is None or None in pos:return dict(estado=INC)
+- if kind not in ('MATCH','APPEARANCE','CALENDAR') or len(pos)!=len(seq) or any(type(i)!=int for i in pos) or any(i>=j for i,j in zip(pos,pos[1:])):return dict(estado=BAD)
+- require(policy=='break' and all(k in ('HIT','MISS',U,'GAP',NA) for k in seq))
++ if kind not in AXES or len(pos)!=len(seq) or any(type(i)!=int for i in pos) or any(i>=j for i,j in zip(pos,pos[1:])):return dict(estado=BAD)
++ require(policy=='break' and all(k in ('HIT','MISS',U,'GAP',NA,'EXCLUDED','ABSENT','NULL',BAD) for k in seq))
+  values=values if values!=None else [None]*len(pos)
+  raw=dict(zip(pos,zip(seq,values)))
+  hits=possible=best=upper=count=0;total=F();means=[];coverage=[];gaps=[]
+  for t in range(pos[0],pos[-1]+1) if pos else []:
+   state,v=raw.get(t,('GAP',None))
+-  if state in (U,'GAP'):gaps.append(t)
++  if state in (U,'GAP','EXCLUDED','ABSENT','NULL',BAD,NA):gaps.append(t)
+   hits=hits+1 if state=='HIT' else 0
+-  possible=possible+1 if state in ('HIT',U,'GAP') else 0
++  possible=possible+1 if state in ('HIT',U,'GAP','ABSENT','NULL',BAD) else 0
+   best=max(best,hits);upper=max(upper,possible)
+-  if v!=None:count+=1;total+=num(v)
++  if v!=None:
++   # Temporal recibe solo valores admitidos por el contrato de origen.
++   require(type(v) in (int,F) or type(v)==float and math.isfinite(v))
++   count+=1;total+=F(str(v))
+   means.append(total/count if count else None);coverage.append(F(count,len(means)))
+  return dict(estado=OK,eje=kind,posiciones=pos,estados=seq,rachas=[best,upper],medias=means,cobertura=coverage,validos=count,huecos=gaps,acf=NA if len(set(b-a for a,b in zip(pos,pos[1:])))>1 or gaps else 'REQUIERE_VARIANZA')
+ def key(r):return tuple(r[k] for k in ('unit','entity','id','var','period','mode','contract'))
+ def universe(rows,frame,cfg):
++ cfg=config(cfg)
++ rows=deepcopy(rows);frame=deepcopy(frame)
++ require(cfg['asof']!='RETROSPECTIVE' or cfg.get('extract'),INC)
++ if frame!=None:require(cfg.get('frame_time'),INC)
++ for row in rows:
++  require(row.get('id') and row.get('entity') and row.get('f1') in (Y,N,U))
++  require(row.get('end'),INC)
++  require(all(isinstance(z,(tuple,list)) and len(z)==2 for z in row.get('meta',{}).values()))
++  if isinstance(row.get('value'),float):require(math.isfinite(row['value']))
++  if isinstance(row.get('value'),dict):
++   require(all(not isinstance(v,float) or math.isfinite(v) for v in row['value'].values()))
+  cutoff=utc(cfg['cut']);mode=cfg['asof'];require(mode in ('AS_KNOWN','RETROSPECTIVE','UNVERIFIED'))
+  limit=utc(cfg['extract']) if mode=='RETROSPECTIVE' else cutoff
+  require(limit>=cutoff)
+@@ -148,11 +293,18 @@
+   r['source']=sources
+   st=r['state'];v=r['value']
+   require(st in ('OBSERVED','ZERO','ABSENT','NULL',NA,BAD))
+-  r['valid']=st in ('OBSERVED','ZERO') and marco.domain(con['naturaleza'],v) and (st=='ZERO')==(v==0)
++  r['valid']=st in ('OBSERVED','ZERO') and value_ok(con['naturaleza'],v) and (st=='ZERO')==(v==0)
+   data[i]=r
+  data=dict(sorted(data.items(),key=lambda t:(t[1]['end'],t[0])))
+- return dict(data=data,frame=frame,reject={i:v for i,v in reject.items() if i not in data},context=context(cfg),tie=len({r['end'] for r in data.values()})!=len(data))
+-def context(c):return [c.get(k) for k in ('unit','entity','var','period','mode','contract','cut','asof','extract','frame_time')]
++ if frame!=None:
++  ends=[data[k]['end'] for k in frame if k in data]
++  require(ends==sorted(ends))
++ out=dict(data=data,frame=frame,reject={i:v for i,v in reject.items() if i not in data},context=context(cfg),tie=len({r['end'] for r in data.values()})!=len(data))
++ out['fingerprint']=seal(out)
++ return out
++def context(c):
++ c=config(c)
++ return [c.get(k) for k in ('unit','entity','var','period','mode','contract','cut','asof','extract','frame_time')]
+ def coverage(sets,ns,ax):
+  R,D,E,X,Q,V,I,S,VS=[sets[k] for k in 'R D E X Q V I S VS'.split()]
+  require((R==None or set(D)<=set(R)) and set(D)==set(E+X+Q) and len(D)==len(E+X+Q) and set(E)==set(V+I) and len(E)==len(V+I) and set(S)<=set(E) and set(VS)==set(S)&set(V))
+@@ -162,17 +314,17 @@
+  ratios.append(ratio(ax.get('validos'),len(ax['medias']) if 'medias' in ax else None,'eje esperado'))
+  return ratios
+ def cfg(**kw):
+- return dict(unit='PLAYER_MATCH',entity='J',var='OFF-01',period='REG',mode='original',contract='1.0',cut='2026-12-31T00:00Z',asof='AS_KNOWN',frame_time='2025-12-01T00:00Z',objective='descripción sintética',family=1,window='ALL',start='2025-12-01T00:00Z',expr=[],weight='uniform',reason='referencia uniforme',axis='APPEARANCE',axis_unit='posición',zone='UTC',line=0,version='1.0.0',profile='CORE')|kw
++ return dict(unit='PLAYER_MATCH',entity='J',var='OFF-01',period='REG',mode='original',contract='1.0',cut='2026-12-31T00:00Z',asof='AS_KNOWN',frame_time='2025-12-01T00:00Z',objective='descripción sintética',family=1,window='ALL',start='2025-12-01T00:00Z',expr=[],weight='uniform',reason='referencia uniforme',axis='APPEARANCE',axis_unit='posición',zone='UTC',line=0,version='1.0.1',profile='CORE')|kw
+ def obs(i,v,end,**kw):
+  return dict(unit='PLAYER_MATCH',entity='J',id=str(i),var='OFF-01',period='REG',mode='original',contract='1.0',value=v,state='ABSENT' if v==None else 'ZERO' if v==0 else 'OBSERVED',end=end,avail=end,order=1,rev='1',source='sintética',f1=Y,meta={})|kw
+ def config(c):
+  c=c.copy()
+- for k in ('cut','frame_time','start','anchor','extract','until','known'):
++ for k in ('cut','frame_time','start','anchor','extract','until','known','factor_time'):
+   if c.get(k):c[k]=utc(c[k])
+  return c
+ def sample(u,c):
+  require(context(c)==u['context'] and c['objective'] and c['reason'] and c['zone']=='UTC')
+- c=config(c);data=u['data'];R=u['frame'];D=list(data)
++ c=config(c);validate(u,c);maps=coordinates(u,c);data=u['data'];R=u['frame'];D=list(data)
+  w=c['window'];n=c.get('n');fam=c['family']
+  require(fam in range(1,9))
+  if fam==2:require(w in ('LAST','FIXED','EXPECTED','CALENDAR'))
+@@ -208,17 +360,13 @@
+  sets=dict(R=R,D=D,E=E,X=X,Q=Q,V=V,I=I,S=S,VS=VS)
+  x=[data[i]['value'] for i in VS]
+  numeric=prior.contracts[c['var']]['naturaleza'] not in ('categoría','instante')
+- vector=[data[i]['value'] if i in valid and numeric else None for i in window]
+- pos=c.get('positions',list(range(len(window))) if c['axis']=='APPEARANCE' else None)
+- ax=axis(c['axis'],None if u['tie'] else pos,[U if v==None else 'HIT' if v>c['line'] else 'MISS' for v in vector],vector)
++ maps[ELIG]=dict(zip(E,range(len(E))))
++ ax=temporal(u,c,maps,sets,window,numeric)
+  wt=c['weight'];ages=None
+  if wt=='uniform':raw=[1]*len(VS)
+- elif wt in ('APPEARANCE','DAY'):
+-  if wt=='APPEARANCE':
+-   rank={i:j for j,i in enumerate(E)}
+-   ages=[rank[S[-1]]-rank[i] for i in VS]
+-  else:ages=[F(int((datetime.fromisoformat(c.get('anchor',c['cut']))-datetime.fromisoformat(data[i]['end'])).total_seconds()*1000000),86400000000) for i in VS]
+-  raw=decay(ages,c['h'],wt)
++ elif wt in (REAL,ELIG,'DAY'):
++  ages=recency(u,c,maps,S,VS)
++  raw=decay(ages,c['h'],wt) if None not in ages else [None]*len(ages)
+  elif wt=='minutes':
+   raw=[data[i]['meta'].get('minutes') for i in VS]
+   require(0 not in raw,'HA10')
+@@ -227,10 +375,10 @@
+   factors=[[v.get(i) for i in VS] for v in c['factors']]
+   if c.get('similarity'):require(all(num(t)<=1 for line in factors for t in line))
+   raw=compose(factors,c['alpha'] if wt=='mix' else None)
+- weighted=weights(x,raw,c['line']) if numeric else dict(estado=NA,raw=raw)
++ weighted=weights(x,raw,c['line'],prior.contracts[c['var']]['naturaleza']) if numeric else dict(estado=NA,raw=raw,mean=None,ess=None)
+  cfg_id=hid(c)
+  selected={i:data[i] for i in S}
+- out=dict(config_id=cfg_id,parent_id=c.get('parent_id'),config=c,sets=sets,window=window,selected=selected,trace=trace,reject=u['reject'],weights=weighted,ages=ages,coverage=coverage(sets,n,ax),axis=ax,limits=['HA10 y HA18 diferidos','ESS sin independencia','sin predicción']+(['orden no acreditado'] if u['tie'] else []))
++ out=dict(universe_id=u['fingerprint'],config_id=cfg_id,parent_id=c.get('parent_id'),config=c,sets=sets,window=window,selected=selected,trace=trace,reject=u['reject'],weights=weighted,ages=ages,coverage=coverage(sets,n,ax),axis=ax,limits=['HA10 y HA18 diferidos','ESS sin independencia','sin predicción']+(['orden no acreditado'] if u['tie'] else []))
+  out['metadata_coverage']={k:ratio(sum(k in r['meta'] for r in data.values()),len(R) if R!=None else None,k) for k in ('minutes','context')}
+  out['sample_id']=hid(out)
+  return out
+@@ -240,16 +388,19 @@
+   if i not in a:continue
+   r=a[i];v=r['value'] if r['valid'] else None
+   st=r['state'] if r['valid'] or r['state'] not in ('OBSERVED','ZERO') else BAD
+-  rows.append(marco.obs(j,v,c['var'],encuentro=i,estado=st,unidad=units[c['unit']],periodo=c['period'],entidad=c['entity'],modalidad=c['mode'],minutos=r['meta'].get('minutes'),grupo=r['meta'].get('role'),revision=s['sample_id'],fuente='adaptador MET-01.4'))
++  rows.append(marco.obs(j,v,c['var'],indice=s['axis'].get('seleccion',{}).get(i,j),encuentro=i,estado=st,unidad=units[c['unit']],periodo=c['period'],entidad=c['entity'],modalidad=c['mode'],minutos=r['meta'].get('minutes'),grupo=r['meta'].get('role'),revision=s['sample_id'],fuente='adaptador MET-01.4'))
+  o=prior.options(len(rows));o['pesos']=s['weights'].get('normalizados',[])
+  if rows:o['excluir']=[rows[-1]['encuentro']]
+  p=prior.profile(rows,frame,k=c['var'],mode=c['profile'],custom=c.get('custom',()),params=o,sample=s['sample_id'])
+  if p['estado']==OK:
+   p['eje_muestreo']=s['axis']
+-  if s['axis']['estado']!=OK or c['axis']!='APPEARANCE':
++  if s['axis']['estado']==INC or s['axis'].get('discontinuidad') or (s['axis']['estado']==NA and not s['axis'].get('posiciones')):
+    for k,t in prior.results(p).items():
+-    if (k.startswith('ED-08') or k in ('ED-06.07','DG-07','DG-08')) and k in p['seleccion']:
++    if (k.startswith('ED-08') or k in ('ED-06.07','DG-07','DG-08')) and k in p['seleccion'] and t['estado'] not in (NA,'UNVERIFIED'):
+      t.update(estado=INC,valor=INC)
++     if k.startswith('DG'):t['estado_diagnostico']=INC
++  if s['weights']['estado']==INC and 'ED-02.04' in p['seleccion']:
++   p['procedimientos']['ED-02.04'].update(estado=INC,valor=INC)
+  return p
+ def compare(a,b):
+  require(context(a['config'])==context(b['config']),'INCOMPATIBLE')
+@@ -267,17 +418,20 @@
+   p=dict(zip(s['sets']['VS'],s['weights']['normalizados']))
+   parts.append([p.get(i,0) for i in ids])
+  return [ids,compose(parts,alpha)]
+-def expand(u,s,action,why,**params):
+- require(why and action in range(1,7))
++def expand(u,s,action,why,*,authorized=False,**params):
++ require(authorized is True and type(why)==str and why.strip() and type(action)==int and action in range(1,7))
++ require(s['universe_id']==seal(u)==u['fingerprint'])
++ require(sample(u,s['config'])['sample_id']==s['sample_id'])
++ require(not params if action>=5 else True)
+  if action>=5:return ['LIMITADA' if action==5 else 'ABSTENCION',why]
+- require(set(params)<=({1:{'n','start','days'},2:{'expr'},3:set(),4:{'factors'}}[action]))
+- c=s['config']|params|dict(parent_id=s['sample_id'],reason=why,action=action)
++ require(set(params)<=({1:{'n','start','days'},2:{'expr'},3:set(),4:{'factors','factor_time','similarity'}}[action]))
++ c=s['config']|params|dict(parent_id=s['sample_id'],reason=why,action=action,authorization=True)
+  if action==1:require(params and all(v<s['config'][k] if k=='start' else v>s['config'][k] for k,v in params.items()))
+  if action in (2,3,4):c.update(family=1,expr=params.get('expr',[]))
+  if action==3:c.update(window='ALL',n=None)
+- if action==4:c.update(weight='generic')
+- # La expansión hereda el mismo contexto, comparado por instante UTC.
+- ctx=list(u['context'])
+- for j in (6,8,9):
+-  if ctx[j] is not None:ctx[j]=utc(ctx[j])
+- return sample(u|dict(context=ctx),c)
++ if action==4:
++  require(params.get('factor_time'),INC)
++  require(params.get('factors'))
++  c.update(weight='generic')
++ c.pop('recencia',None)
++ return sample(u,c)
+--- EXP-01/api4.py
++++ EXP-02/api4.py
+@@ -9,73 +9,38 @@
+  fingerprint:str
+  @classmethod
+  def build(cls,rows,frame,c):
+-  # Se consume una copia para impedir que el llamador modifique la instantánea.
+-  c=config(c)
+-  require(c['asof']!='RETROSPECTIVE' or bool(c.get('extract')),INC)
+-  if frame is not None:
+-   require(bool(c.get('frame_time')),INC)
+-   frame=list(frame)
+-  for row in rows:
+-   require(row['id'] and row['entity'] and row['rev'] and row['source'])
+-   require(row['f1'] in (Y,N,U))
+-   require(row.get('end'),INC)
+-   require(all(isinstance(z,(tuple,list)) and len(z)==2 for z in row.get('meta',{}).values()))
+   data=universe(rows,frame,c)
+-  if frame is not None:
+-   available=[k for k in frame if k in data['data']]
+-   require([data['data'][k]['end'] for k in available]==sorted(data['data'][k]['end'] for k in available))
+   data['orden']=list(data['data'])
+   blob=canon(data)
+   return cls(blob,sha(blob))
+  def materialize(self,c):
+-  require(self.fingerprint==sha(self.payload))
+-  return deepcopy(_cached(self.fingerprint,self.payload,canon(config(c))))
++  u=restore(self.fingerprint,self.payload)
++  c=config(c)
++  validate(u,c)
++  # La clave incluye instantánea, revisiones y configuración. No se devuelve el objeto cacheado.
++  opts=tuple(sorted((k,freeze(v)) for k,v in c.items()))
++  return deepcopy(_cached(self.fingerprint,self.payload,opts))
++def freeze(x):
++ if isinstance(x,dict):return ('map',tuple(sorted((k,freeze(v)) for k,v in x.items())))
++ if isinstance(x,(list,tuple)):return ('seq',tuple(map(freeze,x)))
++ return ('atom',type(x).__name__,x)
++def thaw(x):
++ if x[0]=='map':return {k:thaw(v) for k,v in x[1]}
++ if x[0]=='seq':return list(map(thaw,x[1]))
++ return x[2]
++def restore(fingerprint,payload):
++ require(sha(payload)==fingerprint)
++ u=json.loads(payload)
++ u['data']={i:u['data'][i] for i in u.pop('orden')}
++ return u
+ @lru_cache(64)
+ def _cached(fingerprint,payload,options):
+- u=json.loads(payload)
+- u['data']={i:u['data'][i] for i in u.pop('orden')}
+- c=json.loads(options)
+- if c.get('n') is not None:require(type(c['n'])==int and c['n']>0)
+- require(c.get('version')=='1.0.0' and c.get('objective') and c.get('reason'))
+- if c['window']=='ALL':require(c.get('start') and c['start']<c['cut'])
+- if c['window']=='SEASON':require(c.get('season') and c['start']<c['until'])
+- if c['weight']=='DAY' and 'anchor' in c:require(c['anchor']<=c['cut'])
+- if c['weight'] in ('context','role','generic','product','mix'):
+-  require(c.get('factor_time') is not None,INC)
+-  require(utc(c['factor_time'])<=c.get('extract',c['cut']) if c['asof']=='RETROSPECTIVE' else utc(c['factor_time'])<=c['cut'],INC)
+-  if c.get('factor_time'):c['factor_time']=utc(c['factor_time'])
+-  for column in c['factors']:
+-   require(set(column)<=set(u['data']))
+- if c['weight']=='APPEARANCE' and (u['tie'] or u['frame'] is None or set(u['frame'])!=set(u['data'])):raise ValueError(INC)
+- if c['axis']=='APPEARANCE' and (u['frame'] is None or set(u['frame'])!=set(u['data'])) and c['window']!='EXPECTED' and not c.get('positions'):c['positions']=None
+- require(c.get('axis_unit'),INC)
+- if c.get('positions') and all(type(i)==int for i in c['positions']):require(max(c['positions'])-min(c['positions'])<1000000)
++ u=restore(fingerprint,payload)
++ c={k:thaw(v) for k,v in options}
+  s=sample(u,c)
+- ax=s['axis']
+- if ax['estado']==OK:
+-  pos=ax['posiciones']
+-  require(not pos or pos[-1]-pos[0]<1000000)
+-  if c['axis']=='CALENDAR':
+-   require(c['axis_unit']=='DAY')
+-   days=[(p,date.fromisoformat(s['selected'][i]['end'][:10]).toordinal()) for p,i in zip(pos,s['window']) if i in s['selected']]
+-   require(len({p-d for p,d in days})<=1)
+- profile=integrate(s)
+- require(profile['estado']==OK,profile['estado'])
+- if ax['estado']==OK and c['axis'] in ('MATCH','CALENDAR') and s['sets']['VS']==s['window'] and prior.contracts[c['var']]['naturaleza'] not in ('categoría','instante'):
+-  x=[s['selected'][i]['value'] for i in s['window']]
+-  t=ax['posiciones']
+-  for k,value in [('ED-08.07',slope(x,t)),('ED-08.08',ac(x,t,1,'calendario',c['axis_unit']) if len(t)>1 else NA)]:
+-   if k in profile['seleccion']:
+-    profile['procedimientos'][k].update(valor=value,estado=prior.state(value),unidad_eje=c['axis_unit'])
+- elif ax['estado']==OK and len(ax['medias'])!=len(ax['posiciones']) and c['axis']=='APPEARANCE':
+-  # No usar índices comprimidos en el perfil legado.
+-  for k in profile['seleccion']:
+-   if k.startswith('ED-08') or k in ('ED-06.07','DG-07','DG-08'):
+-    prior.results(profile)[k].update(estado=INC,valor=INC)
+- for k in ('DG-07','DG-08'):
+-  if k in profile['seleccion'] and profile['diagnosticos'][k]['estado']==INC:
+-   profile['diagnosticos'][k]['estado_diagnostico']=INC
+- return s|dict(perfil=profile,universo_id=fingerprint)
++ p=integrate(s)
++ require(p['estado']==OK,p['estado'])
++ return s|dict(perfil=p,universo_id=fingerprint)
+ def evaluate(rows,frame,c):
+  try:return dict(estado=OK,sample=Universe.build(rows,frame,c).materialize(c))
+  except (ValueError,KeyError,TypeError,ArithmeticError,IndexError) as ex:
+--- EXP-01/ensayo.py
++++ EXP-02/ensayo.py
+@@ -14,7 +14,7 @@
+  def records(x):return [o(i,v,dt(i)) for i,v in enumerate(x,1)]
+  def make(rr,frame='auto',**options):
+   c=cfg(**options)
+-  if frame=='auto':frame=sorted({r['id'] for r in rr})
++  if frame=='auto':frame=list(dict.fromkeys(r['id'] for r in sorted(rr,key=lambda x:(x['end'],x['id']))))
+   u=m.universe(rr,frame,c)
+   return m.sample(u,c)
+  def ids(s,k='S'):return s['sets'][k]
+@@ -59,7 +59,7 @@
+  fm3=make([o(i,i,dt(i),state=BAD if i in [13,14] else 'OBSERVED',f1=Y if i<=14 else U if i==18 else N) for i in fixture[2]['D']],frame,window='LAST',n=10)
+  sets=fm3['sets']
+  tests.append([len(sets[k]) for k in 'R D E X Q V I S VS'.split()]+[all(sets[k]==list(map(str,v)) for k,v in fixture[2].items())])
+- f11=make(records(fixture[10]))
++ f11=make(records(fixture[10]),positions=[0,1,2,3,4])
+  tests.append([v['valor'] for v in fm3['coverage'][:7]]+[f11['coverage'][7]['valor']])
+  unknown=make(r,None);empty=make([])
+  tests.append([cov(unknown,0),cov(unknown,4),unknown['coverage'][1]['valor'],cov(empty,0)])
+@@ -69,7 +69,7 @@
+  f4=make(records(fixture[3]));tests.append(proj(f4['weights']))
+  for x,ages,h,unit in [fixture[4]+['APPEARANCE'],fixture[5]+['DAY']]:
+   rw=[o(i,v,dt(20-d)) for i,(v,d) in enumerate(zip(x,ages))]
+-  rw=make(rw,weight=unit,h=h,anchor=dt(20))
++  rw=make(rw,weight=unit,h=h,**(dict(positions=[0,1,2,3,4]) if unit=='APPEARANCE' else dict(anchor=dt(20))))
+   tests.append([rw['weights']['raw'],*proj(rw['weights'])])
+  tests.append(m.rates(fixture[6])['result'])
+  x,a,b=fixture[7];b=list(map(F,b))
+@@ -85,10 +85,10 @@
+  tests.append(m.combine(subset([1,2]),subset([2,3]),[F(1,2)]*2))
+  c=cfg(window='LAST',n=1);un=m.universe(r,list('123'),c)
+  orig=m.sample(un,c);snap=canon(orig)
+- add=m.expand(un,orig,1,'más horizonte',n=2)
++ add=m.expand(un,orig,1,'más horizonte',authorized=True,n=2)
+  tests.append([snap==canon(orig),add['config_id']!=orig['config_id'],add['parent_id']==orig['sample_id'],attempt(m.expand,un,orig,2,'prohibido',f1=True)])
+  two=m.sample(un,c|dict(n=2))
+- tests.append([ids(m.expand(un,orig,3,'general'))!=ids(orig),m.expand(un,two,4,'factores',factors=[{'2':1,'3':2}])['weights']['raw'],m.expand(un,orig,5,'conservar')[0],*m.expand(un,orig,6,'marco insuficiente'),attempt(make,r,expr=['value',3])])
++ tests.append([ids(m.expand(un,orig,3,'general',authorized=True))!=ids(orig),m.expand(un,two,4,'factores',authorized=True,factor_time=dt(3),factors=[{'2':1,'3':2}])['weights']['raw'],m.expand(un,orig,5,'conservar',authorized=True)[0],*m.expand(un,orig,6,'marco insuficiente',authorized=True),attempt(make,r,expr=['value',3])])
+  seq=fixture[9];tests.append([seg('MATCH',list(range(5)),line) for line in (seq,['MISS' if v==U else v for v in seq])])
+  ax=f11['axis'];tests.append([ax['medias'],ax['cobertura'],ax['validos']])
+  noaxis=make(records(fixture[3]),positions=None,profile='FULL')
+@@ -103,7 +103,7 @@
+  for fx in [fixture[10],fixture[3]]:
+   result=[]
+   for mode in ['CORE','FULL','CUSTOM']:
+-   sm=make(records(fx),profile=mode,custom=['ED-02.01'])
++   sm=make(records(fx),positions=[0,1,2,3,4],profile=mode,custom=['ED-02.01'])
+    p=m.integrate(sm);profiles.append(p)
+    z=p['procedimientos']['ED-02.01'];counts=p['cobertura']['conteos']
+    result.append([p['profile_id'],p['estado'],z['estado'],z['valor'],z['denominador'],counts[:4],*counts[-1]])
+@@ -115,7 +115,7 @@
+  for j,row in enumerate(rr):row['meta']={k:[int(j==i%2),dt(1)] for i,k in enumerate(fields)}
+  families=[make(rr),make(rr,family=2,window='LAST',n=1)]+[make(rr,family=i+3,expr=[k,1]) for i,k in enumerate(fields)]+[make([row|dict(mode='ajustada') for row in rr],family=8,mode='ajustada')]
+  extra.append([ids(t) for t in families]+[families[-1]['config']['mode']])
+- gap=make([o(i,i,dt(i)) for i in [1,2,4,5]],list('12345'),window='EXPECTED',n=3)
++ gap=make([o(i,i,dt(i)) for i in [1,2,4,5]],list('12345'),window='EXPECTED',n=3,axis='MATCH')
+  extra.append([gap['window'],ids(gap)])
+  extra.append([ids(make([o(1,1,dt(1),meta={k:[1,dt(11)]})],cut=cut,expr=[k,1]),'Q') for k in ('starter','rival')])
+  tie=[o(i,1,dt(1)) for i in (1,2)]
+@@ -148,12 +148,4 @@
+  table(X/f'resultados_{t}.csv',rows)
+  print(t,[v for v in rows if v['estado']!='PASS'])
+  return all(v['estado']=='PASS' for v in rows)
+-if __name__=='__main__':
+- tests,extra,h=evaluate()
+- if len(sys.argv)>1:save(X/'proceso_B.json',dict(pid=os.getpid(),hash=h))
+- else:
+-  save(X/'proceso_A.json',dict(pid=os.getpid(),hash=h))
+-  subprocess.run([sys.executable,'-I','-B','-S','-c',"import sys,runpy;sys.path.insert(0,'methodology/MET-01.4');runpy.run_module('ensayo',run_name='__main__')",'B'],check=True)
+-  b=load(X/'proceso_B.json')
+-  extra.append(h==b['hash'] and b['pid']!=os.getpid())
+-  assert report('PT',tests)&report('EX',extra)
++# Ejecución aislada mediante regresar.py
+--- EXP-01/mutar.py
++++ EXP-02/mutar.py
+@@ -15,7 +15,7 @@
+  ("ess=1/sum(i*i for i in p)","ess=F(len(p))"),
+  ("ids=comp['VS'][1]","ids=comp['VS'][1]+comp['VS'][0]"),
+  ("hits=hits+1 if state=='HIT' else 0","hits=hits+1 if state=='HIT' else hits if state==U else 0"),
+- ("out['sample_id']=hid(out)","out['sample_id']=hid(out|dict(selected={k:v|dict(rev=None,order=None) for k,v in selected.items()}))")]
++ ("out['sample_id']=hid(out)","out['sample_id']=hid(out|dict(universe_id=None,selected={k:v|dict(rev=None,order=None) for k,v in selected.items()}))")]
+ def prefix(pt):
+  tree=ast.parse((X/'ensayo.py').read_text(encoding='utf8'))
+  func=next(n for n in tree.body if isinstance(n,ast.FunctionDef) and n.name=='suite')
+--- EXP-01/aplicabilidad.csv
++++ EXP-02/aplicabilidad.csv
+@@ -2385,7 +2385,7 @@
+ DIS-04,MP-06.02,proporción,fracción,equipo-encuentro|jugador-encuentro,CONDITIONAL,Recencia por aparición — Sobre VS con masa positiva y factores conocidos,PT-M22,decay
+ DIS-05,MP-06.02,conteo,eventos,equipo-encuentro|jugador-encuentro|encuentro,CONDITIONAL,Recencia por aparición — Sobre VS con masa positiva y factores conocidos,PT-M22,decay
+ DIS-06,MP-06.02,conteo,eventos,equipo-encuentro|jugador-encuentro|encuentro,CONDITIONAL,Recencia por aparición — Sobre VS con masa positiva y factores conocidos,PT-M22,decay
+-DIS-07,MP-06.02,proporción,fracción,equipo-encuentro,CONDITIONAL,Recencia por aparición — Sobre VS con masa positiva y factores conocidos,PT-M22,decay
++DIS-07,MP-06.02,proporción,fracción,equipo-encuentro,NOT_APPLICABLE,Contrato exclusivo de equipo. La recencia de apariciones individuales exige la misma unidad que MP-08.03. MATCH y calendario se mantienen.,contraste_DC,validate
+ DIS-08,MP-06.02,conteo,eventos,equipo-encuentro|jugador-encuentro|encuentro,CONDITIONAL,Recencia por aparición — Sobre VS con masa positiva y factores conocidos,PT-M22,decay
+ DIS-09,MP-06.02,conteo,eventos,equipo-encuentro|jugador-encuentro|encuentro,CONDITIONAL,Recencia por aparición — Sobre VS con masa positiva y factores conocidos,PT-M22,decay
+ DIS-10,MP-06.02,conteo,eventos,equipo-encuentro|jugador-encuentro|encuentro,CONDITIONAL,Recencia por aparición — Sobre VS con masa positiva y factores conocidos,PT-M22,decay
+@@ -2414,7 +2414,7 @@
+ GK-05,MP-06.02,conteo,eventos,equipo-encuentro|jugador-encuentro|encuentro,CONDITIONAL,Recencia por aparición — Sobre VS con masa positiva y factores conocidos,PT-M22,decay
+ GK-06,MP-06.02,proporción,fracción,equipo-encuentro|jugador-encuentro,CONDITIONAL,Recencia por aparición — Sobre VS con masa positiva y factores conocidos,PT-M22,decay
+ TER-01,MP-06.02,conteo,eventos,equipo-encuentro|jugador-encuentro|encuentro,CONDITIONAL,Recencia por aparición — Sobre VS con masa positiva y factores conocidos,PT-M22,decay
+-TER-02,MP-06.02,conteo,eventos,equipo-encuentro,CONDITIONAL,Recencia por aparición — Sobre VS con masa positiva y factores conocidos,PT-M22,decay
++TER-02,MP-06.02,conteo,eventos,equipo-encuentro,NOT_APPLICABLE,Contrato exclusivo de equipo. La recencia de apariciones individuales exige la misma unidad que MP-08.03. MATCH y calendario se mantienen.,contraste_DC,validate
+ TER-03,MP-06.02,conteo,eventos,equipo-encuentro|jugador-encuentro|encuentro,CONDITIONAL,Recencia por aparición — Sobre VS con masa positiva y factores conocidos,PT-M22,decay
+ TER-04,MP-06.02,conteo,eventos,equipo-encuentro|jugador-encuentro|encuentro,CONDITIONAL,Recencia por aparición — Sobre VS con masa positiva y factores conocidos,PT-M22,decay
+ TER-05,MP-06.02,conteo,eventos,equipo-encuentro|jugador-encuentro|encuentro,CONDITIONAL,Recencia por aparición — Sobre VS con masa positiva y factores conocidos,PT-M22,decay

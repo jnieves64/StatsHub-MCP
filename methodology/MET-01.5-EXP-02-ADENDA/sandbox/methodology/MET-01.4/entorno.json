@@ -1,0 +1,1 @@
+{"build": 26300, "dependencias": "stdlib + módulos locales verificados MET-01.3 EXP02", "logicos": 20, "os": "Windows", "procesador": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel", "python": "3.15.3 (tags/v3.15.3:3c3c05e, Dec  8 2026, 12:38:11) [MSC v.1952 64 bit (AMD64)]", "semilla": 1401, "tolerancias": {"abs": 1e-12, "rel": 1e-12}, "trabajadores_maximos": 12}

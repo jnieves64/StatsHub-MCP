@@ -1,0 +1,88 @@
+﻿id,titulo,funcion,prueba
+MP-01.01,Construcción del universo histórico,motor4.universe,PT-M01
+MP-01.02,Identificación de unidades de observación,motor4.key,PT-M05
+MP-01.03,Control de duplicados,motor4.universe,PT-M03
+MP-01.04,Selección de versiones compatibles,motor4.universe,PT-M04
+MP-01.05,Validación de fecha de corte,motor4.utc,PT-M06
+MP-01.06,Control de disponibilidad histórica,motor4.universe,PT-M02
+MP-02.01,Muestra general,motor4.sample,EX-M01
+MP-02.02,Muestra reciente,motor4.sample,EX-M01
+MP-02.03,Muestra competitiva,motor4.sample,EX-M01
+MP-02.04,Muestra por localía,motor4.sample,EX-M01
+MP-02.05,Muestra funcional,motor4.sample,EX-M01
+MP-02.06,Muestra contextual,motor4.sample,EX-M01
+MP-02.07,Enfrentamientos directos,motor4.sample,EX-M01
+MP-02.08,Muestra comercial ajustada,motor4.sample,EX-M01
+MP-03.01,Filtros F1,motor4.sample,PT-M11
+MP-03.02,Filtros F2,motor4.predicate,PT-M14
+MP-03.03,Filtros F3,motor4.predicate,PT-M15
+MP-03.04,Evaluación multestado,motor4.logic,PT-M13
+MP-03.05,Intersección de filtros,motor4.logic,PT-M12
+MP-03.06,Unión de filtros,motor4.logic,PT-M12
+MP-03.07,Exclusión explícita,motor4.predicate,PT-M13
+MP-03.08,Trazabilidad de decisiones,motor4.sample,PT-M14
+MP-04.01,Últimas N observaciones elegibles,motor4.sample,PT-M07
+MP-04.02,Filtrado dentro de ventana fija,motor4.sample,PT-M08
+MP-04.03,Ventana calendario,motor4.sample,PT-M09
+MP-04.04,Ventana por temporada,motor4.sample,PT-M10
+MP-04.05,Ventana funcional o estructural,motor4.sample,PT-M10
+MP-04.06,Comparación de ventanas,motor4.compare,PT-M29
+MP-05.01,Marco solicitado,motor4.coverage,PT-M16
+MP-05.02,Marco disponible,motor4.coverage,PT-M16
+MP-05.03,Marco elegible,motor4.coverage,PT-M16
+MP-05.04,Marco válido,motor4.coverage,PT-M16
+MP-05.05,Elegibilidad desconocida,motor4.coverage,PT-M16
+MP-05.06,Retención por filtros,motor4.coverage,PT-M17
+MP-05.07,Cumplimiento del tamaño objetivo,motor4.coverage,PT-M17
+MP-05.08,Cobertura temporal,motor4.coverage,PT-M34
+MP-06.01,Pesos uniformes,motor4.weights,PT-M21
+MP-06.02,Recencia por aparición,motor4.decay,PT-M22
+MP-06.03,Recencia calendario,motor4.decay,PT-M23
+MP-06.04,Ponderación por exposición,motor4.rates,PT-M24
+MP-06.05,Ponderación funcional,motor4.compose,PT-M25
+MP-06.06,Ponderación contextual,motor4.compose,PT-M25
+MP-06.07,Composición de pesos,motor4.compose,PT-M25
+MP-06.08,Normalización de pesos,motor4.norm,PT-M26
+MP-06.09,Tamaño efectivo por pesos,motor4.weights,PT-M27
+MP-07.01,Intersección de muestras,motor4.compare,PT-M29
+MP-07.02,Unión de muestras,motor4.compare,PT-M29
+MP-07.03,Diferencia entre muestras,motor4.compare,PT-M29
+MP-07.04,Índice de Jaccard,motor4.compare,PT-M29
+MP-07.05,Ampliación de horizonte,motor4.expand,PT-M31
+MP-07.06,Flexibilización controlada,motor4.expand,PT-M31
+MP-07.07,Muestras complementarias,motor4.expand,PT-M32
+MP-07.08,Abstención documentada,motor4.expand,PT-M32
+MP-08.01,Validación de ejes,motor4.axis,PT-M36
+MP-08.02,Identificación de discontinuidades,motor4.axis,PT-M36
+MP-08.03,Continuidad por aparición,motor4.axis,PT-M37
+MP-08.04,Continuidad por encuentro,motor4.axis,PT-M37
+MP-08.05,Continuidad calendario,motor4.axis,PT-M37
+MP-08.06,Cobertura acumulada esperada,motor4.axis,PT-M34
+MP-08.07,Prevención de información futura,motor4.universe,PT-M01
+MP-09.01,Identidad de muestra,motor4.hid,PT-M38
+MP-09.02,Versionado de configuración,motor4.config,PT-M38
+MP-09.03,Reconstrucción de muestras,motor4.canon,PT-M39
+MP-09.04,Integración descriptiva,motor4.integrate,PT-M40
+MP-09.05,Reutilización de observaciones,motor4.universe,EX-M09
+MP-09.06,Registro de procedencia,motor4.universe,PT-M39
+MP-09.07,Serialización canónica,motor4.canon,PT-M39
+PS-01,Toda muestra deberá tener un objetivo estadístico identificable.,motor4,PT-M38
+PS-02,Toda observación deberá respetar la fecha de corte.,motor4,PT-M06
+PS-03,La disponibilidad histórica deberá distinguirse de la fecha del encuentro.,motor4,PT-M01
+PS-04,Las observaciones duplicadas no aumentarán el tamaño muestral.,motor4,PT-M03
+PS-05,Los filtros de integridad no podrán relajarse.,motor4,PT-M11
+PS-06,Elegibilidad y validez estadística serán dimensiones independientes.,motor4,PT-M20
+PS-07,Los estados desconocidos no se convertirán silenciosamente en exclusiones o ceros.,motor4,PT-M14
+PS-08,El tamaño solicitado no se inferirá de los registros recibidos.,motor4,PT-M18
+PS-09,No existirá un tamaño universal de muestra óptima.,motor4,PT-M32
+PS-10,Toda ventana histórica deberá identificar su unidad y orden de selección.,motor4,PT-M07
+PS-11,La recencia no garantizará automáticamente mayor relevancia.,motor4,PT-M23
+PS-12,Toda ponderación deberá tener una justificación y parámetros explícitos.,motor4,PT-M22
+PS-13,Los resultados ponderados conservarán su referencia sin ponderar.,motor4,PT-M26
+PS-14,El tamaño efectivo por pesos no se confundirá con independencia estadística.,motor4,PT-M27
+PS-15,Las muestras solapadas no se tratarán como evidencias independientes.,motor4,PT-M30
+PS-16,Las ampliaciones y flexibilizaciones producirán muestras diferenciadas.,motor4,PT-M31
+PS-17,Las exclusiones no se decidirán únicamente por el resultado observado.,motor4,PT-M32
+PS-18,Las discontinuidades temporales deberán conservarse.,motor4,PT-M34
+PS-19,Las muestras podrán ser reconstruidas y auditadas.,motor4,PT-M39
+PS-20,La selección histórica no se interpretará por sí sola como validación predictiva.,motor4,PT-M40

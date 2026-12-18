@@ -1,0 +1,271 @@
+--- EXP01/motor.py
++++ EXP02/motor.py
+@@ -13,7 +13,7 @@
+  for i,g in u.items():
+   for k in 'EC':
+    if g.get(k) is True:o[k].append(i)
+-  candidates=[r for r in rows if r['id']==i and m.utc(r['avail'])<=m.utc(cut)]
++  candidates=[r for r in rows if r['id']==i and r.get('avail') and m.utc(r['avail'])<=m.utc(cut)]
+   newest=max((r['rev'] for r in candidates),default=None)
+   live=[r for r in candidates if r['rev']==newest]
+   o['revisions'][i]=live
+@@ -39,7 +39,7 @@
+  return dict(value=x,unit=unit,conv=conv,precision=precision,period=period,source='reported',interval=[max(0,x-F(1,2)),x+F(1,2)] if precision=='nearest' else None)
+ def state(x):return 'NULL' if x is None else B if not num(x) else 'ZERO' if x==0 else 'OBSERVED'
+ def row(i,z,x,t,w=1,precision='exact',unit='min',**kw):
+- return dict(id=str(i),z=z,x=x,t=t,w=w,precision=precision,unit=unit,xstate=state(x),tstate=state(t),conv='nominal',period='REG',source='synthetic',revision=1,available='2026-01-01T00:00Z')|kw
++ return dict(id=str(i),z=z,x=x,t=t,w=w,precision=precision,unit=unit,xstate=state(x),tstate=state(t),conv='nominal',period='REG',source='synthetic',revision=1,available=None)|kw
+ def valid(r):return r['z'] in ('S','B') and type(r['x'])==int and r['x']>=0 and r['xstate']==state(r['x'])
+ def pair(r,unit='min',requires=True):
+  t=r['t']
+@@ -62,12 +62,15 @@
+  if len(u)!=len(rows) or expected!=None and (len(set(expected))!=len(expected) or not set(u)<=set(expected)):return B
+  a={k:r for k,r in u.items() if r['z'] in ('S','B')}
+  v={k:r['x'] for k,r in a.items() if valid(r)}
+- structural=sorted(k for k,r in u.items() if r['z'] in ('U','N'))
++ absent={k for k,r in u.items() if r['z'] in ('U','N')}
++ contradictions=sorted(k for k in absent if any(u[k][field] not in (0,None) for field in ('x','t')) or B in (u[k]['xstate'],u[k]['tstate']))
++ structural=sorted(absent-set(contradictions))
++ opportunity_coverage=div(len(v)+len(structural),len(expected)) if expected!=None else I
+  st={k:pair(r,unit,requires) for k,r in a.items()}
+  j=sorted(k for k,s in st.items() if s in ('ZERO','OBSERVED'))
+  x=[v[k] for k in j];t=[a[k]['t'] for k in j];w=[a[k]['w'] for k in j]
+  missed=[] if expected is None else sorted(set(expected)-u.keys())
+- empty=B if B in st.values() else I if I in st.values() or missed or expected is None else NA
++ empty=B if contradictions or B in st.values() else I if len(u)>len(a)+len(structural) or I in st.values() or missed or expected is None else NA
+  total=sum(v.values())
+  rates=[F(q)*i/F(y) for i,y in zip(x,t)]
+  pool=F(q)*sum(x)/sum(t) if j else empty
+@@ -80,4 +83,4 @@
+    sizes=[ess(t),ess(w),ess(eff)]
+    weighted=F(q)*sum(F(i)*y for i,y in zip(w,x))/sum(eff) if sum(eff) else NA
+  es=[total if v else empty,div(total,len(v)) if v else empty,div(total,len(v)+len(structural)) if structural or v else empty,div(sum(rates),len(j)) if j else empty,pool,weighted]
+- return dict(es=es,states=[state(y) if not isinstance(y,str) else y for y in es],pairs=j,diagnostic=st,missing=missed,rates=rates,coverage=div(len(j),len(expected)) if expected!=None else I,production_coverage=div(len(v),len(a)),minutes=sum(t),excluded_x=total-sum(x),excluded_m=sum(r['t'] for k,r in a.items() if k not in j and num(r['t']) and r['unit']==unit and r['tstate']=='OBSERVED'),structural=structural,ess=sizes,effective=eff,mass=sum(eff),weights=w,factor=factor,originals=u,expected=expected,valid=sorted(v),warning='Cobertura y ESS no acreditan suficiencia')
++ return dict(contradictions=contradictions,opportunity_coverage=opportunity_coverage,es=es,states=[state(y) if not isinstance(y,str) else y for y in es],pairs=j,diagnostic=st,missing=missed,rates=rates,coverage=div(len(j),len(expected)) if expected!=None else I,production_coverage=div(len(v),len(a)),minutes=sum(t),excluded_x=total-sum(x),excluded_m=sum(r['t'] for k,r in a.items() if k not in j and num(r['t']) and r['unit']==unit and r['tstate']=='OBSERVED'),structural=structural,ess=sizes,effective=eff,mass=sum(eff),weights=w,factor=factor,originals=u,expected=expected,valid=sorted(v),warning='Cobertura y ESS no acreditan suficiencia')
+--- EXP01/adaptar.py
++++ EXP02/adaptar.py
+@@ -14,32 +14,66 @@
+   status='CONDITIONAL';why='acreditar relación y ámbito exacto de '+cand+(' y modelo común' if kind=='modelo' else '')
+  return dict(id=k,version=c['version'],naturaleza=kind,unidad=c['unidad'],de=f'DE-{d:02}',clase=status,candidato=cand,razon=c['nombre']+' / '+why,condiciones=c['agregacion']+' | '+why,cd='CD01–08')
+ def apply(k,d,x,y,ref,ctx):
++ if k not in cat or type(d)!=int or not 1<=d<=5:return B
+  r=cell(k,d)
+  if r['clase']==NA:return NA
+- if not m.marco.domain(r['naturaleza'],x) or ref['unit'] not in cat[k]['observacion']:return B
+- if any(ctx.get(i)!=ref[i] for i in ('entity','period','mode','unit','scope','version')) or not ctx['aggregate'] or ctx['available']>ref['cut'] or ref['version']!=r['version']:return B
++ fields=('entity','period','mode','unit','scope','version')
++ if any(not ref.get(a) or not ctx.get(a) for a in fields) or not ctx.get('available') or not ref.get('cut'):return I
++ if any(ctx[a]!=ref[a] for a in fields) or ctx.get('aggregate') is not True:return B
++ if not m.marco.domain(r['naturaleza'],x) or ref['unit'] not in cat[k]['observacion'] or ref['version']!=r['version'] or ref['period'] not in cat[k]['periodos']:return B
++ try:
++  if m.utc(ctx['available'])>m.utc(ref['cut']):return B
++ except (TypeError,ValueError):return B
+  if d==5:return x
+- if ctx['dimension']!=['min','opportunity','action','context'][d-1] or not num(y):return B
+- if r['clase']=='CONDITIONAL' and not ctx.get('proof'):return I
+- if d in (2,3) and ctx.get('success') and x>y:return B
++ if not ctx.get('denominator') or not ctx.get('evidence') or y is None:return I
++ if ctx['denominator']!=r['candidato'] or ctx.get('dimension')!=['min','opportunity','action','context'][d-1] or not num(y):return B
++ if r['clase']=='CONDITIONAL' and ctx.get('proof') is not True:return I
++ if d in (2,3) and k in links:
++  if links[k] in cat and not m.marco.domain(cat[links[k]]['naturaleza'],y):return B
++  if x>y:return B
++ if y==0:
++  if ctx.get('precision','exact')!='exact':return I
++  return B if x else NA
+  return div((90 if d==1 else 1)*F(x),y)
+ def integrated(rows,expected,player='J',team='E',var='OFF-01',cut='2026-12-31T00:00Z'):
+- ids={k:i for i,k in enumerate(expected)}
+- if len(ids)!=len(expected):return B
+- data=[];weights={};index=0
+- for r in sorted(rows,key=lambda r:ids[r['id']]):
+-  i=r['id'];played=r['z'] in ('S','B')
+-  end=r.get('end',str(date(2026,1,1)+timedelta(days=ids[i]))+'T00:00Z')
+-  data.append(m.obs(i,r['x'],end,avail=max(end,r['available']),rev=str(r['revision']),entity=player,var=var,state=r['xstate'],appearance=index if played else None,meta={'minutes':[r['t'],end],'team':[team,end],'z':[r['z'],end]}))
+-  if played:index+=1
+-  if valid(r):weights[i]=r['w']
+- c=m.cfg(entity=player,var=var,axis='MATCH',axis_unit='posición',cut=cut,weight='generic',factors=[weights],factor_time=cut)
+- s=Universe.build(data,expected,c).materialize(c)
+- byid={r['id']:r for r in rows}
+- selected=[byid[i].copy() for i in s['sets']['S']]
+- raw=dict(zip(s['sets']['VS'],s['weights']['raw'],strict=True))
+- for r in selected:
+-  if valid(r):r['w']=raw[r['id']]
++ try:return _integrated(rows,expected,player,team,var,m.utc(cut))
++ except (TypeError,ValueError,KeyError,IndexError) as e:return I if str(e)==I else B
++def _integrated(rows,expected,player,team,var,cut):
++ if not rows or expected is None:return I
++ if len(set(expected))!=len(expected):return B
++ data=[];frames=set()
++ for r in rows:
++  if any(r.get(k)==None for k in ('id','revision','source','available','end','frame_time')):return I
++  if r['id'] not in expected or type(r['revision'])!=int:return B
++  for key,value in dict(player=player,team=team,var=var,period='REG',mode='original',contract='1.0').items():
++   if r.get(key,value)!=value:return B
++  frames.add(m.utc(r['frame_time']))
++  end=m.utc(r['end']);av=m.utc(r['available'])
++  if end>=cut or av>cut:continue
++  meta={}
++  for field in ('t','tstate','precision','unit','conv','w','z','role'):
++   if field not in r:continue
++   key={'w':'weight','z':'participation','role':'role'}.get(field,'time')
++   stamp=r.get(key+'_available',av)
++   if stamp:meta['minutes' if field=='t' else field]=[r[field],m.utc(stamp)]
++  data.append(m.obs(r['id'],r['x'],end,avail=av,rev=str(r['revision']),order=r['revision'],source=r['source'],entity=player,var=var,state=r['xstate'],meta=meta))
++ if not data:return I
++ if len(frames)!=1:return B
++ c=m.cfg(entity=player,var=var,axis='MATCH',axis_unit='posición',cut=cut,frame_time=frames.pop())
++ universe=Universe.build(data,expected,c)
++ effective=m.json.loads(universe.payload)['data']
++ weights={i:r['meta']['w'] for i,r in effective.items() if r['valid'] and r['meta'].get('w')!=None}
++ partial=len(weights)!=sum(r['valid'] for r in effective.values())
++ if not partial and weights:c.update(weight='generic',factors=[weights],factor_time=max(effective[i]['known']['w'] for i in weights))
++ s=universe.materialize(c)
++ if partial:
++  s['perfil']['ponderacion_externa']=I
++  for key in ['ED-02.04']:
++   if key in s['perfil']['procedimientos']:s['perfil']['procedimientos'][key].update(estado=I,valor=I)
++ selected=[]
++ for i in s['sets']['S']:
++  v=s['selected'][i];a=v['meta']
++  selected.append(row(i,a.get('z','Q'),v['value'],a.get('minutes'),a.get('w'),a.get('precision','unknown'),a.get('unit','min'),xstate=v['state'],tstate=a.get('tstate','ABSENT'),source=v['source'],revision=v['order'],available=v['avail'],end=v['end'],known=v['known'],role=a.get('role'),conv=a.get('conv','nominal'),period=v['period']))
+  g=estimate(selected,expected,var=var)
+  if not isinstance(g,dict):return g
+  cfg=dict(player=player,team=team,variable=var,period=c['period'],mode=c['mode'],contract=c['contract'],sample_config=s['config_id'],version='1.0.0',convention=sorted(set(r['conv'] for r in selected)),cut=cut)
+--- EXP01/contexto.py
++++ EXP02/contexto.py
+@@ -1,31 +1,57 @@
+ from motor import *
+ def events(rows,context,h,reentry=False):
+- seen={}
++ if not num(h) or len(context)!=4 or not all(context):return B
++ seen={};entered={};left=set();last={}
+  for r in rows:
+-  if r['context']!=context or r['out']==r['in'] or not num(r['time']) or not 0<=r['entry']<=r['time']<=h or r['z']!='B' or r['return'] and not reentry:return B
+-  key=(r['out'],r['in'],r['time'])
++  if not all(r.get(k) for k in ('out','in','rev')) or not num(r.get('entry')):return B
++  if r['context']!=context or r['out']==r['in'] or not num(r['time']) or not r['entry']<=r['time']<=h or r['z']!='B':return B
++  key=r.get('id') or (r['out'],r['in'],r['time'])
+   if key in seen and seen[key]!=r:return B
+   seen[key]=r
+- return list(seen.values())
++ ordered=sorted(seen.values(),key=lambda r:(r['time'],r['out'],r['in']))
++ for r in ordered:
++  a,b,t=r['out'],r['in'],r['time']
++  if a in left or a in entered and (entered[a]!=r['entry'] or entered[a]>=t):return B
++  if b in entered or b in left or r['return']:
++   if not reentry or b not in left or last[b]>=t:return B
++  left.add(a);last[a]=t
++  left.discard(b);entered[b]=t
++ return ordered
+ def stay(t,how,reason=None,start=0,h=90):
+  if not num(t) or not 0<=start<=t<=h or how=='MATCH_END' and t!=h:return B
+  code=dict(MATCH_END=0,SUBSTITUTED=1,DISMISSED=2,OTHER_EXIT=3,UNKNOWN_EXIT='UNKNOWN')[how]
+  return dict(duration=t-start,event=code,mechanism=how,reason=reason,censored=code==0 if code!='UNKNOWN' else None)
+ def role(r,cut,target):
++ try:return _role(r,cut,target)
++ except (ValueError,TypeError,KeyError):return False
++def _role(r,cut,target):
+  v=r.get('roles',{})
+- return bool(v and r.get('version') and r.get('evidence') and target not in r['events'] and m.utc(r['available'])<=m.utc(cut) and r['from']<=cut<=r['until'] and all(num(i) and i<=1 for i in v.values()) and (not r.get('exclusive') or isclose(sum(v.values()),1,abs_tol=1e-12,rel_tol=1e-12)))
++ return bool(v and r.get('version') and r.get('evidence') and target not in r['events'] and m.utc(r['available'])<=m.utc(cut) and m.utc(r['from'])<=m.utc(cut)<=m.utc(r['until']) and all(num(i) and i<=1 for i in v.values()) and (not r.get('exclusive') or isclose(sum(v.values()),1,abs_tol=1e-12,rel_tol=1e-12)))
+ def compare(r,name,cut,target,relevant=True):
+  if not relevant:return NA
+  if not role(r,cut,target):return 'UNKNOWN'
+  return m.logic('AND',['MATCH','MATCH' if name in r['roles'] else 'NO_MATCH'])
++from decimal import Decimal
++def decimal_fraction(x):
++ if isinstance(x,Decimal):
++  if not x.is_finite():raise ValueError
++  return F(x)
++ if not num(x):raise ValueError
++ return F(str(x))
+ def mix(rows):
++ original=list(rows)
++ try:rows=[(z,decimal_fraction(p),decimal_fraction(t)) for z,p,t in original]
++ except (ValueError,TypeError):return B
++ residual=sum(p for z,p,t in rows)-1
+  if not rows or any(z not in ('S','B','N') or not num(p) or not num(t) or z=='N' and t for z,p,t in rows) or not isclose(sum(p for z,p,t in rows),1,abs_tol=1e-12,rel_tol=1e-12):return B
+  mass=Counter();groups={}
+  for z,p,t in rows:
+   if p:mass[t]+=F(p);groups.setdefault(z,[]).append((F(p),t))
+  mean=sum(p*t for t,p in mass.items());second=sum(p*t*t for t,p in mass.items())
+  var=second-mean**2
+- if var<0:return B
++ if var<0:
++  if not residual or -var>abs(residual)*second:return B
++  var=F(0)
+  pa=sum(F(p) for z,p,t in rows if z!='N')
+  cdf={t:sum(p for i,p in mass.items() if i<=t) for t in sorted(mass)}
+  within=between=0
+@@ -33,10 +59,17 @@
+   mu=sum(p*t for p,t in line)/sum(p for p,t in line)
+   within+=sum(p*(t-mu)**2 for p,t in line)
+   between+=sum(p for p,t in line)*(mu-mean)**2
+- return dict(values=[mean,second,var,sqrt(var),pa,div(mean,pa)],mass=mass,cdf=cdf,within=within,between=between)
+-def quant(d,p):return next(t for t,v in d['cdf'].items() if v>=p)
++ return dict(raw_variance=second-mean**2,original=original,residual=residual,values=[mean,second,var,sqrt(var),pa,div(mean,pa)],mass=mass,cdf=cdf,within=within,between=between)
++def quant(d,p):
++ try:p=decimal_fraction(p)
++ except (ValueError,TypeError):return B
++ if not 0<=p<=1 or not isinstance(d,dict) or not d.get('cdf'):return B
++ maximum=max(d['cdf'])
++ if p==1:return maximum
++ return next((t for t,v in d['cdf'].items() if v>=p),maximum)
+ def joint(rows):
+  if mix([(z,p,t) for z,p,t,r in rows])==B or not all(num(r) for z,p,t,r in rows):return B
++ rows=[(z,decimal_fraction(p),decimal_fraction(t),decimal_fraction(r)) for z,p,t,r in rows]
+  product=sum(p*t for z,p,t,r in rows)*sum(p*r for z,p,t,r in rows)
+  cross=sum(p*r*t for z,p,t,r in rows)
+  return [div(cross,90),div(product,90),cross-product]
+--- EXP01/matriz.py
++++ EXP02/matriz.py
+@@ -7,9 +7,9 @@
+  for d in range(1,6):
+   c=cell(k,d);matrix.append(c)
+   for unit in r['observacion']:
+-   ref=dict(entity='A',period='REG',mode='REAL',unit=unit,scope='segmento',version=r['version'],cut=2)
++   ref=dict(entity='A',period='REG',mode='REAL',unit=unit,scope='segmento',version=r['version'],cut='2026-01-02T00:00Z')
+    for proof in ([True,False] if c['clase']=='CONDITIONAL' else [True]):
+-    ctx=ref|dict(proof=proof,dimension=['min','opportunity','action','context',None][d-1],available=1,aggregate=True)
++    ctx=ref|dict(proof=proof,dimension=['min','opportunity','action','context',None][d-1],available='2026-01-01T00:00Z',denominator=c['candidato'],evidence='fixture',aggregate=True)
+     y=apply(k,d,x,40,ref,ctx)
+     goal=x if d==5 else NA if c['clase']==NA else I if not proof else F(x)*F(9,4) if d==1 else F(x)/40
+     checks.append(dict(id=k,de=c['de'],unit=unit,proof=proof,x=x,y=40,expected=goal,actual=y,passed=goal==y))
+--- EXP01/prueba.py
++++ EXP02/prueba.py
+@@ -17,7 +17,8 @@
+  empty=frame([],[],cut);unknown=frame(None,[],cut)
+  part=intervals(f['segments'],90)
+  clocks=[clock(f['clock'][0]),clock(f['clock'][1],conv='elapsed')]
+- rows=[row(i,*v) for i,v in enumerate(f['production'])]
++ from casos import dated
++ rows=[dated(row(i,*v),i) for i,v in enumerate(f['production'])]
+  initial=copy.deepcopy(rows)
+  p=calc(rows)
+  cases=[single(*v) for v in f['cases']]
+@@ -33,12 +34,12 @@
+  ev=dict(context=context,out='A',time=50,entry=5,z='B',rev=1)|{'in':'B','return':False}
+  check=lambda v:events([ev|v],context,90)
+  exits=[stay(t,z,'lesión' if t==60 else None) for t,z in f['exits']]
+- r=dict(roles=dict(x=.8,y=.7),version=1,evidence='synthetic',events=['g'],available=cut,until='2027',nominal='P',played='D')|{'from':'2025'}
++ r=dict(roles=dict(x=.8,y=.7),version=1,evidence='synthetic',events=['g'],available=cut,until='2027-01-01T00:00Z',nominal='P',played='D')|{'from':'2025-01-01T00:00Z'}
+  ok=lambda **v:role(r|v,cut,'goal')
+  ref=dict(entity='J',period='REG',mode='REAL',unit='jugador-encuentro',scope='A',version='1.0',cut=cut)
+- ctx=ref|dict(aggregate=True,available=start,dimension='min',proof=True)
++ ctx=ref|dict(evidence='fixture',denominator='EXP-01',aggregate=True,available=start,dimension='min',proof=True)
+  def rate(k,x,y,**kw):return apply(k,1,x,y,ref,ctx|kw)
+- prop=lambda x,y:apply('OFF-02',2,x,y,ref,ctx|dict(success=True,dimension='opportunity'))
++ prop=lambda x,y:apply('OFF-02',2,x,y,ref,ctx|dict(success=True,dimension='opportunity',denominator='OFF-01'))
+  x,y,t=f['shots']
+  dist=[(z,F(a),v) for z,a,v in f['mix']]
+  mix1=mix(dist);cdf=list(mix1['cdf'].values())
+@@ -75,7 +76,7 @@
+  [ok(),ok(roles={'a':1.2}),compare(r,'x',cut,'goal'),compare(r,'z',cut,'goal'),compare({},'x',cut,'goal'),compare(r,'x',cut,'goal',False)],
+  [fe[10],ok(version=None),ok(evidence=None)],
+  [fe[11],prop(3,2),rate('DIS-01',2,1),apply('DIS-04',5,.5,None,ref,ctx)],
+- [rate('OFF-01',2,60)==3,*[rate('OFF-01',1,1,**{k:v}) for k,v in [('entity','T'),('period','ET'),('mode','X'),('dimension','s'),('scope','B')]],rate('OFF-01',1,-1),rate('OFF-01',1,1,aggregate=False),rate('OFF-01',1,1,available='2027'),apply('OFF-02',2,1,2,ref,ctx|dict(proof=False,dimension='opportunity'))],
++ [rate('OFF-01',2,60)==3,*[rate('OFF-01',1,1,**{k:v}) for k,v in [('entity','T'),('period','ET'),('mode','X'),('dimension','s'),('scope','B')]],rate('OFF-01',1,-1),rate('OFF-01',1,1,aggregate=False),rate('OFF-01',1,1,available='2027'),apply('OFF-02',2,1,2,ref,ctx|dict(proof=False,dimension='opportunity',denominator='OFF-01'))],
+  [fe[12],mix1['mass'][0],cdf==sorted(cdf),quant(mix1,F(1,2)),mix1['within']+mix1['between']],
+  [*[mix([('S',v,1)]) for v in [-1,float('inf'),.6]],mix([('N',1,2)]),mix([('N',1,0)])['values'][-1]],
+  [fe[13],joint([(*a,v) for a,v in zip(dist,[s['es'][4],b['es'][4],0])])[0]],fe[14],

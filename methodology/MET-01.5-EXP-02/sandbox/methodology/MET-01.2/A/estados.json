@@ -1,0 +1,36 @@
+[
+  [
+    {
+      "valor": 4
+    },
+    "OBSERVED"
+  ],
+  [
+    {
+      "valor": 0
+    },
+    "ZERO"
+  ],
+  [
+    {
+      "valor": null
+    },
+    "NULL"
+  ],
+  [
+    {},
+    "ABSENT"
+  ],
+  [
+    {
+      "valor": "NOT_APPLICABLE"
+    },
+    "NOT_APPLICABLE"
+  ],
+  [
+    {
+      "valor": -1
+    },
+    "INVALID"
+  ]
+]

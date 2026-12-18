@@ -1,0 +1,119 @@
+id,concepto,alcance,referencia,ruta
+MC-01.01,Entidad colectiva,Prueba sintética del bloque,PT-MC01,ensayo.py / resultados.json
+MC-01.02,Encuentro objetivo,Prueba sintética del bloque,PT-MC01,ensayo.py / resultados.json
+MC-01.03,Adversario,Prueba sintética del bloque,PT-MC01,ensayo.py / resultados.json
+MC-01.04,Unidad estadística,Prueba sintética del bloque,PT-MC01,ensayo.py / resultados.json
+MC-01.05,Contexto contractual,Prueba sintética del bloque,PT-MC01,ensayo.py / resultados.json
+MC-02.01,Producción absoluta,Prueba sintética del bloque,FC-02,ensayo.py / resultados.json
+MC-02.02,Producción central,Prueba sintética del bloque,FC-02,ensayo.py / resultados.json
+MC-02.03,Producción ponderada,Prueba sintética del bloque,FC-02,ensayo.py / resultados.json
+MC-02.04,Intensidad productiva,Prueba sintética del bloque,FC-02,ensayo.py / resultados.json
+MC-02.05,Estabilidad productiva,"Parcial o diferido. Solo contraste del bloque relacionado, sin validación individual",FC-02,ensayo.py / resultados.json
+MC-03.01,Concesión absoluta,Prueba sintética del bloque,FC-03,ensayo.py / resultados.json
+MC-03.02,Concesión central,Prueba sintética del bloque,FC-03,ensayo.py / resultados.json
+MC-03.03,Concesión ponderada,Prueba sintética del bloque,FC-03,ensayo.py / resultados.json
+MC-03.04,Intensidad de concesión,"Parcial o diferido. Solo contraste del bloque relacionado, sin validación individual",FC-03,ensayo.py / resultados.json
+MC-03.05,Estabilidad defensiva,"Parcial o diferido. Solo contraste del bloque relacionado, sin validación individual",FC-03,ensayo.py / resultados.json
+MC-04.01,Referencia poblacional,Prueba sintética del bloque,FC-04,ensayo.py / resultados.json
+MC-04.02,Factor productivo relativo,Prueba sintética del bloque,FC-04,ensayo.py / resultados.json
+MC-04.03,Factor permisivo relativo,Prueba sintética del bloque,FC-04,ensayo.py / resultados.json
+MC-04.04,Compatibilidad interactiva,Prueba sintética del bloque,FC-04,ensayo.py / resultados.json
+MC-04.05,Estimación confrontada,Prueba sintética del bloque,FC-04,ensayo.py / resultados.json
+MC-05.01,Condición local,"Parcial o diferido. Solo contraste del bloque relacionado, sin validación individual",PT-MC08,ensayo.py / resultados.json
+MC-05.02,Condición visitante,"Parcial o diferido. Solo contraste del bloque relacionado, sin validación individual",PT-MC08,ensayo.py / resultados.json
+MC-05.03,Campo neutral,"Parcial o diferido. Solo contraste del bloque relacionado, sin validación individual",PT-MC08,ensayo.py / resultados.json
+MC-05.04,Efecto contextual,"Parcial o diferido. Solo contraste del bloque relacionado, sin validación individual",PT-MC08,ensayo.py / resultados.json
+MC-05.05,Interacción contextual,"Parcial o diferido. Solo contraste del bloque relacionado, sin validación individual",PT-MC08,ensayo.py / resultados.json
+MC-06.01,Fortaleza general,"Parcial o diferido. Solo contraste del bloque relacionado, sin validación individual",FC-07,ensayo.py / resultados.json
+MC-06.02,Fortaleza productiva,"Parcial o diferido. Solo contraste del bloque relacionado, sin validación individual",FC-07,ensayo.py / resultados.json
+MC-06.03,Fortaleza defensiva,"Parcial o diferido. Solo contraste del bloque relacionado, sin validación individual",FC-07,ensayo.py / resultados.json
+MC-06.04,Dificultad histórica,"Parcial o diferido. Solo contraste del bloque relacionado, sin validación individual",FC-07,ensayo.py / resultados.json
+MC-06.05,Fortaleza específica,"Parcial o diferido. Solo contraste del bloque relacionado, sin validación individual",FC-07,ensayo.py / resultados.json
+MC-07.01,Estrato competitivo,"Parcial o diferido. Solo contraste del bloque relacionado, sin validación individual",FC-08,ensayo.py / resultados.json
+MC-07.02,Referencia por competición,"Parcial o diferido. Solo contraste del bloque relacionado, sin validación individual",FC-08,ensayo.py / resultados.json
+MC-07.03,Diferencia entre competiciones,"Parcial o diferido. Solo contraste del bloque relacionado, sin validación individual",FC-08,ensayo.py / resultados.json
+MC-07.04,Transferibilidad,"Parcial o diferido. Solo contraste del bloque relacionado, sin validación individual",FC-08,ensayo.py / resultados.json
+MC-07.05,Comparabilidad de adversarios,"Parcial o diferido. Solo contraste del bloque relacionado, sin validación individual",FC-08,ensayo.py / resultados.json
+MC-08.01,Rendimiento estructural,Prueba sintética del bloque,FC-09,ensayo.py / resultados.json
+MC-08.02,Rendimiento reciente,Prueba sintética del bloque,FC-09,ensayo.py / resultados.json
+MC-08.03,Cambio de régimen,"Parcial o diferido. Solo contraste del bloque relacionado, sin validación individual",FC-09,ensayo.py / resultados.json
+MC-08.04,Actualización secuencial,"Parcial o diferido. Solo contraste del bloque relacionado, sin validación individual",FC-09,ensayo.py / resultados.json
+MC-08.05,Protección temporal,Prueba sintética del bloque,FC-09,ensayo.py / resultados.json
+MC-09.01,Continuidad de alineación,"Parcial o diferido. Solo contraste del bloque relacionado, sin validación individual",FC-10,ensayo.py / resultados.json
+MC-09.02,Disponibilidad,"Parcial o diferido. Solo contraste del bloque relacionado, sin validación individual",FC-10,ensayo.py / resultados.json
+MC-09.03,Composición esperada,"Parcial o diferido. Solo contraste del bloque relacionado, sin validación individual",FC-10,ensayo.py / resultados.json
+MC-09.04,Variación de exposición,"Parcial o diferido. Solo contraste del bloque relacionado, sin validación individual",FC-10,ensayo.py / resultados.json
+MC-09.05,Ajuste colectivo,"Parcial o diferido. Solo contraste del bloque relacionado, sin validación individual",FC-10,ensayo.py / resultados.json
+MC-10.01,Conteo colectivo,Prueba sintética del bloque,PT-MC16,ensayo.py / resultados.json
+MC-10.02,Proporción colectiva,Prueba sintética del bloque,PT-MC16,ensayo.py / resultados.json
+MC-10.03,Intensidad colectiva,Prueba sintética del bloque,PT-MC16,ensayo.py / resultados.json
+MC-10.04,Resultado de modelo,"Parcial o diferido. Solo contraste del bloque relacionado, sin validación individual",PT-MC16,ensayo.py / resultados.json
+MC-10.05,Coherencia estructural,Prueba sintética del bloque,PT-MC16,ensayo.py / resultados.json
+MC-11.01,Estimador base,Prueba sintética del bloque,FC-05,ensayo.py / resultados.json
+MC-11.02,Estimador interactivo,Prueba sintética del bloque,FC-04,ensayo.py / resultados.json
+MC-11.03,Estimador condicionado,Prueba sintética del bloque,FC-15,ensayo.py / resultados.json
+MC-11.04,Estimador regularizado,Prueba sintética del bloque,FC-14,ensayo.py / resultados.json
+MC-11.05,Estimador combinado,Prueba sintética del bloque,FC-16,ensayo.py / resultados.json
+MC-12.01,Suficiencia informativa,"Parcial o diferido. Solo contraste del bloque relacionado, sin validación individual",PT-MC22,ensayo.py / resultados.json
+MC-12.02,Sensibilidad,"Parcial o diferido. Solo contraste del bloque relacionado, sin validación individual",PT-MC22,ensayo.py / resultados.json
+MC-12.03,Discrepancia entre modelos,"Parcial o diferido. Solo contraste del bloque relacionado, sin validación individual",PT-MC22,ensayo.py / resultados.json
+MC-12.04,Incertidumbre de estimación,"Parcial o diferido. Solo contraste del bloque relacionado, sin validación individual",PT-MC22,ensayo.py / resultados.json
+MC-12.05,Abstención,"Parcial o diferido. Solo contraste del bloque relacionado, sin validación individual",PT-MC22,ensayo.py / resultados.json
+PC-01,Identificación inequívoca de equipos y encuentro objetivo,Prueba sintética del bloque,PT-MC01,ensayo.py / resultados.json
+PC-02,Precedencia contractual,Prueba sintética del bloque,PT-MC24,ensayo.py / resultados.json
+PC-03,Protección estricta del corte,Prueba sintética del bloque,PT-MC02,ensayo.py / resultados.json
+PC-04,Separación producción/concesión,Prueba sintética del bloque,FC-03,ensayo.py / resultados.json
+PC-05,Comparabilidad de unidades y periodos,Prueba sintética del bloque,PT-MC05,ensayo.py / resultados.json
+PC-06,Referencias poblacionales compatibles,Prueba sintética del bloque,FC-04,ensayo.py / resultados.json
+PC-07,Fortaleza diferenciada por naturaleza,Prueba sintética del bloque,PT-MC12,ensayo.py / resultados.json
+PC-08,Localía condicionada y no universal,Prueba sintética del bloque,PT-MC08,ensayo.py / resultados.json
+PC-09,Control de solapamientos y duplicaciones,Prueba sintética del bloque,FC-03,ensayo.py / resultados.json
+PC-10,Ausencia de imputaciones injustificadas,Prueba sintética del bloque,PT-MC03,ensayo.py / resultados.json
+PC-11,Conservar coberturas y tamaño efectivo,Prueba sintética del bloque,FC-02,ensayo.py / resultados.json
+PC-12,Incertidumbre de alineación explícita,Prueba sintética del bloque,PT-MC15,ensayo.py / resultados.json
+PC-13,Cumplimiento del dominio,Prueba sintética del bloque,PT-MC16,ensayo.py / resultados.json
+PC-14,Coherencia de variables relacionadas,Prueba sintética del bloque,PT-MC22,ensayo.py / resultados.json
+PC-15,Estimador base comparable,Prueba sintética del bloque,FC-05,ensayo.py / resultados.json
+PC-16,Regularización condicionada por evidencia,Prueba sintética del bloque,FC-14,ensayo.py / resultados.json
+PC-17,No ajustar parámetros con resultados futuros,Prueba sintética del bloque,PT-MC11,ensayo.py / resultados.json
+PC-18,Separación deportiva/comercial,Prueba sintética del bloque,PT-MC01,ensayo.py / resultados.json
+PC-19,Abstención por incompatibilidad o insuficiencia,Prueba sintética del bloque,FC-11,ensayo.py / resultados.json
+PC-20,Reproducibilidad y trazabilidad,Prueba sintética del bloque,PT-MC23,ensayo.py / resultados.json
+IM-MC01,Identidad inequívoca de objetivo,Prueba sintética del bloque,PT-MC01,ensayo.py / resultados.json
+IM-MC02,Entradas admisibles al corte,Prueba sintética del bloque,PT-MC02,ensayo.py / resultados.json
+IM-MC03,Revisiones futuras sin efectos laterales,Prueba sintética del bloque,FC-01,ensayo.py / resultados.json
+IM-MC04,Duplicados no amplían muestra,Prueba sintética del bloque,PT-MC03,ensayo.py / resultados.json
+IM-MC05,Correspondencia producción/concesión acreditada,Prueba sintética del bloque,FC-03,ensayo.py / resultados.json
+IM-MC06,Referencias poblacionales compatibles,Prueba sintética del bloque,PT-MC05,ensayo.py / resultados.json
+IM-MC07,Denominadores positivos cuando se divide,Prueba sintética del bloque,FC-05,ensayo.py / resultados.json
+IM-MC08,Pesos finitos y no negativos,Prueba sintética del bloque,PT-MC04,ensayo.py / resultados.json
+IM-MC09,Solapamiento no implica independencia,Prueba sintética del bloque,FC-03,ensayo.py / resultados.json
+IM-MC10,No doble ajuste contextual,Prueba sintética del bloque,PT-MC07,ensayo.py / resultados.json
+IM-MC11,Transferencia entre estratos justificada,Prueba sintética del bloque,PT-MC13,ensayo.py / resultados.json
+IM-MC12,Diseños de regresión identificables,Prueba sintética del bloque,PT-MC09,ensayo.py / resultados.json
+IM-MC13,Parámetros con procedencia y disponibilidad,Prueba sintética del bloque,PT-MC11,ensayo.py / resultados.json
+IM-MC14,Proporciones en dominio,Prueba sintética del bloque,PT-MC17,ensayo.py / resultados.json
+IM-MC15,Pares/exposiciones compatibles,Prueba sintética del bloque,FC-13,ensayo.py / resultados.json
+IM-MC16,Escenarios y probabilidades coherentes,Prueba sintética del bloque,FC-10,ensayo.py / resultados.json
+IM-MC17,Regularización conserva original,Prueba sintética del bloque,PT-MC19,ensayo.py / resultados.json
+IM-MC18,No renormalizar modelos inválidos,Prueba sintética del bloque,PT-MC20,ensayo.py / resultados.json
+IM-MC19,Contradicciones estructurales diagnosticadas,Prueba sintética del bloque,PT-MC22,ensayo.py / resultados.json
+IM-MC20,Estimaciones reconstruibles,Prueba sintética del bloque,PT-MC23,ensayo.py / resultados.json
+BM-MC01,"Universo, identidad y objetivo",Prueba sintética del bloque,FC-01,ensayo.py / resultados.json
+BM-MC02,Producción propia,Prueba sintética del bloque,FC-02,ensayo.py / resultados.json
+BM-MC03,Concesión rival y solapamiento,Prueba sintética del bloque,FC-03,ensayo.py / resultados.json
+BM-MC04,Referencia y normalización,Prueba sintética del bloque,FC-04,ensayo.py / resultados.json
+BM-MC05,"CM-01, CM-02, CM-03",Prueba sintética del bloque,FC-05,ensayo.py / resultados.json
+BM-MC06,CM-04 regresión condicionada,Prueba sintética del bloque,FC-15,ensayo.py / resultados.json
+BM-MC07,Fortaleza relativa,Prueba sintética del bloque,FC-07,ensayo.py / resultados.json
+BM-MC08,Temporalidad y comparabilidad,Prueba sintética del bloque,FC-09,ensayo.py / resultados.json
+BM-MC09,Composición y escenarios,Prueba sintética del bloque,FC-10,ensayo.py / resultados.json
+BM-MC10,"Naturaleza, pares, soporte y totales",Prueba sintética del bloque,FC-13,ensayo.py / resultados.json
+BM-MC11,CM-05 y CM-06,Prueba sintética del bloque,FC-14,ensayo.py / resultados.json
+BM-MC12,"Diagnóstico, emisión, coherencia y reproducibilidad",Prueba sintética del bloque,PT-MC23,ensayo.py / resultados.json
+CM-01,Base,Prueba sintética del bloque,FC-05,ensayo.py / resultados.json
+CM-02,Convexo,Prueba sintética del bloque,FC-04,ensayo.py / resultados.json
+CM-03,Interactivo,Prueba sintética del bloque,FC-04,ensayo.py / resultados.json
+CM-04,Regresión,Prueba sintética del bloque,FC-15,ensayo.py / resultados.json
+CM-05,Regularización,Prueba sintética del bloque,FC-14,ensayo.py / resultados.json
+CM-06,Combinación,Prueba sintética del bloque,FC-16,ensayo.py / resultados.json

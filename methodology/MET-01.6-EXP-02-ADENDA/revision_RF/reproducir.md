@@ -1,0 +1,6 @@
+# Verificar desde la raíz local original
+    $py = '.\methodology\MET-01.2\.venv\Scripts\python.exe'
+    $run = '.\methodology\MET-01.6-EXP-02-ADENDA\lanzar.py'
+    & $py -I -B -S -X utf8 $run revision_RF/arranque.py verificarRF.py
+
+El verificador no importa el motor. Necesita los insumos locales de A y B intactos. En una réplica separada del árbol, situar los scripts nuevos en revision_RF y conservar las dependencias identificadas en copia.json. local.py crea la copia desde trabajo, oraculoRF.py fija los casos y ensayar.py base reproduce el estado de B. Solo en esa réplica incorporar los dos archivos de motor del ZIP en copia tras comprobar el diff. Ejecutar con el mismo prefijo de Python y arranque.py, en orden, ensayar_v2.py P1, regresion.py P1, detectar.py, ensayar_v2.py P2 y regresion.py P2. No escribir en las carpetas originales. Comparar la concatenación binaria de los resultados y regresiones por repetición con reproducibilidad.json. Los módulos de apoyo comunes se incluyen en soporte para inspección y se importan desde las ubicaciones históricas verificadas.

@@ -1,0 +1,1 @@
+{"cambio": "positions=maps[ELIG] if kind==REAL else maps[kind]", "control": "[[0,1,2,3,4],[\"HIT\",\"EXCLUDED\",\"EXCLUDED\",\"EXCLUDED\",\"HIT\"],[1,1],2]", "estado": "PASS", "id": "MC-M01", "obtenido": "[[0,1],[\"HIT\",\"HIT\"],[2,2],2]", "previo": "positions=maps[kind]", "prueba": "PC-M01", "sha256": "01ca06f9374c4dd1ca5f03f51821e99a4c14741c652a6d946614dd5cb66ec16c"}

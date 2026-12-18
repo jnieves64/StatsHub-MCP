@@ -1,0 +1,14 @@
+--- base4.original
++++ base4.py
+@@ -1,9 +1,5 @@
+-from pathlib import Path
+-import hashlib
+-D=Path.home()/'Downloads'
+-docs=[D/'MET-01.4_especificacion_normativa.md',D/'MET-01.4-EXP-01_protocolo_experimental.md']
+-for p,n,h in zip(docs,[13843,12384],['274d5a370c018c3a52fa8b51e04df47b9519cdbcd3ed7a7fc45ea01ab0348370','8cbb8607330fd48402336e13f12acfb1f67d96ad8d549a8f14d51e0dee39830f']):
+- b=p.read_bytes();print(len(b),hashlib.sha256(b).hexdigest());assert len(b)==n and hashlib.sha256(b).hexdigest()==h
++from pathlib import Path
++import hashlib
+ import os,sys,json,csv,re,stat
+ R=Path.cwd()
+ M=R/'methodology'

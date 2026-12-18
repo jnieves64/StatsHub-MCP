@@ -1,0 +1,13 @@
+id,requisito,estado,evidencia
+CA-MC01,"Entradas íntegras, limitación histórica .2 declarada, oráculos congelados, 60 MC/20 PC/20 IM/12 bloques/6 CM trazados sin inflar cobertura.",PASS,entradas/sello/trazabilidad
+CA-MC02,"Identidad, corte, selección, cobertura, revisión, solapamiento y pesos correctos (BM-MC01..03; FC-01..03; PT-01..04).",PASS,FC01-03
+CA-MC03,"Referencias y CM-01..03 válidos; ceros, compatibilidad, extremos y ajuste duplicado (FC-04..06, PT-05..07).",PASS,FC04-06
+CA-MC04,"CM-04: ajuste real de intercepto y diseño identificado, regresión binomial, parámetros, rango/convergencia y restricciones (FC-15, PT-08..11).",PASS,FC15/PT08-11
+CA-MC05,"Fortaleza, transferencia, temporalidad y escenario coherentes, no doble ajuste (FC-07..10; PT-12..15).",PASS,FC07-10
+CA-MC06,"Naturalezas, pares, proporciones, unidad, exposición y agregación (FC-12/13/17; PT-16..18/21).",PASS,FC12/13/17
+CA-MC07,"CM-05/06; conservación, incompatibilidades, ausencia de renormalización, coherencia y abstención (FC-11/14/16/18; PT-19/20/22).",PASS,FC11/14/16/18
+CA-MC08,API/caché y matriz de 384 celdas verificadas (PT-23/24); cobertura funcional representativa y motivos; integración real con API anteriores.,PASS,aplicabilidad/PT23-24
+CA-MC09,"18 FC y 24 PT PASS completos, 8/8 nuevas mutaciones detectadas semánticamente; evidencia de variantes.",PASS,resultados/mutaciones
+CA-MC10,"722 antecedentes únicos conservados y contrastados, 8 RG directos PASS, ninguna campaña histórica repetida; limitaciones explícitas.",PASS,integracion/regresiones_conservadas
+CA-MC11,"Seis mediciones temporales válidas, salidas concordantes, dos procesos con idéntica huella matemática.",PASS,rendimiento/procesos
+CA-MC12,"Preservación del proyecto, restricciones operativas, evidencias obligatorias y verificador independiente satisfactorios, acta externa post-empaquetado.",PENDIENTE_ACTA,verificar/acta_CA-MC12

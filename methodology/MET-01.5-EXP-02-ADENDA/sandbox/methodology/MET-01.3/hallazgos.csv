@@ -1,0 +1,5 @@
+﻿id,severidad,antecedente_reportado,control_local,pruebas,estado
+HA-07,media,sumar acepta desconocidos como conteo,Consulta canónica y causa IDENTIFICADOR_DESCONOCIDO,PT-D28 EX-D06,Mitigación local pendiente de resolución definitiva
+HA-08,media,estado aplica dominio de conteo a otros tipos,Validación por los siete dominios y seis estados incluida proporción 0.5,PT-D01 PT-D02 PT-D19,Mitigación local pendiente de resolución definitiva
+HA-09,media,sumar carece de identidad suficiente para distinguir repeticiones,Clave explícita con bloqueo de duplicación versiones y solapamiento sin descartar originales,PT-D28 EX-D06,Mitigación local pendiente de resolución definitiva
+HA-10,baja-media,Un denominador cero puede anular la agregación,UNVERIFIED ante pares 0/0 y 3/60 con causa y pares conservados,PT-D21,Abierto para MET-01.5

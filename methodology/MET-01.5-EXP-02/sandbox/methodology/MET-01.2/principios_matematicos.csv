@@ -1,0 +1,21 @@
+﻿id,principio,pruebas
+PM-01,Identidad,PT-M19
+PM-02,Dominio,PT-M01 PT-M02 PT-M03 PT-M19
+PM-03,Unidad de análisis,PT-M13 EX-M04
+PM-04,Periodo,PT-M11 PT-M12
+PM-05,Absoluto e intensidad,PT-M03 PT-M09
+PM-06,Exposición conservada,PT-M04 PT-M10 EX-M01 EX-M02
+PM-07,Componentes conservados,PT-M04 PT-M07 PT-M08 PT-M16 EX-M01 EX-M02
+PM-08,No sumar no aditivas,PT-M08 PT-M16 EX-M05
+PM-09,Original y derivado,PT-M17 EX-M05
+PM-10,Relevos separados,PT-M14 PT-M15
+PM-11,Cero y desconocido,PT-M05 EX-M03
+PM-12,Identidades condicionadas,PT-M06 PT-M07 PT-M18
+PM-13,Sin equivalencia comercial,PT-M19
+PM-14,Correspondencia versionada sin proveedor real,PT-M19
+PM-15,Estimación separada,PT-M19
+PM-16,Soportes candidatos sin selección,PT-M19
+PM-17,Reproducción,PT-M20 EX-M06
+PM-18,Sin equivalencia textual,PT-M19
+PM-19,Contexto temporal,PT-M11 PT-M12 PT-M15
+PM-20,Incompatibilidad explícita,PT-M15 EX-M04 EX-M05

@@ -1,0 +1,6 @@
+﻿cambio,control,estado,id,obtenido,previo,prueba,sha256
+positions=maps[ELIG] if kind==REAL else maps[kind],"[[0,1,2,3,4],[""HIT"",""EXCLUDED"",""EXCLUDED"",""EXCLUDED"",""HIT""],[1,1],2]",PASS,MC-M01,"[[0,1],[""HIT"",""HIT""],[2,2],2]",positions=maps[kind],PC-M01,01ca06f9374c4dd1ca5f03f51821e99a4c14741c652a6d946614dd5cb66ec16c
+rank=maps[ELIG if wt==REAL else REAL],"[[4,0],[""1/16"",""1""],""81/17""]",PASS,MC-M02,"[[1,0],[""1/2"",""1""],""11/3""]",rank=maps[wt],PC-M05,d4af4507309c4c2d2f7f9a641875280f600e71de15a9e08f49f4e4a4ce204247
+"if c.get('action')!=4:require(c.get('factor_time') and c['factor_time']<=limit,INC)","""INCOMPLETE""",PASS,MC-M03,"""VALID""","require(c.get('factor_time') and c['factor_time']<=limit,INC)",PC-M09,fa04b7cae7d75bda880234ad3e91cd2043c7b47927f0b564899514f78bbfcc26
+values=[num(v) for v in x],"[""-1/2"",""2""]",PASS,MC-M04,"[null,null]","values=[statistic(v,kind) for v in x]",PC-M13,3dbc3fc46d55413b01a0a8a9821c3802815bccfb6d232a449a033ec52d6213af
+and True,"[[""1""],[""2""],""1""]",PASS,MC-M05,"[[],[""1"",""2""],null]","and value_ok(con['naturaleza'],v)",PC-M14,fa23ecaafb4f3a59626de49108135db2caacab7896a00f92d3f2fc6be91d0a7c

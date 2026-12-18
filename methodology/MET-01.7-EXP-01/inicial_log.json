@@ -1,0 +1,1 @@
+{"errors":{"FI-03.2":["AssertionError","('projection', 'INCOMPLETE', 'NOT_APPLICABLE')",[["ensayo.py",31],["controles.py",18]]],"FI-07.keeper":["AssertionError","('history', 'INVALID', 'INCOMPLETE')",[["ensayo.py",31],["controles.py",18]]]},"pid":3844}

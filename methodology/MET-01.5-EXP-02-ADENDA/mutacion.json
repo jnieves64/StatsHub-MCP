@@ -1,0 +1,1 @@
+{"actual": [105, 63, "224/5", 2], "detected": true, "expected": [9, "27/5", "32/5", 1], "hash": "c78bfd94e8b00a7612b18ca14d44dc1fefc11655b3392c425e7d7b6fd975229e", "index": 1, "new": " selected=[next(r for r in reversed(rows) if r[\"id\"]==v[\"id\"]) for v in selected]\n g=estimate(selected", "old": " g=estimate(selected", "restored": true, "source": "adaptar.py", "test": "PC"}

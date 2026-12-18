@@ -1,0 +1,9 @@
+{
+  "risks": [
+    "domain",
+    "future/abstention",
+    "mixture mass",
+    "tail/normalization"
+  ],
+  "scope": "MP-01..05, CM-02 and MI-05 real adapters, 64x5, four mutations. 722 historical results preserved by conclusions; no historical campaigns."
+}

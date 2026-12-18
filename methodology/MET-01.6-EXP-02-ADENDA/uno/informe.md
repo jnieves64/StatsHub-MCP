@@ -1,0 +1,12 @@
+# MET-01.6-EXP-01 v1.0.0
+Con la pausa confirmada, se trabajó localmente en Windows con Python estándar y datos sintéticos. Las dos referencias y siete paquetes se verificaron por tamaño y SHA-256. MET-01.2 incluye 24 de 31 miembros declarados además del manifiesto. Los siete ausentes del ZIP se tratan por separado en entradas.json, sin atribuirles verificación dentro del paquete. Catálogo cotejado entre MET-01.3-EXP-02 y MET-01.5-EXP-02.
+
+## Ensayo
+transporte.py conecta los contratos, perfiles, muestras y exposición con colectivo.py y ajuste.py. Los doce bloques y seis candidatos se contrastan en ensayo.py. El ajuste iterativo registra diseño, convergencia y rechazos en A.json. El sello previo preserva comparadores, variantes y expectativas. FC-02 distingue media 13, ponderada 40/3 y tamaño efectivo 8/3. FC-04 produce 16, 15 y 56/3 con factores 4/3 y 7/6. FC-12 distingue 3/4 y 5/8. RG-MC06 conserva 7 eventos y 135 minutos para una tasa 14/3.
+
+18 fixtures, 24 pruebas, ocho integraciones focalizadas y ocho mutaciones satisfactorias. Se contrastaron 205 + 260 + 187 + 70 registros históricos sin repetir campañas. La matriz de 64 × 6 contiene 49 aplicables, 272 condicionales y 63 incompatibles. La ejecución funcional es representativa. La trazabilidad distingue contrastes por bloque y aspectos diferidos, incluidos cambio de régimen, continuidad, efectos individuales e incertidumbre empírica.
+
+## Controles
+A y B son idénticos byte a byte. Se midieron tres repeticiones tras calentamiento por carga CORE de producción, concesión y referencia. Medianas de 0,062808 s para 20 objetivos con diez registros por señal y 2,092617 s para 100 con treinta. La segunda carga varió entre 1,090046 y 2,458962 s. No se extrapola a operación real. Véanse rendimiento.csv y procesos.json.
+Los 8.883 archivos examinados conservaron tamaño y huella. Se excluyeron 702 rutas sensibles o de transporte y cuatro entradas privadas, restringidas o de caché. Sus contenidos quedan sin verificar. Sin consultas, instalaciones, operaciones Git, sincronización ni modificaciones históricas.
+CA-MC01 a 11 satisfactorios. El dictamen integral requiere además el acta externa favorable de CA-MC12. Mantener N2 para auditoría MET-01.6-D. Sin inferencias sobre validez predictiva, producción o equivalencia comercial.

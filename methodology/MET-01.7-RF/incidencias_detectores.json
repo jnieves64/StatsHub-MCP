@@ -1,0 +1,33 @@
+{
+ "FI-11.future": {
+  "base": {
+   "cause": "pol\u00edtica sint\u00e9tica",
+   "decision": "EMIT",
+   "estimand": "media condicionada a aparici\u00f3n y rol",
+   "estimand_id": "history",
+   "model_id": "MI-01",
+   "n": 2,
+   "scale": "jugador-encuentro",
+   "state": "OBSERVED",
+   "unit": "eventos",
+   "value": "10/3",
+   "version": "1.0.0"
+  },
+  "detected": false,
+  "obtained": {
+   "cause": "INCOMPLETE",
+   "decision": "ABSTAIN",
+   "estimand": "media condicionada a aparici\u00f3n y rol",
+   "estimand_id": "history",
+   "model_id": "MI-01",
+   "n": 0,
+   "scale": "jugador-encuentro",
+   "state": "INCOMPLETE",
+   "unit": "eventos",
+   "value": null,
+   "version": "1.0.0"
+  }
+ },
+ "RF-MI04": "Anular solo el filtro del modelo global deja activa la comprobacion de la procedencia por fila. La mutacion final elimina la proteccion comun del modelo.",
+ "criterio_original": "Cambio de estado, valor o decision frente al control. El estado obtenido coincide con ronda_inicial.json de EXP-01."
+}

@@ -1,0 +1,7 @@
+﻿OFF|Producción ofensiva|Remates totales|Tiros a puerta|Remates fuera de puerta|Remates bloqueados|Remates dentro del área|Remates fuera del área|Remates de cabeza|Goles|Asistencias|Pases clave|Goles esperados|Asistencias esperadas
+DIS|Distribución y posesión|Pases intentados|Pases completados|Pases incompletos|Precisión de pases|Centros intentados|Centros completados|Posesión del balón|Toques de balón|Regates intentados|Regates exitosos
+DEF|Comportamiento defensivo|Entradas totales|Entradas ganadas|Intercepciones|Despejes|Bloqueos defensivos de remates|Recuperaciones|Duelos disputados|Duelos ganados|Duelos aéreos disputados|Duelos aéreos ganados
+DCP|Disciplina y arbitraje|Faltas cometidas|Faltas recibidas|Primeras tarjetas amarillas|Segundas tarjetas amarillas|Tarjetas rojas directas|Expulsiones|Penaltis cometidos|Penaltis recibidos
+GK|Portería|Atajadas|Goles concedidos|Tiros a puerta enfrentados|Penaltis enfrentados|Penaltis atajados|Proporción de atajadas
+TER|Reanudaciones y comportamiento territorial|Corners obtenidos|Corners concedidos|Corners ejecutados|Fueras de juego|Saques de meta|Saques de banda|Tiros libres obtenidos|Tiros libres ejecutados
+EXP|Exposición y participación|Minutos disputados|Titularidad|Participación efectiva|Posición desempeñada|Rol táctico|Instante de entrada|Instante de salida|Sustitución saliente|Sustitución entrante|Expulsión

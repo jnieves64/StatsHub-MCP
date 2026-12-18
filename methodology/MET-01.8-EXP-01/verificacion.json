@@ -1,0 +1,9 @@
+{
+  "cases": 62,
+  "integrations": 15,
+  "intervals": 42,
+  "matrix": 320,
+  "mutations": 4,
+  "protected": 2218,
+  "reproducibility": "b8494331e6537268c0aa8955c8bbc8958d3887ac37b168fb881361b88efc3faa"
+}

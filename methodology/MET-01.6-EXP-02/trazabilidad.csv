@@ -1,0 +1,6 @@
+HA,C,BM,IM,PC,funcion,mutante,CA,evidencia
+32,C01,01-03/08,01-06,01-04,transporte.validate signal,MUT-MCC01,CA-MCC02,resultados_correctivos.json / cambios.diff
+33,C02,02-05/11-12,07-09/18/20,05-08,colectivo.direct convex normalized emit,MUT-MCC02,CA-MCC03,resultados_correctivos.json / cambios.diff
+34,C03,06/10-12,12-15,09-12,ajuste.coefficient colectivo.gate classify,MUT-MCC03,CA-MCC04,resultados_correctivos.json / cambios.diff
+35,C04,06-09/11-12,10-13/16-18/20,13-16,colectivo.direct Facade scenario adjust transfer shrink,MUT-MCC04,CA-MCC05,resultados_correctivos.json / cambios.diff
+36,C05,10/12,14/19,17-20,colectivo.total subset,MUT-MCC05,CA-MCC06,resultados_correctivos.json / cambios.diff

@@ -1,0 +1,38 @@
+--- casos.json
++++ casos_utf8.json
+@@ -1418,7 +1418,7 @@
+         "kind": "fixture",
+         "model_id": "FIXTURE",
+         "revision": 1,
+-        "scale": "fracci?n",
++        "scale": "fracci\u00f3n",
+         "source": "synthetic",
+         "state": "OBSERVED",
+         "value": "1/2",
+@@ -1486,7 +1486,7 @@
+         "kind": "fixture",
+         "model_id": "FIXTURE",
+         "revision": 1,
+-        "scale": "fracci?n",
++        "scale": "fracci\u00f3n",
+         "source": "synthetic",
+         "state": "OBSERVED",
+         "value": "1/2",
+@@ -1554,7 +1554,7 @@
+         "kind": "fixture",
+         "model_id": "FIXTURE",
+         "revision": 1,
+-        "scale": "fracci?n",
++        "scale": "fracci\u00f3n",
+         "source": "synthetic",
+         "state": "OBSERVED",
+         "value": "1/2",
+@@ -1624,7 +1624,7 @@
+         "kind": "fixture",
+         "model_id": "FIXTURE",
+         "revision": 1,
+-        "scale": "fracci?n",
++        "scale": "fracci\u00f3n",
+         "source": "synthetic",
+         "state": "OBSERVED",
+         "value": "1/2",

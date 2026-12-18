@@ -1,0 +1,25 @@
+﻿id,criterio,estado,evidencia
+CA-M01,"Entradas y versiones verificadas, norma y protocolo aprobados.",PASS,entradas_hash.json
+CA-M02,"67 MP y 20 PS preservados, trazabilidad a pruebas.",PASS,trazabilidad.csv
+CA-M03,64 variables y 4288 celdas justificadas.,PASS,aplicabilidad.csv EX-M08
+CA-M04,Identidad y revisión correctas PT01–06.,PASS,PT-M01 PT-M02 PT-M03 PT-M04 PT-M05 PT-M06
+CA-M05,Corte y disponibilidad de metadatos correctos PT01/06 EX03.,PASS,PT-M01 PT-M06 EX-M03
+CA-M06,F1 no relajable PT11/31.,PASS,PT-M11 PT-M31
+CA-M07,Ternaria y NA correctos PT12–15.,PASS,PT-M12 PT-M13 PT-M14 PT-M15
+CA-M08,Ventanas correctas PT07–10 EX02.,PASS,PT-M07 PT-M08 PT-M09 PT-M10 EX-M02
+CA-M09,Ocho coberturas y marcos correctos PT16–19 EX02.,PASS,PT-M16 PT-M17 PT-M18 PT-M19 EX-M02
+CA-M10,Estados originales y no reemplazo PT20.,PASS,PT-M20
+CA-M11,Pesos uniformes/recencia PT21–23.,PASS,PT-M21 PT-M22 PT-M23
+CA-M12,Estimandos exposición separados PT24 EX05.,PASS,PT-M24 EX-M05
+CA-M13,Composición y ESS PT25–28 EX06.,PASS,PT-M25 PT-M26 PT-M27 PT-M28 EX-M06
+CA-M14,Solapamiento y combinación PT29–30.,PASS,PT-M29 PT-M30
+CA-M15,Expansión y abstención PT31–32.,PASS,PT-M31 PT-M32
+CA-M16,HA19 controlado PT35.,PASS,PT-M35
+CA-M17,HA20 controlado PT33/36/37.,PASS,PT-M33 PT-M36 PT-M37
+CA-M18,HA21 controlado PT34 EX02.,PASS,PT-M34 EX-M02
+CA-M19,"Identidades, reconstrucción y reutilización PT38–39 EX09/10.",PASS,PT-M38 PT-M39 EX-M09 EX-M10
+CA-M20,Integración real PT40 y perfiles.,PASS,PT-M40
+CA-M21,40 PT y 10 EX ejecutadas y PASS.,PASS,resultados_PT.csv y resultados_EX.csv
+CA-M22,15 mutaciones detectadas y 652 regresiones PASS.,PASS,resultados_MUT.csv y regresiones.csv
+CA-M23,"48 mediciones válidas, sin afirmar SLA integral.",PASS,benchmark_tiempo.csv y benchmark_memoria.csv
+CA-M24,"Integridad de archivos previos, evidencias completas, cero red y limitaciones declaradas.",PASS,"antes.json, despues.json, manifest.json, verificar4.py"
